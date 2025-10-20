@@ -1,0 +1,10 @@
+{
+    "/js/app.js": "/js/app.js",
+    "/js/faculty.js": "/js/faculty.js",
+    "/js/student_app.js": "/js/student_app.js",
+    "/css/faculty.css": "/css/faculty.css",
+    "/css/student.css": "/css/student.css",
+    "/css/dashboard.css": "/css/dashboard.css",
+    "/css/login.css": "/css/login.css",
+    "/css/app.css": "/css/app.css"
+}

@@ -1,0 +1,112 @@
+// Fonts: Poppins for title, Inter for others
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+
+$bg: '/images/frontpage.jpg';
+
+.login-page {
+  min-height: 100vh;
+  background: url(#{$bg}) center center / cover no-repeat fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.login-overlay { width:100%; display:flex; align-items:center; justify-content:center; }
+
+.login-card {
+  width: 760px;
+  background: rgba(255,255,255,0.9);
+  padding: 36px 42px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  border-radius: 2px;
+  text-align: left;
+  border: 3px solid rgba(0,123,200,0.12); // subtle blue border like sample
+}
+
+.login-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 68px; /* exact large size */
+  color: #000000;
+  text-align: center;
+  margin: 0 0 6px 0;
+}
+
+.login-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 22px 0;
+}
+
+.login-form label {
+  display:block;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  color: #000000;
+  margin-top: 8px;
+}
+
+.input-wrap { position: relative; }
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px; height:18px;
+  opacity: 0.35; /* 35% */
+  fill: #000000;
+}
+
+.login-form input[type="text"], .login-form input[type="password"] {
+  width: 100%;
+  padding: 12px 14px 12px 40px; /* space for icon */
+  margin-top:6px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px; /* placeholder size */
+  color: rgba(0,0,0,0.87);
+}
+.login-form input::placeholder { color: rgba(0,0,0,0.35); font-size:12px }
+
+.login-row { display:flex; justify-content:space-between; align-items:center; margin-top:10px; }
+
+// Normalize remember / forgot typography so sizes match exactly.
+.login-row .remember,
+.login-row .forgot {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px; /* explicit same size */
+  line-height: 1.2; /* normalize line-height to avoid perceived size diff */
+  color: #000000;
+}
+
+.login-row .remember { font-weight: 400; }
+.login-row .forgot { font-weight: 600; text-decoration: none; }
+
+/* Align the checkbox with the label text to prevent optical size differences */
+.login-row .remember input[type="checkbox"] {
+  vertical-align: middle;
+  margin-right: 8px;
+  width: 16px;
+  height: 16px;
+}
+
+.login-btn {
+  margin-top:18px;
+  width:100%;
+  background:#116b89; /* teal-blue similar to sample */
+  color:#ffffff;
+  padding:12px 16px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-family:'Inter';
+  font-size:16px;
+}
+
+.signup { text-align:left; margin-top:12px; color:#000000; font-family:'Inter'; font-size:13px }
+.signup a { color:#000000; font-weight:600; font-size:14px }
+
+.login-error { background:#ffe6e6; color:#b00000; padding:8px; border-radius:3px; margin-bottom:10px }
