@@ -13,7 +13,11 @@ class StudentController extends Controller
 {
     public function index()
     {
-        return view('student');
+        $students = Student::with(['course', 'department'])->get();
+        $courses = Course::orderBy('course_name')->get();
+        $departments = Department::orderBy('department_name')->get();
+        
+        return view('student', compact('students', 'courses', 'departments'));
     }
 
     public function stats()
@@ -29,14 +33,14 @@ class StudentController extends Controller
     public function options()
     {
         return response()->json([
-            'courses' => Course::orderBy('name')->get(['id', 'name', 'department_id']),
-            'departments' => Department::orderBy('name')->get(['id', 'name']),
+            'courses' => Course::orderBy('course_name')->get(['id', 'course_name as name', 'department_id']),
+            'departments' => Department::orderBy('department_name')->get(['id', 'department_name as name']),
         ]);
     }
 
     public function list(Request $request)
     {
-        $query = Student::with(['course:id,name', 'department:id,name']);
+        $query = Student::with(['course:id,course_name as name', 'department:id,department_name as name']);
 
         if ($search = trim($request->input('search', ''))) {
             $query->where(function ($builder) use ($search) {
@@ -77,7 +81,7 @@ class StudentController extends Controller
         unset($data['profile_photo']);
 
         $student = Student::create($data);
-        $student->load(['course:id,name', 'department:id,name']);
+        $student->load(['course:id,course_name as name', 'department:id,department_name as name']);
 
         return response()->json([
             'message' => 'Student created successfully.',
@@ -87,7 +91,17 @@ class StudentController extends Controller
 
     public function show(Student $student)
     {
-        $student->load(['course:id,name', 'department:id,name']);
+        $student->load(['course:id,course_name as name', 'department:id,department_name as name']);
+
+        return response()->json([
+            'data' => $student,
+        ]);
+    }
+
+    public function getStudent($id)
+    {
+        $student = Student::findOrFail($id);
+        $student->load(['course:id,course_name as name', 'department:id,department_name as name']);
 
         return response()->json([
             'data' => $student,
@@ -108,7 +122,7 @@ class StudentController extends Controller
         unset($data['profile_photo']);
 
         $student->update($data);
-        $student->load(['course:id,name', 'department:id,name']);
+        $student->load(['course:id,course_name as name', 'department:id,department_name as name']);
 
         return response()->json([
             'message' => 'Student updated successfully.',
@@ -126,6 +140,33 @@ class StudentController extends Controller
 
         return response()->json([
             'message' => 'Student removed successfully.',
+        ]);
+    }
+
+    public function getCourses()
+    {
+        return response()->json(
+            Course::orderBy('course_name')->get(['id', 'course_name as name', 'department_id'])
+        );
+    }
+
+    public function getDepartments()
+    {
+        return response()->json(
+            Department::orderBy('department_name')->get(['id', 'department_name as name'])
+        );
+    }
+
+    public function getArchivedStudents()
+    {
+        $students = Student::where('status', 'archived')
+            ->with(['course:id,course_name as name', 'department:id,department_name as name'])
+            ->orderBy('last_name')
+            ->orderBy('first_name')
+            ->get();
+
+        return response()->json([
+            'data' => $students,
         ]);
     }
 

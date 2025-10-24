@@ -1,0 +1,641 @@
+/* ============================================
+   Archive Management System - Styles
+   ============================================ */
+/* ============================================
+   General Styles
+   ============================================ */
+body {
+  background-color: #f5f7fa;
+  color: #2d3436;
+}
+
+.container-fluid {
+  max-width: 1400px;
+}
+
+/* ============================================
+   Page Header
+   ============================================ */
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #2d3436;
+  letter-spacing: -0.5px;
+}
+.page-title i {
+  margin-right: 0.75rem;
+  color: #016690;
+}
+
+.page-subtitle {
+  font-size: 1rem;
+  color: #636e72;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* ============================================
+   Statistics Cards
+   ============================================ */
+.stat-card {
+  background: white;
+  border: 1px solid #e0e6ed;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+.stat-card .stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  color: white;
+}
+.stat-card .stat-content {
+  flex: 1;
+}
+.stat-card .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  color: #2d3436;
+}
+.stat-card .stat-label {
+  font-size: 0.875rem;
+  color: #636e72;
+  margin: 0.25rem 0 0 0;
+  font-weight: 500;
+}
+
+.stat-card.total-archived .stat-icon {
+  background: linear-gradient(135deg, #667eea 0%, rgba(102, 126, 234, 0.6) 100%);
+}
+
+.stat-card.students-archived .stat-icon {
+  background: linear-gradient(135deg, #764ba2 0%, rgba(118, 75, 162, 0.6) 100%);
+}
+
+.stat-card.faculty-archived .stat-icon {
+  background: linear-gradient(135deg, #f093fb 0%, rgba(240, 147, 251, 0.6) 100%);
+}
+
+.stat-card.this-month .stat-icon {
+  background: linear-gradient(135deg, #4facfe 0%, rgba(79, 172, 254, 0.6) 100%);
+}
+
+/* ============================================
+   Main Card
+   ============================================ */
+.archive-main-card {
+  border: 1px solid #e0e6ed;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition: box-shadow 0.3s ease;
+}
+.archive-main-card:hover {
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+.archive-main-card .card-header {
+  border-radius: 0.75rem 0.75rem 0 0;
+  padding: 1.5rem;
+  border-bottom: none;
+}
+.archive-main-card .card-header h5 {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+.archive-main-card .card-header h5 i {
+  margin-right: 0.5rem;
+}
+.archive-main-card .card-header h5 .badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.35rem 0.65rem;
+}
+.archive-main-card .card-body {
+  padding: 2rem;
+}
+
+/* ============================================
+   Filters & Search Section
+   ============================================ */
+.filters-section {
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 0.5rem;
+  border: 1px solid #e0e6ed;
+}
+.filters-section .search-box {
+  position: relative;
+}
+.filters-section .search-box i {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #636e72;
+  pointer-events: none;
+}
+.filters-section .search-box input {
+  padding-left: 2.5rem;
+}
+.filters-section .search-box input:focus {
+  border-color: #016690;
+  box-shadow: 0 0 0 0.25rem rgba(1, 102, 144, 0.25);
+}
+.filters-section .form-select {
+  border: 1px solid #e0e6ed;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+.filters-section .form-select:focus {
+  border-color: #016690;
+  box-shadow: 0 0 0 0.25rem rgba(1, 102, 144, 0.25);
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #e0e6ed;
+  border-radius: 0.375rem;
+  font-size: 0.95rem;
+  padding: 0.75rem;
+  transition: all 0.3s ease;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: #016690;
+  box-shadow: 0 0 0 0.25rem rgba(1, 102, 144, 0.25);
+  outline: none;
+}
+.form-control::-moz-placeholder, .form-select::-moz-placeholder {
+  color: #636e72;
+}
+.form-control::placeholder,
+.form-select::placeholder {
+  color: #636e72;
+}
+
+/* ============================================
+   Table Styles
+   ============================================ */
+.table-responsive {
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+.archive-table {
+  margin-bottom: 0;
+  font-size: 0.95rem;
+}
+.archive-table thead {
+  background-color: #f5f7fa;
+}
+.archive-table thead th {
+  font-weight: 600;
+  color: #2d3436;
+  border-bottom: 2px solid #e0e6ed;
+  padding: 1.25rem 0.75rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+.archive-table tbody tr {
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #e0e6ed;
+}
+.archive-table tbody tr:hover {
+  background-color: rgba(1, 102, 144, 0.04);
+}
+.archive-table tbody tr td {
+  padding: 1.25rem 0.75rem;
+  vertical-align: middle;
+}
+.archive-table tbody tr td:last-child {
+  text-align: right;
+}
+.archive-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ============================================
+   Status Badge Styles
+   ============================================ */
+.badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.badge.badge-graduated {
+  background-color: #00bf63;
+  color: white;
+}
+.badge.badge-transferred {
+  background-color: #0dcaf0;
+  color: white;
+}
+.badge.badge-retired {
+  background-color: #ffa500;
+  color: white;
+}
+.badge.badge-resign {
+  background-color: #ff4757;
+  color: white;
+}
+.badge.badge-inactive {
+  background-color: #bdb8bd;
+  color: white;
+}
+.badge.badge-student {
+  background-color: #764ba2;
+  color: white;
+}
+.badge.badge-faculty {
+  background-color: #f093fb;
+  color: white;
+}
+
+/* ============================================
+   Button Styles
+   ============================================ */
+.btn {
+  font-weight: 600;
+  border-radius: 0.375rem;
+  transition: all 0.3s ease;
+}
+.btn i {
+  margin-right: 0.35rem;
+}
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #016690;
+  border-color: #016690;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: #0088ff;
+  border-color: #0088ff;
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(1, 102, 144, 0.3);
+}
+
+.btn-outline-secondary {
+  color: #636e72;
+  border-color: #e0e6ed;
+}
+.btn-outline-secondary:hover:not(:disabled) {
+  background-color: #f5f7fa;
+  border-color: #636e72;
+  color: #2d3436;
+}
+
+.btn-warning {
+  background-color: #ffa500;
+  border-color: #ffa500;
+  color: white;
+}
+.btn-warning:hover:not(:disabled) {
+  background-color: #cc8400;
+  border-color: #cc8400;
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(255, 165, 0, 0.3);
+}
+
+.btn-info {
+  background-color: #0dcaf0;
+  border-color: #0dcaf0;
+}
+.btn-info:hover:not(:disabled) {
+  background-color: rgb(10.3794466403, 161.2806324111, 191.6205533597);
+  border-color: rgb(10.3794466403, 161.2806324111, 191.6205533597);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.65rem;
+}
+.btn-sm i {
+  margin-right: 0.25rem;
+}
+
+/* ============================================
+   Modal Styles
+   ============================================ */
+.modal-content {
+  border: 1px solid #e0e6ed;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+}
+.modal-header .modal-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.modal-header .modal-title i {
+  margin-right: 0.5rem;
+}
+.modal-header .btn-close {
+  padding: 0.5rem;
+}
+
+.modal-body {
+  padding: 2rem;
+}
+.modal-body .alert {
+  margin-bottom: 0;
+  border-left: 4px solid #0dcaf0;
+}
+
+.modal-footer {
+  padding: 1.5rem;
+  border-top: 1px solid #e0e6ed;
+}
+
+/* ============================================
+   Pagination
+   ============================================ */
+.pagination-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.pagination-section .pagination {
+  margin: 0;
+}
+.pagination-section .pagination .page-link {
+  color: #016690;
+  border-color: #e0e6ed;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+.pagination-section .pagination .page-link:hover:not(.active) {
+  background-color: #f5f7fa;
+  border-color: #016690;
+  color: #016690;
+}
+.pagination-section .pagination .page-link.active {
+  background-color: #016690;
+  border-color: #016690;
+}
+
+/* ============================================
+   Alert Styles
+   ============================================ */
+.alert {
+  border: none;
+  border-left: 4px solid;
+  border-radius: 0.375rem;
+  padding: 1rem 1.25rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+.alert-info {
+  background-color: #d1ecf1;
+  color: #0c5460;
+  border-left-color: #0dcaf0;
+}
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border-left-color: #00bf63;
+}
+.alert-warning {
+  background-color: #fff3cd;
+  color: #856404;
+  border-left-color: #ffa500;
+}
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-left-color: #ff4757;
+}
+
+/* ============================================
+   Empty State
+   ============================================ */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+.empty-state i {
+  font-size: 3rem;
+  color: #e0e6ed;
+  margin-bottom: 1rem;
+}
+.empty-state p {
+  color: #636e72;
+  font-size: 1rem;
+}
+
+/* ============================================
+   Loading State
+   ============================================ */
+.spinner-border {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  vertical-align: text-bottom;
+  border: 0.15em solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spinner-border 0.75s linear infinite;
+}
+
+@keyframes spinner-border {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* ============================================
+   Responsive Design
+   ============================================ */
+@media (max-width: 1024px) {
+  .row .col-md-3 {
+    margin-bottom: 1rem;
+  }
+  .stat-card .stat-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+  .stat-card .stat-value {
+    font-size: 1.75rem;
+  }
+}
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 1.75rem;
+  }
+  .stat-card {
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+  .stat-card .stat-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.25rem;
+  }
+  .stat-card .stat-value {
+    font-size: 1.5rem;
+  }
+  .stat-card .stat-label {
+    font-size: 0.8rem;
+  }
+  .filters-section {
+    padding: 1rem;
+  }
+  .filters-section .row {
+    gap: 0.75rem;
+  }
+  .archive-table {
+    font-size: 0.85rem;
+  }
+  .archive-table thead th {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.75rem;
+  }
+  .archive-table tbody td {
+    padding: 0.75rem 0.5rem;
+  }
+  .btn-sm {
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+  }
+  .badge {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.5rem;
+  }
+}
+@media (max-width: 576px) {
+  .card {
+    margin: 0 -15px;
+    border: none;
+    box-shadow: none;
+  }
+  .card-header {
+    border-radius: 0;
+    padding: 1.25rem;
+  }
+  .card-body {
+    padding: 1.25rem;
+  }
+  .page-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .stat-card .stat-icon {
+    width: 50px;
+    height: 50px;
+  }
+  .stat-card .stat-value {
+    font-size: 1.5rem;
+  }
+  .filters-section {
+    padding: 1rem;
+  }
+  .filters-section .row {
+    flex-direction: column;
+  }
+  .filters-section .row .col-md-4,
+  .filters-section .row .col-md-2 {
+    width: 100% !important;
+  }
+  .archive-table {
+    font-size: 0.75rem;
+  }
+  .archive-table thead th {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.65rem;
+  }
+  .archive-table tbody td {
+    padding: 0.5rem 0.25rem;
+  }
+  .archive-table tbody td:nth-child(4), .archive-table tbody td:nth-child(5) {
+    display: none;
+  }
+  .modal-dialog {
+    margin: 0;
+    max-width: 100%;
+  }
+  .modal-content {
+    border-radius: 0;
+    min-height: 100vh;
+  }
+  .modal-body {
+    padding: 1.5rem;
+    flex: 1;
+    overflow-y: auto;
+  }
+}
+/* ============================================
+   Dark Mode Support (Optional)
+   ============================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-dark: #ecf0f1;
+    --text-light: #bdc3c7;
+    --light-bg: #2c3e50;
+    --border-color: #34495e;
+  }
+  body {
+    background-color: #1e2937;
+    color: #ecf0f1;
+  }
+  .card {
+    background-color: #34495e;
+    color: #ecf0f1;
+  }
+  .stat-card {
+    background-color: #34495e;
+  }
+  .archive-table thead {
+    background-color: #2c3e50;
+  }
+  .form-control,
+  .form-select {
+    background-color: #34495e;
+    color: #ecf0f1;
+    border-color: #34495e;
+  }
+  .filters-section {
+    background-color: #2c3e50;
+    border-color: #34495e;
+  }
+  .modal-content {
+    background-color: #34495e;
+    color: #ecf0f1;
+  }
+}

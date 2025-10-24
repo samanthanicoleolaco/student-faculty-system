@@ -429,6 +429,38 @@
   line-height: 1;
 }
 
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  .header-nav-item {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666666;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    
+    &:hover {
+      color: #016690;
+      border-bottom-color: #016690;
+    }
+    
+    &:active,
+    &.active {
+      color: #016690;
+      border-bottom-color: #016690;
+      font-weight: 600;
+    }
+  }
+}
+
 .header-right {
   display: flex;
   align-items: center;

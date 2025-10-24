@@ -28,24 +28,34 @@ class LoginController extends Controller
      */
     public function authenticate(Request $request)
     {
-        $credentials = $request->validate([
-            'email' => ['required', 'email', 'ends_with:gmail.com'],
+        // Accept either an email or a username in the `email` field from the form.
+        // We intentionally do not enforce an email format so usernames like "admin" work.
+        $validated = $request->validate([
+            'email' => ['required', 'string'],
             'password' => ['required', 'string', 'min:4'],
             'remember' => ['nullable', 'boolean'],
-        ], [
-            'email.ends_with' => 'Please use a Gmail address (example@gmail.com).',
         ]);
 
-        // Normalize email to lowercase
-        $credentials['email'] = strtolower($credentials['email']);
+        $identifier = $validated['email'];
+
+        // If it's an actual email, normalize to lowercase; otherwise keep as-is (username)
+        if (filter_var($identifier, FILTER_VALIDATE_EMAIL)) {
+            $identifier = strtolower($identifier);
+        }
         
         // Get remember me value (defaults to false)
         $remember = $request->boolean('remember');
 
         // Attempt to authenticate with remember me option
-        if (Auth::attempt(['email' => $credentials['email'], 'password' => $credentials['password']], $remember)) {
+    if (Auth::attempt(['email' => $identifier, 'password' => $validated['password']], $remember)) {
+            // Regenerate session to prevent fixation attacks
             $request->session()->regenerate();
             $request->session()->put('auth_validated', true);
+            
+            // Ensure auth data is immediately in session
+            $request->session()->put('_auth_user_id', Auth::id());
+            $request->session()->put('_auth_user_hash', hash('sha256', serialize(Auth::user())));
+            
             $request->session()->save(); // Explicitly save session
             
             $user = Auth::user();
@@ -72,7 +82,8 @@ class LoginController extends Controller
                 return response()->json([
                     'success' => true,
                     'message' => 'Authenticated successfully',
-                    'redirect' => route('dashboard'),
+                    // Use path to keep current host (avoids APP_URL cross-host issues)
+                    'redirect' => '/dashboard',
                     'user' => [
                         'id' => $user->id,
                         'name' => $user->name,
@@ -84,8 +95,25 @@ class LoginController extends Controller
                 ], 200);
             }
 
-            // For regular form submissions, redirect
-            return redirect()->intended(route('dashboard'));
+            // For form submissions, redirect to dashboard for all users
+            $response = redirect()->intended('/dashboard');
+            // For form submissions, redirect to dashboard for all users
+            $response = redirect()->intended('/dashboard');
+            
+            // Explicitly ensure session cookie is attached to the response
+            if ($request->hasSession()) {
+                $response->cookie(
+                    config('session.cookie'),
+                    $request->session()->getId(),
+                    config('session.lifetime') * 60,
+                    '/',
+                    null,
+                    false,
+                    true
+                );
+            }
+            
+            return $response;
         }
 
         // Login failed

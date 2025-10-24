@@ -47,7 +47,8 @@ class UpdateFacultyRequest extends FormRequest
             'joining_date' => 'required|date',
             'status' => 'nullable|in:active,inactive',
             'address' => 'nullable|string',
-            'experience' => 'nullable|string|max:255'
+            'experience' => 'nullable|string|max:255',
+            'profile_photo' => 'nullable|image|max:5120|mimes:jpg,jpeg,png,gif'
         ];
     }
 

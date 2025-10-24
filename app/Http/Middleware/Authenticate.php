@@ -15,7 +15,9 @@ class Authenticate extends Middleware
     protected function redirectTo($request)
     {
         if (! $request->expectsJson()) {
-            return route('login');
+            // Store the intended URL so user is redirected back after login
+            $request->session()->put('url.intended', $request->fullUrl());
+            return '/login';
         }
     }
 }

@@ -16,9 +16,11 @@ class AdminSeeder extends Seeder
      */
     public function run()
     {
-        // Create Admin User
-        $admin = User::create([
-            'name' => 'System Administrator',
+        // Create or update Admin User
+        $admin = User::updateOrCreate([
+            'email' => 'admin@gmail.com', // Fixed: Use consistent email
+        ], [
+            'name' => 'System Administrator',   
             'email' => 'admin@gmail.com',
             'password' => Hash::make('admin123'),
             'role' => 'admin',
@@ -34,8 +36,10 @@ class AdminSeeder extends Seeder
 
         echo "✅ Admin created: admin@gmail.com / admin123\n";
 
-        // Create Sample Faculty
-        $faculty = User::create([
+        // Create or update Sample Faculty
+        $faculty = User::updateOrCreate([
+            'email' => 'faculty@gmail.com',
+        ], [
             'name' => 'John Faculty',
             'email' => 'faculty@gmail.com',
             'password' => Hash::make('faculty123'),
@@ -51,8 +55,10 @@ class AdminSeeder extends Seeder
 
         echo "✅ Faculty created: faculty@gmail.com / faculty123\n";
 
-        // Create Sample Student
-        $student = User::create([
+        // Create or update Sample Student
+        $student = User::updateOrCreate([
+            'email' => 'student@gmail.com',
+        ], [
             'name' => 'Jane Student',
             'email' => 'student@gmail.com',
             'password' => Hash::make('student123'),

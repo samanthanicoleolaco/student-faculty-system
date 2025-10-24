@@ -10,7 +10,11 @@ class Course extends Model
     use HasFactory;
 
     protected $fillable = [
-        'name',
+        'course_name',
+        'course_code',
+        'duration',
+        'total_credits',
+        'status',
         'department_id',
     ];
 

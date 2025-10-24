@@ -22,7 +22,8 @@ class Faculty extends Model
         'joining_date',
         'status',
         'address',
-        'experience'
+        'experience',
+        'profile_photo_path'
     ];
 
     protected $casts = [

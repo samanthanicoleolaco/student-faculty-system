@@ -70,6 +70,12 @@ class FacultyController extends Controller
             $data['status'] = 'active';
         }
 
+        // Handle profile photo upload
+        if ($request->hasFile('profile_photo')) {
+            $data['profile_photo_path'] = $request->file('profile_photo')
+                ->store('faculty-photos', 'public');
+        }
+
         $faculty = Faculty::create($data);
 
         return response()->json([
@@ -87,6 +93,16 @@ class FacultyController extends Controller
         $faculty = Faculty::findOrFail($id);
         
         $data = $request->validated();
+        
+        // Handle profile photo upload
+        if ($request->hasFile('profile_photo')) {
+            // Delete old photo if exists
+            if ($faculty->profile_photo_path && \Storage::disk('public')->exists($faculty->profile_photo_path)) {
+                \Storage::disk('public')->delete($faculty->profile_photo_path);
+            }
+            $data['profile_photo_path'] = $request->file('profile_photo')
+                ->store('faculty-photos', 'public');
+        }
         
         $faculty->update($data);
 
@@ -130,5 +146,20 @@ class FacultyController extends Controller
         ];
 
         return response()->json($stats);
+    }
+
+    /**
+     * Get archived faculty members
+     */
+    public function getArchivedFaculty()
+    {
+        $faculty = Faculty::where('status', 'archived')
+            ->orderBy('last_name')
+            ->orderBy('first_name')
+            ->get();
+
+        return response()->json([
+            'data' => $faculty,
+        ]);
     }
 }

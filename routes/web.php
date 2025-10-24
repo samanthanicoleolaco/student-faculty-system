@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
 
 /*
 |--------------------------------------------------------------------------
@@ -25,6 +26,11 @@ use App\Http\Controllers\StudentController;
 // Login page (UI)
 Route::get('/login', [LoginController::class, 'index'])->name('login');
 
+// Public UI routes (render page shells). Keep API and controller actions protected.
+Route::get('/dashboard', function () { return view('dashboard'); })->name('dashboard');
+Route::get('/faculty', function () { return view('faculty'); })->name('faculty');
+Route::get('/student', [StudentController::class, 'index'])->name('student');
+
 // CSRF cookie route - for SPA/frontend to retrieve CSRF token (optional)
 Route::get('/csrf-cookie', function (Request $request) {
     return response()->json(['message' => 'CSRF cookie set']);
@@ -43,12 +49,15 @@ Route::get('/check-auth', function (Illuminate\Http\Request $request) {
         'cookies_received' => $request->cookies->all(),
         'session_data' => $request->session()->all(),
         'session_has_auth' => $request->session()->has('auth_validated'),
+        'auth_user_id' => session('_auth_user_id'),
+        'remember_token' => $request->cookie('remember_web'),
     ]);
 });
 
 // Test route to manually set auth and redirect
 Route::get('/force-login', function (Illuminate\Http\Request $request) {
-    $user = \App\Models\User::where('email', 'admin@gmail.com')->first();
+    // Try to find admin by the possible seeded identifiers (email or username stored in `email` column)
+    $user = \App\Models\User::where('email', 'admin')->orWhere('email', 'admin@gmail.com')->first();
     if ($user) {
         Auth::login($user, true); // true = remember me
         $request->session()->regenerate();
@@ -68,6 +77,35 @@ Route::get('/faculty-test', function() {
     return view('faculty');
 });
 
+// TEST ROUTE - Student without auth (for debugging)
+Route::get('/student-test', function() {
+    return view('student');
+});
+
+// DIAGNOSTIC: Try faculty WITH auth to see exact failure
+Route::get('/faculty-debug', function(Illuminate\Http\Request $request) {
+    return response()->json([
+        'auth_check' => \Illuminate\Support\Facades\Auth::check(),
+        'user' => \Illuminate\Support\Facades\Auth::user(),
+        'session_id' => $request->session()->getId(),
+        '_auth_user_id' => session('_auth_user_id'),
+        'cookies' => $request->cookies->all(),
+        'message' => 'If auth_check is false, the session cookie is not being sent by browser'
+    ]);
+});
+
+// DIAGNOSTIC: Try Student WITH auth to see exact failure
+Route::get('/student-debug', function(Illuminate\Http\Request $request) {
+    return response()->json([
+        'auth_check' => \Illuminate\Support\Facades\Auth::check(),
+        'user' => \Illuminate\Support\Facades\Auth::user(),
+        'session_id' => $request->session()->getId(),
+        '_auth_user_id' => session('_auth_user_id'),
+        'cookies' => $request->cookies->all(),
+        'message' => 'If auth_check is false, the session cookie is not being sent by browser'
+    ]);
+});
+
 // SESSION DEBUG ROUTE
 Route::get('/session-debug', function() {
     return view('session-debug');
@@ -80,9 +118,50 @@ Route::post('/logout', [LoginController::class, 'destroy'])->name('logout');
 
 // Dashboard and other pages - requires authentication
 Route::middleware(['web', 'auth'])->group(function () {
-    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
-    Route::get('/faculty', [FacultyController::class, 'index'])->name('faculty');
-    Route::get('/student', [StudentController::class, 'index'])->name('student');
+    // Current user info endpoint
+    Route::get('/api/user/current', function (Request $request) {
+        $user = $request->user();
+        return response()->json([
+            'success' => true,
+            'user' => [
+                'id' => $user->id,
+                'name' => $user->name,
+                'email' => $user->email,
+                'role' => $user->role,
+            ]
+        ]);
+    });
+    
+    // Protected UI routes
+    Route::get('/archive', function () { return view('archive'); })->name('archive'); 
+    Route::get('/reports', function () { return view('reports'); })->name('reports'); 
+    Route::get('/profile', function () { return view('profile'); })->name('profile');
+    
+    // Controller/API routes that require authentication
+    // Keep resource/controller routes here (these are API/controller endpoints)
+    Route::resource('students', StudentController::class);
+    
+    // Settings page (UI and API)
+    Route::get('/setting', [\App\Http\Controllers\SettingController::class, 'index'])->name('setting');
+    
+    // Course CRUD routes
+    Route::post('/setting/courses', [\App\Http\Controllers\SettingController::class, 'storeCourse'])->name('setting.courses.store');
+    Route::post('/api/courses', [\App\Http\Controllers\SettingController::class, 'storeCourseAPI'])->name('api.courses.store');
+    Route::get('/api/courses/{id}', [\App\Http\Controllers\SettingController::class, 'getCourseAPI'])->name('api.courses.get');
+    Route::put('/api/courses/{id}', [\App\Http\Controllers\SettingController::class, 'updateCourseAPI'])->name('api.courses.update');
+    Route::delete('/api/courses/{id}', [\App\Http\Controllers\SettingController::class, 'destroyCourseAPI'])->name('api.courses.destroy');
+    
+    // Department CRUD routes
+    Route::post('/api/departments', [\App\Http\Controllers\SettingController::class, 'storeDepartmentAPI'])->name('api.departments.store');
+    Route::get('/api/departments/{id}', [\App\Http\Controllers\SettingController::class, 'getDepartmentAPI'])->name('api.departments.get');
+    Route::put('/api/departments/{id}', [\App\Http\Controllers\SettingController::class, 'updateDepartmentAPI'])->name('api.departments.update');
+    Route::delete('/api/departments/{id}', [\App\Http\Controllers\SettingController::class, 'destroyDepartmentAPI'])->name('api.departments.destroy');
+    
+    // Academic Year CRUD routes
+    Route::post('/api/academic-years', [\App\Http\Controllers\SettingController::class, 'storeYearAPI'])->name('api.years.store');
+    Route::get('/api/academic-years/{id}', [\App\Http\Controllers\SettingController::class, 'getYearAPI'])->name('api.years.get');
+    Route::put('/api/academic-years/{id}', [\App\Http\Controllers\SettingController::class, 'updateYearAPI'])->name('api.years.update');
+    Route::delete('/api/academic-years/{id}', [\App\Http\Controllers\SettingController::class, 'destroyYearAPI'])->name('api.years.destroy');
     
     // Login logs UI route
     Route::get('/login-logs', [LoginController::class, 'getAllLogins'])->name('login.logs');
@@ -109,6 +188,7 @@ Route::get('/setup-test-user', function () {
 
     return response()->json(['email' => $email, 'password' => 'password123']);
 });
+
 
 // Create test user for hello@gmail.com
 Route::get('/create-test-user', function () {

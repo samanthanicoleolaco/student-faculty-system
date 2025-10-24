@@ -1,11 +1,10 @@
-var React = require('react');
-var ReactDOM = require('react-dom');
-var useLastLogin = require('./hooks/useLastLogin');
+import React from 'react';
+import ReactDOM from 'react-dom';
+import '../../sass/faculty.scss';
+import Router from './Router';
+import useLastLogin from './hooks/useLastLogin';
 
-require('../../sass/faculty.scss');
-
-var Router = require('./Router').default;
-var navItemsList = (Router && Router.navItems) ? Router.navItems : [];
+const navItemsList = (Router && Router.navItems) ? Router.navItems : [];
 
 function Faculty() {
   var useState = React.useState;
@@ -70,7 +69,8 @@ function Faculty() {
     department: '',
     position: '',
     date_hired: '',
-    experience: ''
+    experience: '',
+    profile_photo: null
   });
   var formData = formDataState[0];
   var setFormData = formDataState[1];
@@ -143,12 +143,23 @@ function Faculty() {
   // Handle form input change
   function handleInputChange(e) {
     var name = e.target.name;
-    var value = e.target.value;
-    setFormData(Object.assign({}, formData, (function() {
-      var obj = {};
-      obj[name] = value;
-      return obj;
-    })()));
+    var type = e.target.type;
+    var files = e.target.files;
+    
+    if (type === 'file') {
+      setFormData(Object.assign({}, formData, (function() {
+        var obj = {};
+        obj[name] = files[0]; // Store the file object
+        return obj;
+      })()));
+    } else {
+      var value = e.target.value;
+      setFormData(Object.assign({}, formData, (function() {
+        var obj = {};
+        obj[name] = value;
+        return obj;
+      })()));
+    }
   }
   
   // Open add modal
@@ -167,7 +178,8 @@ function Faculty() {
       department: '',
       position: '',
       date_hired: '',
-      experience: ''
+      experience: '',
+      profile_photo: null
     });
     setProfilePicture(null);
     setShowModal(true);
@@ -205,42 +217,49 @@ function Faculty() {
     // Combine name fields
     var fullName = formData.first_name + ' ' + (formData.middle_name ? formData.middle_name + ' ' : '') + formData.last_name;
     
-    var submitData = {
-      faculty_id: formData.faculty_id,
-      name: fullName.trim(),
-      email: formData.email,
-      phone: formData.phone,
-      department: formData.department,
-      designation: formData.position,
-      qualification: '',
-      joining_date: formData.date_hired,
-      status: 'active',
-      address: formData.address,
-      experience: formData.experience
-    };
+    var form = new FormData();
+    
+    // Append all form data
+    form.append('faculty_id', formData.faculty_id);
+    form.append('name', fullName.trim());
+    form.append('email', formData.email);
+    form.append('phone', formData.phone);
+    form.append('department', formData.department);
+    form.append('designation', formData.position);
+    form.append('qualification', '');
+    form.append('joining_date', formData.date_hired);
+    form.append('status', 'active');
+    form.append('address', formData.address);
+    form.append('experience', formData.experience);
+    
+    // Append file if present
+    if (formData.profile_photo) {
+      form.append('profile_photo', formData.profile_photo);
+    }
     
     fetch(url, {
       method: method,
+      credentials: 'include',
+      body: form,
       headers: {
-        'Content-Type': 'application/json',
         'Accept': 'application/json',
         'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
-      },
-      body: JSON.stringify(submitData)
+      }
     })
     .then(function(response) { return response.json(); })
     .then(function(data) {
-      if (data.success) {
+      if (data.success || data.message) {
         setShowModal(false);
         fetchFaculty();
         fetchStats();
-      } else {
+        alert(data.message || 'Faculty saved successfully!');
+      } else if (data.errors) {
         alert('Error: ' + JSON.stringify(data.errors));
       }
     })
     .catch(function(error) {
       console.error('Error:', error);
-      alert('An error occurred');
+      alert('An error occurred: ' + error.message);
     });
   }
   
@@ -544,7 +563,6 @@ function Faculty() {
         // Search and filter bar
         React.createElement('div', { className: 'controls-bar' },
           React.createElement('div', { className: 'search-box' },
-            createIcon('search', { className: 'search-icon' }),
             React.createElement('input', {
               type: 'text',
               placeholder: 'Search Faculty by name or email...',
@@ -641,8 +659,15 @@ function Faculty() {
           // Profile Picture Section
           React.createElement('div', { className: 'form-section' },
             React.createElement('h3', { className: 'section-heading' }, 'Profile Picture'),
-            React.createElement('div', { className: 'upload-picture-group' },
-              React.createElement('button', { type: 'button', className: 'btn-upload-picture' }, 'Upload Picture')
+            React.createElement('div', { className: 'form-group' },
+              React.createElement('input', {
+                type: 'file',
+                name: 'profile_photo',
+                accept: 'image/*',
+                onChange: handleInputChange,
+                className: 'form-control'
+              }),
+              React.createElement('small', { className: 'text-muted d-block mt-2' }, 'Max file size: 5MB. Supported formats: JPG, PNG, GIF')
             )
           ),
           
@@ -735,7 +760,12 @@ function Faculty() {
                   required: true
                 })
               )
-            ),
+            )
+          ),
+          
+          // Address Section
+          React.createElement('div', { className: 'form-section' },
+            React.createElement('h3', { className: 'section-heading' }, 'Address'),
             React.createElement('div', { className: 'form-group' },
               React.createElement('label', null, 'Address'),
               React.createElement('input', {

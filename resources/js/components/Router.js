@@ -21,8 +21,8 @@ const navItems = [
     group: 'main'
   },
   {
-    id: 'students',
-    key: 'students',
+    id: 'student',
+    key: 'student',
     label: 'Student',
     icon: 'graduation-cap',
     path: '/student',
@@ -82,14 +82,17 @@ const userAccountItems = [
 
 export function navigateTo(path) {
   if (!path) return;
-  
+
   try {
     // Check if it's a logout action
     if (path === '/logout') {
       handleLogout();
-    } else {
-      window.location.href = path;
+      return;
     }
+
+    // Direct navigation: let the server decide if authentication is required.
+    const origin = window.location.origin.replace(/\/$/, '');
+    window.location.href = origin + path;
   } catch (e) {
     console.warn('navigateTo failed', e);
   }

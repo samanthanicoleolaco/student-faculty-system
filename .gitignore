@@ -13,3 +13,15 @@ npm-debug.log
 yarn-error.log
 /.idea
 /.vscode
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
+
+
+#Ignore windsurf AI rules
+.windsurfrules
+
+
+#Ignore cursor AI rules
+.cursor\rules\codacy.mdc

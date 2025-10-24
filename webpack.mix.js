@@ -1,4 +1,5 @@
 const mix = require('laravel-mix');
+const path = require('path');
 
 /*
  |--------------------------------------------------------------------------
@@ -34,9 +35,28 @@ mix.js('resources/js/app.js', 'public/js')
             silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
         }
     })
-    .js('resources/js/components/student_app.js', 'public/js')
+    // Student assets
+    .js('resources/js/components/student.js', 'public/js')
     .sass('resources/sass/student.scss', 'public/css', {
         sassOptions: {
             silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
         }
-    });
+    })
+    // Archive assets
+    .js('resources/js/components/archive.js', 'public/js')
+    .sass('resources/sass/archive.scss', 'public/css', {
+        sassOptions: {
+            silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
+        }
+    })
+    // Settings assets
+    .js('resources/js/settings.js', 'public/js')
+    .css('resources/css/settings.css', 'public/css')
+
+// Explicitly override resolve.extensions to avoid invalid "*" entry on Webpack 5
+mix.webpackConfig({
+    resolve: {
+        // Webpack 5 requires extensions to start with a dot
+        extensions: ['.wasm', '.mjs', '.js', '.jsx', '.json']
+    }
+});

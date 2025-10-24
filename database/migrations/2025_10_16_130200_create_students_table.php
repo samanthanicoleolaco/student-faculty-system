@@ -19,8 +19,8 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->string('phone', 32)->nullable();
             $table->string('address', 255)->nullable();
-            $table->foreignId('course_id')->nullable()->constrained()->nullOnDelete();
-            $table->foreignId('department_id')->nullable()->constrained()->nullOnDelete();
+            $table->unsignedBigInteger('course_id')->nullable();
+            $table->unsignedBigInteger('department_id')->nullable();
             $table->string('year_level')->nullable();
             $table->date('date_enrolled')->nullable();
             $table->string('profile_photo_path')->nullable();

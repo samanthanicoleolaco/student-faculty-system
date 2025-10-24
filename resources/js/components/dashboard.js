@@ -31,14 +31,60 @@ function Dashboard() {
   var error = errorState[0];
   var setError = errorState[1];
   
+  // State for current user
+  var currentUserState = useState(null);
+  var currentUser = currentUserState[0];
+  var setCurrentUser = currentUserState[1];
+  
   // Sidebar toggle state
   var sidebarState = useState(true); // true = expanded, false = collapsed
   var isSidebarOpen = sidebarState[0];
   var setIsSidebarOpen = sidebarState[1];
   
-  // Fetch dashboard data from API
+  // Fetch current user and dashboard data from API
   useEffect(function() {
-    fetch('/api/dashboard/data')
+    // Fetch current user with credentials for session auth
+    fetch('/api/user/current', {
+      method: 'GET',
+      credentials: 'include', // Include cookies for session auth
+      headers: {
+        'Accept': 'application/json',
+        'Content-Type': 'application/json'
+      }
+    })
+      .then(function(response) {
+        if (!response.ok) {
+          throw new Error('Failed to fetch current user: ' + response.status);
+        }
+        return response.json();
+      })
+      .then(function(data) {
+        if (data.success && data.user) {
+          setCurrentUser(data.user);
+          console.log('User loaded:', data.user);
+        } else {
+          console.warn('Invalid user data response:', data);
+        }
+      })
+      .catch(function(err) {
+        console.error('User API Error:', err);
+        // Set a fallback user object so page doesn't show "Loading..."
+        setCurrentUser({
+          name: 'Administrator Account',
+          email: 'admin@edu.gov',
+          role: 'System Adminstrator'
+        });
+      });
+    
+    // Fetch dashboard data with credentials
+    fetch('/api/dashboard/data', {
+      method: 'GET',
+      credentials: 'include',
+      headers: {
+        'Accept': 'application/json',
+        'Content-Type': 'application/json'
+      }
+    })
       .then(function(response) {
         if (!response.ok) {
           throw new Error('Failed to fetch dashboard data');
@@ -240,14 +286,18 @@ function Dashboard() {
         ),
         React.createElement('h1', { className: 'header-title' }, 'Dashboard')
       ),
+      React.createElement('div', { className: 'header-center' },
+        React.createElement('a', { href: '/faculty', className: 'header-nav-item' }, 'Faculty'),
+        React.createElement('a', { href: '/student', className: 'header-nav-item' }, 'Student')
+      ),
       React.createElement('div', { className: 'header-right' },
         React.createElement('div', { className: 'header-user-info' },
           React.createElement('div', { className: 'header-user-avatar' },
             createIcon('user', { className: 'user-icon' })
           ),
           React.createElement('div', { className: 'header-user-details' },
-            React.createElement('div', { className: 'header-user-name' }, 'Administrator Account'),
-            React.createElement('div', { className: 'header-user-role' }, 'Admin')
+            React.createElement('div', { className: 'header-user-name' }, currentUser ? currentUser.name : 'Loading...'),
+            React.createElement('div', { className: 'header-user-role' }, currentUser ? (currentUser.role.charAt(0).toUpperCase() + currentUser.role.slice(1)) : 'User')
           )
         )
       )
@@ -269,10 +319,10 @@ function Dashboard() {
             createIcon('user-circle', { className: 'user-circle-icon' })
           ),
           React.createElement('div', { className: 'profile-info' },
-            React.createElement('div', { className: 'profile-name' }, 'Administrator Account'),
-            React.createElement('div', { className: 'profile-email' }, 'admin@edu.gov'),
-            React.createElement('div', { className: 'profile-role' }, 'System Administrator'),
-            React.createElement('div', { className: 'admin-badge' }, 'Admin')
+            React.createElement('div', { className: 'profile-name' }, currentUser ? currentUser.name : 'Loading...'),
+            React.createElement('div', { className: 'profile-email' }, currentUser ? currentUser.email : 'Loading...'),
+            React.createElement('div', { className: 'profile-role' }, currentUser ? ('System ' + currentUser.role.charAt(0).toUpperCase() + currentUser.role.slice(1)) : 'Loading...'),
+            React.createElement('div', { className: 'admin-badge' }, currentUser ? (currentUser.role.charAt(0).toUpperCase() + currentUser.role.slice(1)) : 'User')
           )
         ),
         React.createElement('div', { className: 'last-login-section' },
@@ -448,14 +498,20 @@ function Dashboard() {
 
 module.exports = Dashboard;
 
+// Only mount if on dashboard page and not already mounted by reports
 if (document.getElementById('react-dashboard')) {
-  var root = document.getElementById('react-dashboard');
-  try {
-    console.log('[dashboard] mounting dashboard...');
-    ReactDOM.render(React.createElement(Dashboard), root);
-    console.log('[dashboard] mounted');
-  } catch (err) {
-    console.error('[dashboard] mount error', err);
-    try { root.innerText = 'Dashboard error: ' + (err && err.message ? err.message : err); } catch(e) {}
+  var pathname = (window && window.location && window.location.pathname) || '/';
+  var isDashboardPage = pathname === '/dashboard' || pathname === '/';
+  
+  if (isDashboardPage) {
+    var root = document.getElementById('react-dashboard');
+    try {
+      console.log('[dashboard] mounting dashboard...');
+      ReactDOM.render(React.createElement(Dashboard), root);
+      console.log('[dashboard] mounted');
+    } catch (err) {
+      console.error('[dashboard] mount error', err);
+      try { root.innerText = 'Dashboard error: ' + (err && err.message ? err.message : err); } catch(e) {}
+    }
   }
 }

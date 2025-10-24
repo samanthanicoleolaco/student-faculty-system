@@ -7,7 +7,14 @@ function Login() {
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
     const [remember, setRemember] = useState(false);
-    const [error, setError] = useState(null);
+    const [error, setError] = useState(() => {
+        try {
+            if (window.__LOGIN_ERRORS__ && window.__LOGIN_ERRORS__.length) {
+                return window.__LOGIN_ERRORS__[0];
+            }
+        } catch (e) {}
+        return null;
+    });
     const [loading, setLoading] = useState(false);
 
     const submit = (e) => {
@@ -72,12 +79,12 @@ function Login() {
                     {error && <div className="login-error">{error}</div>}
 
                     <form className="login-form" onSubmit={submit}>
-                        <label>Username</label>
+                        <label>Username or email</label>
                         <div className="input-wrap">
                             <svg className="input-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden>
                                 <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5zm0 2c-3.866 0-7 3.134-7 7h2c0-2.761 2.239-5 5-5s5 2.239 5 5h2c0-3.866-3.134-7-7-7z" fill="#000" />
                             </svg>
-                            <input type="text" placeholder="Enter your username" value={username} onChange={e => setUsername(e.target.value)} />
+                            <input type="text" placeholder="Enter your username or email" value={username} onChange={e => setUsername(e.target.value)} />
                         </div>
 
                         <label>Password</label>
