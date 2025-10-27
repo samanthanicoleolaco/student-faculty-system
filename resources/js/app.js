@@ -15,3 +15,4 @@ require('./bootstrap');
 require('./components/login');
 // Dashboard (non-JSX) will mount itself when #react-dashboard is present
 require('./components/dashboard');
+require('./components/setting');

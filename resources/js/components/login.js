@@ -7,7 +7,14 @@ function Login() {
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
     const [remember, setRemember] = useState(false);
-    const [error, setError] = useState(null);
+    const [error, setError] = useState(() => {
+        try {
+            if (window.__LOGIN_ERRORS__ && window.__LOGIN_ERRORS__.length) {
+                return window.__LOGIN_ERRORS__[0];
+            }
+        } catch (e) {}
+        return null;
+    });
     const [loading, setLoading] = useState(false);
 
     const submit = (e) => {

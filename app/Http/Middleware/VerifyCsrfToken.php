@@ -12,7 +12,6 @@ class VerifyCsrfToken extends Middleware
      * @var array<int, string>
      */
     protected $except = [
-        'api/*',  // Exclude all API routes from CSRF verification
-        '/login', // Temporarily exclude login POST for testing
+        // '/login', // Only exclude if needed for testing
     ];
 }

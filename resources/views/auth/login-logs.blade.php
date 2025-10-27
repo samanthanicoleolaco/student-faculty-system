@@ -150,7 +150,7 @@
             font-weight: 600;
         }
 
-        .badge-student {
+    /* .badge-student removed */
             background: #e3f2fd;
             color: #1976d2;
         }
@@ -248,7 +248,7 @@
                                             {{ ucfirst($log->user->role) }}
                                         </span>
                                     @else
-                                        <span class="badge badge-student">Student</span>
+                                        <!-- Student badge removed -->
                                     @endif
                                 </td>
                                 <td>{{ $log->ip_address }}</td>

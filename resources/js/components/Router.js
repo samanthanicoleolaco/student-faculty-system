@@ -21,8 +21,8 @@ const navItems = [
     group: 'main'
   },
   {
-    id: 'students',
-    key: 'students',
+    id: 'student',
+    key: 'student',
     label: 'Student',
     icon: 'graduation-cap',
     path: '/student',
@@ -88,7 +88,9 @@ export function navigateTo(path) {
     if (path === '/logout') {
       handleLogout();
     } else {
-      window.location.href = path;
+      // Always keep same origin to avoid host mismatch (localhost vs 127.0.0.1)
+      const origin = window.location.origin;
+      window.location.href = origin.replace(/\/$/, '') + path;
     }
   } catch (e) {
     console.warn('navigateTo failed', e);

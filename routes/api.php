@@ -5,8 +5,10 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FacultyController;
-use App\Http\Controllers\StudentController;
 use App\Http\Controllers\LoginController;
+use App\Http\Controllers\StudentController;
+use App\Models\Course;
+use App\Models\Department;
 
 /*
 |--------------------------------------------------------------------------
@@ -39,8 +41,8 @@ Route::middleware(['web', 'auth'])->group(function () {
     Route::get('/my-logins', [LoginController::class, 'getUserLogins'])->name('api.login.user.logs');
 });
 
-// Faculty API routes (protected by sanctum)
-// Note: Temporarily removed auth:sanctum for testing. Add it back for production.
+
+// Faculty API routes
 Route::group([], function () {
     Route::get('/faculty/stats', [FacultyController::class, 'getStats']);
     Route::get('/faculty', [FacultyController::class, 'getFaculty']);
@@ -49,13 +51,4 @@ Route::group([], function () {
     Route::delete('/faculty/{id}', [FacultyController::class, 'destroy']);
 });
 
-// Student API routes
-Route::group([], function () {
-    Route::get('/students/stats', [StudentController::class, 'stats']);
-    Route::get('/students/options', [StudentController::class, 'options']);
-    Route::get('/students', [StudentController::class, 'list']);
-    Route::post('/students', [StudentController::class, 'store']);
-    Route::get('/students/{student}', [StudentController::class, 'show']);
-    Route::put('/students/{student}', [StudentController::class, 'update']);
-    Route::delete('/students/{student}', [StudentController::class, 'destroy']);
-});
+

@@ -1,15 +1,7 @@
 const mix = require('laravel-mix');
+const webpack = require('webpack');
 
-/*
- |--------------------------------------------------------------------------
- | Mix Asset Management
- |--------------------------------------------------------------------------
- |
- | Mix provides a clean, fluent API for defining some Webpack build steps
- | for your Laravel application. By default, we are compiling the Sass
- | file for the application as well as bundling up all the JS files.
- |
- */
+mix.js('resources/js/components/faculty.js', 'public/js/faculty.js');
 
 mix.js('resources/js/app.js', 'public/js')
     .react()
@@ -20,23 +12,44 @@ mix.js('resources/js/app.js', 'public/js')
     })
     .sass('resources/sass/login.scss', 'public/css', {
         sassOptions: {
-            silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
+            outputStyle: 'compressed',
         }
     })
     .sass('resources/sass/dashboard.scss', 'public/css', {
         sassOptions: {
-            silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
+            outputStyle: 'compressed',
         }
     })
-    .js('resources/js/components/faculty.js', 'public/js')
     .sass('resources/sass/faculty.scss', 'public/css', {
         sassOptions: {
-            silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
+            outputStyle: 'compressed',
         }
     })
-    .js('resources/js/components/student_app.js', 'public/js')
+    .sass('resources/sass/archive.scss', 'public/css', {
+        sassOptions: {
+            outputStyle: 'compressed',
+        }
+    })
     .sass('resources/sass/student.scss', 'public/css', {
         sassOptions: {
-            silenceDeprecations: ['legacy-js-api', 'import', 'global-builtin', 'color-functions']
+            outputStyle: 'compressed',
         }
     });
+mix.sass('resources/sass/setting.scss', 'public/css', {
+        sassOptions: {
+            outputStyle: 'compressed',
+        }
+    });
+mix.webpackConfig({
+    resolve: {
+        fallback: {
+            "process": false
+        }
+    },
+    plugins: [
+        new webpack.ProvidePlugin({
+            process: 'process/browser',
+        }),
+    ],
+});
+mix.js('resources/js/components/setting.js', 'public/js/setting.js').react();

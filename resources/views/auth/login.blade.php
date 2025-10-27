@@ -7,6 +7,11 @@
     <title>{{ config('app.name', 'EduOne') }} - Login</title>
     <link rel="stylesheet" href="{{ mix('css/app.css') }}">
     <link rel="stylesheet" href="{{ mix('css/login.css') }}">
+    @if ($errors->any())
+        <script>
+            window.__LOGIN_ERRORS__ = @json($errors->all());
+        </script>
+    @endif
 </head>
 <body>
     <div id="login"></div>

@@ -1,4 +1,8 @@
 <?php
+// System Settings page
+Route::get('/setting', function() {
+    return view('setting');
+})->name('setting');
 
 use Illuminate\Support\Facades\Route;
 
@@ -21,6 +25,7 @@ use App\Http\Controllers\LoginController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FacultyController;
 use App\Http\Controllers\StudentController;
+use Illuminate\Support\Facades\View;
 
 // Login page (UI)
 Route::get('/login', [LoginController::class, 'index'])->name('login');
@@ -43,6 +48,8 @@ Route::get('/check-auth', function (Illuminate\Http\Request $request) {
         'cookies_received' => $request->cookies->all(),
         'session_data' => $request->session()->all(),
         'session_has_auth' => $request->session()->has('auth_validated'),
+        'auth_user_id' => session('_auth_user_id'),
+        'remember_token' => $request->cookie('remember_web'),
     ]);
 });
 
@@ -68,6 +75,18 @@ Route::get('/faculty-test', function() {
     return view('faculty');
 });
 
+// DIAGNOSTIC: Try faculty WITH auth to see exact failure
+Route::get('/faculty-debug', function(Illuminate\Http\Request $request) {
+    return response()->json([
+        'auth_check' => \Illuminate\Support\Facades\Auth::check(),
+        'user' => \Illuminate\Support\Facades\Auth::user(),
+        'session_id' => $request->session()->getId(),
+        '_auth_user_id' => session('_auth_user_id'),
+        'cookies' => $request->cookies->all(),
+        'message' => 'If auth_check is false, the session cookie is not being sent by browser'
+    ]);
+});
+
 // SESSION DEBUG ROUTE
 Route::get('/session-debug', function() {
     return view('session-debug');
@@ -77,12 +96,17 @@ Route::get('/session-debug', function() {
 Route::post('/login', [LoginController::class, 'authenticate'])->name('login.attempt');
 Route::post('/logout', [LoginController::class, 'destroy'])->name('logout');
 
+// Make UI pages directly accessible (do not force auth to view the page shell)
+// Backend API calls on these pages can still enforce auth as needed.
+Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+Route::get('/faculty', [FacultyController::class, 'index'])->name('faculty');
+Route::get('/student', [StudentController::class, 'index'])->name('student');
+Route::get('/archive', function() { return view('archive'); })->name('archive');
+
 
 // Dashboard and other pages - requires authentication
 Route::middleware(['web', 'auth'])->group(function () {
-    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
-    Route::get('/faculty', [FacultyController::class, 'index'])->name('faculty');
-    Route::get('/student', [StudentController::class, 'index'])->name('student');
+    // Student page removed
     
     // Login logs UI route
     Route::get('/login-logs', [LoginController::class, 'getAllLogins'])->name('login.logs');
@@ -139,4 +163,13 @@ Route::get('/create-test-user', function () {
             'email' => $user->email,
         ]
     ]);
+});
+
+// Student CRUD API routes (now protected by web middleware and CSRF)
+Route::group([], function () {
+    Route::get('/students/stats', [StudentController::class, 'stats']);
+    Route::get('/students', [StudentController::class, 'list']);
+    Route::post('/students', [StudentController::class, 'store']);
+    Route::put('/students/{student}', [StudentController::class, 'update']);
+    Route::delete('/students/{student}', [StudentController::class, 'destroy']);
 });

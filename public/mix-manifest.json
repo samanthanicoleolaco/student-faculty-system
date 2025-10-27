@@ -1,10 +1,12 @@
 {
-    "/js/app.js": "/js/app.js",
     "/js/faculty.js": "/js/faculty.js",
-    "/js/student_app.js": "/js/student_app.js",
-    "/css/faculty.css": "/css/faculty.css",
-    "/css/student.css": "/css/student.css",
+    "/js/app.js": "/js/app.js",
+    "/js/setting.js": "/js/setting.js",
+    "/css/setting.css": "/css/setting.css",
     "/css/dashboard.css": "/css/dashboard.css",
     "/css/login.css": "/css/login.css",
+    "/css/student.css": "/css/student.css",
+    "/css/faculty.css": "/css/faculty.css",
+    "/css/archive.css": "/css/archive.css",
     "/css/app.css": "/css/app.css"
 }
