@@ -1,0 +1,68 @@
+.dashboard-container {
+    display: flex;
+    font-family: "Inter", Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+.dashboard-main {
+    flex: 1;
+    padding: 2rem;
+}
+
+.dashboard-header {
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.dashboard-cards {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.dashboard-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    padding: 1rem 2rem;
+    font-weight: 500;
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-charts {
+    display: flex;
+    gap: 2rem;
+}
+
+.dashboard-chart {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.pie-chart,
+.bar-chart {
+    height: 180px;
+    background: #e9ecef;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.dashboard-chart ul {
+    list-style: none;
+    padding: 0;
+}
+
+.dashboard-chart li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
