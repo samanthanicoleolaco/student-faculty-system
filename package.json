@@ -24,6 +24,10 @@
         "sass-loader": "^11.0.1"
     },
     "dependencies": {
-        "react-router-dom": "^7.9.4"
+        "jspdf": "^3.0.3",
+        "jspdf-autotable": "^5.0.2",
+        "lucide-react": "^0.446.0",
+        "react-router-dom": "^7.9.4",
+        "recharts": "^3.3.0"
     }
 }

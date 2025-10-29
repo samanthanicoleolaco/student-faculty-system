@@ -1,5 +1,35 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Sidebar from "./sidebar";
+import {
+    GraduationCap,
+    Search,
+    Plus,
+    Filter,
+    Edit,
+    Archive,
+    BookOpen,
+    Building2,
+} from "lucide-react";
+import "../../sass/student.scss";
+
+const defaultForm = {
+    first_name: "",
+    middle_name: "",
+    last_name: "",
+    date_of_birth: "",
+    sex: "",
+    student_id: "",
+    course: "",
+    department: "",
+    year_level: "",
+    status: "Active",
+    email: "",
+    phone: "",
+    address: "",
+    course_id: "",
+    academic_year_id: "",
+    department_id: "",
+};
 
 function Student() {
     const [showModal, setShowModal] = useState(false);
@@ -7,24 +37,9 @@ function Student() {
     const [avatarPreview, setAvatarPreview] = useState(null);
     const [students, setStudents] = useState([]);
     const [search, setSearch] = useState("");
-    const [form, setForm] = useState({
-        first_name: "",
-        middle_name: "",
-        last_name: "",
-        date_of_birth: "",
-        sex: "",
-        student_id: "",
-        course: "",
-        department: "",
-        year_level: "",
-        status: "Active",
-        email: "",
-        phone: "",
-        address: "",
-        course_id: "",
-        academic_year_id: "",
-        department_id: "",
-    });
+    const [courseFilter, setCourseFilter] = useState("all");
+    const [departmentFilter, setDepartmentFilter] = useState("all");
+    const [form, setForm] = useState(defaultForm);
     const [editId, setEditId] = useState(null);
     const [courseOptions, setCourseOptions] = useState([]);
     const [departmentOptions, setDepartmentOptions] = useState([]);
@@ -38,27 +53,43 @@ function Student() {
     }, []);
 
     const fetchStudents = async () => {
-        const res = await fetch("/api/students");
-        const data = await res.json();
-        setStudents(data);
+        try {
+            const res = await fetch("/api/students");
+            const data = await res.json();
+            setStudents(Array.isArray(data) ? data : []);
+        } catch (err) {
+            console.error("Students fetch error", err);
+        }
     };
 
     const fetchCourses = async () => {
-        const res = await fetch("/api/courses");
-        const data = await res.json();
-        setCourseOptions(data);
+        try {
+            const res = await fetch("/api/courses");
+            const data = await res.json();
+            setCourseOptions(Array.isArray(data) ? data : []);
+        } catch (err) {
+            console.error("Courses fetch error", err);
+        }
     };
 
     const fetchDepartments = async () => {
-        const res = await fetch("/api/departments");
-        const data = await res.json();
-        setDepartmentOptions(data);
+        try {
+            const res = await fetch("/api/departments");
+            const data = await res.json();
+            setDepartmentOptions(Array.isArray(data) ? data : []);
+        } catch (err) {
+            console.error("Departments fetch error", err);
+        }
     };
 
     const fetchAcademicYears = async () => {
-        const res = await fetch("/api/academic-years");
-        const data = await res.json();
-        setAcademicYearOptions(data);
+        try {
+            const res = await fetch("/api/academic-years");
+            const data = await res.json();
+            setAcademicYearOptions(Array.isArray(data) ? data : []);
+        } catch (err) {
+            console.error("Academic years fetch error", err);
+        }
     };
 
     const courseNameById = (id) => {
@@ -84,6 +115,14 @@ function Student() {
         );
         return match ? match.year : id;
     };
+
+    const activeCount = useMemo(
+        () =>
+            students.filter(
+                (student) => (student.status || "").toLowerCase() === "active"
+            ).length,
+        [students]
+    );
 
     const handleAvatarChange = (e) => {
         const file = e.target.files[0];
@@ -186,7 +225,7 @@ function Student() {
         fetchStudents();
     };
 
-    const handleDeleteStudent = async (id) => {
+    const handleArchiveStudent = async (id) => {
         await fetch(`/api/students/${id}`, { method: "DELETE" });
         fetchStudents();
     };
@@ -197,35 +236,49 @@ function Student() {
 
     const filteredStudents = students.filter((s) => {
         const q = search.toLowerCase();
-        return (
+        const matchesSearch =
             s.first_name.toLowerCase().includes(q) ||
             s.last_name.toLowerCase().includes(q) ||
             (s.email && s.email.toLowerCase().includes(q)) ||
-            (s.student_id && s.student_id.toString().includes(q))
-        );
+            (s.student_id && s.student_id.toString().includes(q));
+        const matchesCourse =
+            courseFilter === "all" || String(s.course_id) === String(courseFilter);
+        const matchesDepartment =
+            departmentFilter === "all" ||
+            String(s.department_id) === String(departmentFilter);
+        return matchesSearch && matchesCourse && matchesDepartment;
     });
 
     return (
         <div className="dashboard-container">
             <Sidebar />
-            <main className="dashboard-main">
-                <h2>Student</h2>
-                <section className="student-management">
-                    <h3>Student Management</h3>
-                    <p>Manage student records and academic information</p>
-                    <div className="student-actions">
-                        <span className="student-active">
-                            {students.length} Active
-                        </span>
-                        <input
-                            type="text"
-                            placeholder="Search students by name, email, or student ID..."
-                            className="student-search"
-                            value={search}
-                            onChange={handleSearch}
-                        />
+            <main className="dashboard-main student-page">
+                <div className="page-header">
+                    <div className="page-title">
+                        <div className="page-icon">
+                            <GraduationCap size={20} />
+                        </div>
+                        <div>
+                            <h2>Student</h2>
+                            <span>Manage student records and academic information</span>
+                        </div>
+                    </div>
+                    <div className="page-pill">{activeCount} Active</div>
+                </div>
+
+                <section className="student-card">
+                    <div className="student-card__header">
+                        <div className="card-heading">
+                            <div className="card-heading__icon">
+                                <BookOpen size={18} />
+                            </div>
+                            <div>
+                                <h3>Student Management</h3>
+                                <p>Keep track of student records and assignments</p>
+                            </div>
+                        </div>
                         <button
-                            className="student-add"
+                            className="btn-primary"
                             onClick={() => {
                                 setShowModal(true);
                                 setEditId(null);
@@ -251,229 +304,310 @@ function Student() {
                                 setAvatarPreview(null);
                             }}
                         >
-                            + Add Student
+                            <Plus size={16} /> Add Student
                         </button>
                     </div>
-                    <table className="student-table">
-                        <thead>
-                            <tr>
-                                <th>Student ID</th>
-                                <th>Name</th>
-                                <th>Course</th>
-                                <th>Department</th>
-                                <th>Year Level</th>
-                                <th>Status</th>
-                                <th>Action</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {filteredStudents.map((student) => (
-                                <tr key={student.student_id}>
-                                    <td>{formatStudentId(student.student_id)}</td>
-                                    <td>
-                                        {student.first_name} {student.last_name}
-                                    </td>
-                                    <td>{courseNameById(student.course_id) || student.course}</td>
-                                    <td>{departmentNameById(student.department_id) || student.department}</td>
-                                    <td>{student.year_level}</td>
-                                    <td>{student.status}</td>
-                                    <td>
-                                        <button
-                                            className="student-edit"
-                                            onClick={() =>
-                                                handleEditStudent(student)
-                                            }
-                                        >
-                                            Edit
-                                        </button>
-                                        <button
-                                            className="student-delete"
-                                            onClick={() =>
-                                                handleDeleteStudent(
-                                                    student.student_id
-                                                )
-                                            }
-                                        >
-                                            Delete
-                                        </button>
-                                    </td>
+
+                    <div className="student-toolbar">
+                        <div className="control control--search">
+                            <Search size={16} />
+                            <input
+                                type="text"
+                                placeholder="Search students by name, email, or student ID..."
+                                value={search}
+                                onChange={handleSearch}
+                            />
+                        </div>
+                        <div className="control control--filter">
+                            <BookOpen size={16} />
+                            <select
+                                value={courseFilter}
+                                onChange={(e) => setCourseFilter(e.target.value)}
+                            >
+                                <option value="all">All Courses</option>
+                                {courseOptions.map((course) => (
+                                    <option
+                                        key={course.course_id}
+                                        value={course.course_id}
+                                    >
+                                        {course.course_name ?? course.name}
+                                    </option>
+                                ))}
+                            </select>
+                        </div>
+                        <div className="control control--filter">
+                            <Building2 size={16} />
+                            <select
+                                value={departmentFilter}
+                                onChange={(e) => setDepartmentFilter(e.target.value)}
+                            >
+                                <option value="all">All Departments</option>
+                                {departmentOptions.map((dept) => (
+                                    <option
+                                        key={dept.department_id}
+                                        value={dept.department_id}
+                                    >
+                                        {dept.name}
+                                    </option>
+                                ))}
+                            </select>
+                        </div>
+                    </div>
+
+                    <div className="table-wrapper">
+                        <table className="student-table">
+                            <thead>
+                                <tr>
+                                    <th>Student ID</th>
+                                    <th>Name</th>
+                                    <th>Course</th>
+                                    <th>Department</th>
+                                    <th>Year Level</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
                                 </tr>
-                            ))}
-                        </tbody>
-                    </table>
+                            </thead>
+                            <tbody>
+                                {filteredStudents.map((student) => (
+                                    <tr key={student.student_id}>
+                                        <td>{formatStudentId(student.student_id)}</td>
+                                        <td>
+                                            {student.first_name} {student.last_name}
+                                        </td>
+                                        <td>{courseNameById(student.course_id) || student.course}</td>
+                                        <td>{departmentNameById(student.department_id) || student.department}</td>
+                                        <td>{student.year_level}</td>
+                                        <td>{student.status}</td>
+                                        <td>
+                                            <button
+                                                className="action-pill action-pill--edit"
+                                                onClick={() =>
+                                                    handleEditStudent(student)
+                                                }
+                                            >
+                                                <Edit size={16} /> Edit
+                                            </button>
+                                            <button
+                                                className="action-pill action-pill--archive"
+                                                onClick={() =>
+                                                    handleArchiveStudent(
+                                                        student.student_id
+                                                    )
+                                                }
+                                            >
+                                                <Archive size={16} /> Archive
+                                            </button>
+                                        </td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
                 </section>
 
                 {showModal && (
                     <div className="modal-overlay">
                         <div className="modal-content">
-                            <h2>
-                                {editId ? "Edit Student" : "Add New Student"}
-                            </h2>
+                            <div className="modal-header">
+                                <div>
+                                    <h2>{editId ? "Edit Student" : "Add New Student"}</h2>
+                                    <p>Fill in the details to add a new student to the system.</p>
+                                </div>
+                            </div>
                             <form
                                 onSubmit={
-                                    editId
-                                        ? handleUpdateStudent
-                                        : handleAddStudent
+                                    editId ? handleUpdateStudent : handleAddStudent
                                 }
+                                className="student-form"
                             >
-                                <div>
-                                    <label>Profile Picture</label>
-                                    <input
-                                        type="file"
-                                        accept="image/*"
-                                        onChange={handleAvatarChange}
-                                    />
-                                    {avatarPreview && (
-                                        <img
-                                            src={avatarPreview}
-                                            alt="Avatar Preview"
-                                            style={{
-                                                width: 80,
-                                                height: 80,
-                                                borderRadius: "50%",
-                                                marginTop: 8,
-                                            }}
+                                <div className="form-section">
+                                    <h3>Profile Picture</h3>
+                                    <div className="upload-field">
+                                        <label htmlFor="student-avatar" className="upload-button">
+                                            Upload Picture
+                                        </label>
+                                        <input
+                                            id="student-avatar"
+                                            type="file"
+                                            accept="image/*"
+                                            onChange={handleAvatarChange}
                                         />
-                                    )}
+                                        {avatarPreview && (
+                                            <img
+                                                src={avatarPreview}
+                                                alt="Avatar preview"
+                                                className="avatar-preview"
+                                            />
+                                        )}
+                                    </div>
                                 </div>
-                                <div className="modal-section">
-                                    <label>First Name</label>
-                                    <input
-                                        name="first_name"
-                                        value={form.first_name}
-                                        onChange={handleChange}
-                                        required
-                                    />
-                                    <label>Middle Name</label>
-                                    <input
-                                        name="middle_name"
-                                        value={form.middle_name}
-                                        onChange={handleChange}
-                                    />
-                                    <label>Last Name</label>
-                                    <input
-                                        name="last_name"
-                                        value={form.last_name}
-                                        onChange={handleChange}
-                                        required
-                                    />
-                                    <label>Date of Birth</label>
-                                    <input
-                                        type="date"
-                                        name="date_of_birth"
-                                        value={form.date_of_birth}
-                                        onChange={handleChange}
-                                    />
-                                    <label>Sex</label>
-                                    <select
-                                        name="sex"
-                                        value={form.sex}
-                                        onChange={handleChange}
-                                    >
-                                        <option value="">Select</option>
-                                        <option value="male">Male</option>
-                                        <option value="female">Female</option>
-                                        <option value="other">Other</option>
-                                    </select>
-                                </div>
-                                <div className="modal-section">
-                                    <label>Student ID</label>
-                                    <input
-                                        name="student_id"
-                                        value={form.student_id}
-                                        readOnly
-                                    />
-                                    <label>Course</label>
-                                    <label>Course</label>
-                                    <select
-                                        name="course_id"
-                                        value={form.course_id}
-                                        onChange={handleChange}
-                                        required
-                                    >
-                                        <option value="">Select course</option>
-                                        {courseOptions.map((course) => (
-                                            <option
-                                                key={course.course_id}
-                                                value={course.course_id}
+
+                                <div className="form-section">
+                                    <div className="section-heading">
+                                        <h3>Personal Info</h3>
+                                    </div>
+                                    <div className="grid grid--three">
+                                        <input
+                                            name="first_name"
+                                            value={form.first_name}
+                                            onChange={handleChange}
+                                            placeholder="First Name"
+                                            required
+                                        />
+                                        <input
+                                            name="middle_name"
+                                            value={form.middle_name}
+                                            onChange={handleChange}
+                                            placeholder="Middle Name"
+                                        />
+                                        <input
+                                            name="last_name"
+                                            value={form.last_name}
+                                            onChange={handleChange}
+                                            placeholder="Last Name"
+                                            required
+                                        />
+                                    </div>
+                                    <div className="grid grid--two">
+                                        <div className="input-with-icon">
+                                            <input
+                                                type="date"
+                                                name="date_of_birth"
+                                                value={form.date_of_birth}
+                                                onChange={handleChange}
+                                                placeholder="Date of Birth"
+                                            />
+                                        </div>
+                                        <div className="select-field">
+                                            <select
+                                                name="sex"
+                                                value={form.sex}
+                                                onChange={handleChange}
                                             >
-                                                {course.course_name ?? course.name}
-                                            </option>
-                                        ))}
-                                    </select>
-                                    <label>Department</label>
-                                    <select
-                                        name="department_id"
-                                        value={form.department_id}
-                                        onChange={handleChange}
-                                        required
-                                    >
-                                        <option value="">Select department</option>
-                                        {departmentOptions.map((dept) => (
-                                            <option
-                                                key={dept.department_id}
-                                                value={dept.department_id}
-                                            >
-                                                {dept.name}
-                                            </option>
-                                        ))}
-                                    </select>
-                                    <label>Year Level</label>
-                                    <select
-                                        name="year_level"
-                                        value={form.year_level}
-                                        onChange={handleChange}
-                                    >
-                                        <option value="">Select</option>
-                                        <option value="1st">1st</option>
-                                        <option value="2nd">2nd</option>
-                                        <option value="3rd">3rd</option>
-                                        <option value="4th">4th</option>
-                                    </select>
+                                                <option value="">Sex</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div className="modal-section">
-                                    <label>Email Address</label>
-                                    <input
-                                        name="email"
-                                        value={form.email}
-                                        onChange={handleChange}
-                                        required
-                                    />
-                                    <label>Phone Number</label>
-                                    <input
-                                        name="phone"
-                                        value={form.phone}
-                                        onChange={handleChange}
-                                    />
-                                    <label>Address</label>
+
+                                <div className="form-section">
+                                    <div className="section-heading">
+                                        <h3>Academic Info</h3>
+                                    </div>
+                                    <div className="grid grid--three">
+                                        <input
+                                            name="student_id"
+                                            value={form.student_id}
+                                            onChange={handleChange}
+                                            placeholder="Student ID"
+                                            readOnly
+                                        />
+                                        <div className="select-field">
+                                            <select
+                                                name="course_id"
+                                                value={form.course_id}
+                                                onChange={handleChange}
+                                                required
+                                            >
+                                                <option value="">Course</option>
+                                                {courseOptions.map((course) => (
+                                                    <option
+                                                        key={course.course_id}
+                                                        value={course.course_id}
+                                                    >
+                                                        {course.course_name ?? course.name}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+                                        <div className="select-field">
+                                            <select
+                                                name="department_id"
+                                                value={form.department_id}
+                                                onChange={handleChange}
+                                                required
+                                            >
+                                                <option value="">Department</option>
+                                                {departmentOptions.map((dept) => (
+                                                    <option
+                                                        key={dept.department_id}
+                                                        value={dept.department_id}
+                                                    >
+                                                        {dept.name}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div className="grid grid--two">
+                                        <div className="select-field">
+                                            <select
+                                                name="year_level"
+                                                value={form.year_level}
+                                                onChange={handleChange}
+                                            >
+                                                <option value="">Year Level</option>
+                                                <option value="1st">1st</option>
+                                                <option value="2nd">2nd</option>
+                                                <option value="3rd">3rd</option>
+                                                <option value="4th">4th</option>
+                                            </select>
+                                        </div>
+                                        <div className="select-field">
+                                            <select
+                                                name="academic_year_id"
+                                                value={form.academic_year_id}
+                                                onChange={handleChange}
+                                                required
+                                            >
+                                                <option value="">Academic Year</option>
+                                                {academicYearOptions.map((year) => (
+                                                    <option
+                                                        key={year.academic_year_id}
+                                                        value={year.academic_year_id}
+                                                    >
+                                                        {year.year}
+                                                    </option>
+                                                ))}
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="form-section">
+                                    <div className="section-heading">
+                                        <h3>Contact Info</h3>
+                                    </div>
+                                    <div className="grid grid--two">
+                                        <input
+                                            name="email"
+                                            value={form.email}
+                                            onChange={handleChange}
+                                            placeholder="Email Address"
+                                            required
+                                        />
+                                        <input
+                                            name="phone"
+                                            value={form.phone}
+                                            onChange={handleChange}
+                                            placeholder="Phone Number"
+                                        />
+                                    </div>
                                     <input
                                         name="address"
                                         value={form.address}
                                         onChange={handleChange}
+                                        placeholder="Address"
                                     />
                                 </div>
-                                <div className="modal-section">
-                                    <label>Academic Year</label>
-                                    <select
-                                        name="academic_year_id"
-                                        value={form.academic_year_id}
-                                        onChange={handleChange}
-                                        required
-                                    >
-                                        <option value="">Select academic year</option>
-                                        {academicYearOptions.map((year) => (
-                                            <option
-                                                key={year.academic_year_id}
-                                                value={year.academic_year_id}
-                                            >
-                                                {year.year}
-                                            </option>
-                                        ))}
-                                    </select>
-                                </div>
-                                <div style={{ marginTop: 16 }}>
+
+                                <div className="modal-actions">
                                     <button
                                         type="button"
+                                        className="btn-secondary"
                                         onClick={() => {
                                             setShowModal(false);
                                             setEditId(null);
@@ -498,20 +632,11 @@ function Student() {
                                             setAvatar(null);
                                             setAvatarPreview(null);
                                         }}
-                                        style={{ marginRight: 8 }}
                                     >
                                         Cancel
                                     </button>
-                                    <button
-                                        type="submit"
-                                        style={{
-                                            background: "#0d6efd",
-                                            color: "#fff",
-                                        }}
-                                    >
-                                        {editId
-                                            ? "Update Student"
-                                            : "Add Student"}
+                                    <button type="submit" className="btn-primary">
+                                        {editId ? "Update Student" : "Add Student"}
                                     </button>
                                 </div>
                             </form>

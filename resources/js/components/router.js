@@ -8,17 +8,19 @@ import Student from "./student";
 import Archive from "./archive";
 import Reports from "./report";
 import Settings from "./settings";
+import Profile from "./profile";
 
 const AppRouter = () => (
     <Router>
         <Routes>
-            <Route path="/" element={<Login />} />
+            <Route path="/login" element={<Login />} />
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/faculty" element={<Faculty />} />
             <Route path="/student" element={<Student />} />
             <Route path="/archive" element={<Archive />} />
             <Route path="/reports" element={<Reports />} />
             <Route path="/setting" element={<Settings />} />
+            <Route path="/profile" element={<Profile />} />
         </Routes>
     </Router>
 );

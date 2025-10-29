@@ -11,9 +11,19 @@ class AcademicYearController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function index()
+    public function index(Request $request)
     {
-        return response()->json(AcademicYear::orderByDesc('start_date')->get());
+        $query = AcademicYear::query()->orderByDesc('start_date');
+
+        if ($request->boolean('include_archived')) {
+            $query->withTrashed();
+        }
+
+        if ($request->boolean('only_archived')) {
+            $query->onlyTrashed();
+        }
+
+        return response()->json($query->get());
     }
 
     /**
@@ -44,7 +54,7 @@ class AcademicYearController extends Controller
      */
     public function show($id)
     {
-        $academicYear = AcademicYear::findOrFail($id);
+        $academicYear = AcademicYear::withTrashed()->findOrFail($id);
 
         return response()->json($academicYear);
     }
@@ -54,7 +64,7 @@ class AcademicYearController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $academicYear = AcademicYear::findOrFail($id);
+        $academicYear = AcademicYear::withTrashed()->findOrFail($id);
 
         $validated = $request->validate([
             'start_date' => 'sometimes|required|date',
@@ -88,9 +98,24 @@ class AcademicYearController extends Controller
      */
     public function destroy($id)
     {
-        $academicYear = AcademicYear::findOrFail($id);
+        $academicYear = AcademicYear::withTrashed()->findOrFail($id);
+
+        if ($academicYear->trashed()) {
+            $academicYear->forceDelete();
+
+            return response()->json(['message' => 'Academic year permanently deleted']);
+        }
+
         $academicYear->delete();
 
-        return response()->json(null, 204);
+        return response()->json(['message' => 'Academic year archived']);
+    }
+
+    public function restore($id)
+    {
+        $academicYear = AcademicYear::onlyTrashed()->findOrFail($id);
+        $academicYear->restore();
+
+        return response()->json(['message' => 'Academic year restored']);
     }
 }

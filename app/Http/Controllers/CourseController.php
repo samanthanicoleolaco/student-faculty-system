@@ -10,9 +10,19 @@ class CourseController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function index()
+    public function index(Request $request)
     {
-        return response()->json(Course::with('department')->get());
+        $query = Course::query()->with('department');
+
+        if ($request->boolean('include_archived')) {
+            $query->withTrashed();
+        }
+
+        if ($request->boolean('only_archived')) {
+            $query->onlyTrashed();
+        }
+
+        return response()->json($query->get());
     }
 
     /**
@@ -38,7 +48,7 @@ class CourseController extends Controller
      */
     public function show($id)
     {
-        $course = Course::with('department')->findOrFail($id);
+        $course = Course::withTrashed()->with('department')->findOrFail($id);
 
         return response()->json($course);
     }
@@ -48,7 +58,7 @@ class CourseController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $course = Course::findOrFail($id);
+        $course = Course::withTrashed()->findOrFail($id);
 
         $validated = $request->validate([
             'course_name' => 'sometimes|required|string',
@@ -69,9 +79,24 @@ class CourseController extends Controller
      */
     public function destroy($id)
     {
-        $course = Course::findOrFail($id);
+        $course = Course::withTrashed()->findOrFail($id);
+
+        if ($course->trashed()) {
+            $course->forceDelete();
+
+            return response()->json(['message' => 'Course permanently deleted']);
+        }
+
         $course->delete();
 
-        return response()->json(null, 204);
+        return response()->json(['message' => 'Course archived']);
+    }
+
+    public function restore($id)
+    {
+        $course = Course::onlyTrashed()->findOrFail($id);
+        $course->restore();
+
+        return response()->json(['message' => 'Course restored']);
     }
 }

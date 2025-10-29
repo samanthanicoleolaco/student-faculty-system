@@ -10,9 +10,19 @@ class DepartmentController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function index()
+    public function index(Request $request)
     {
-        return response()->json(Department::with('facultyHead')->get());
+        $query = Department::query()->with('facultyHead');
+
+        if ($request->boolean('include_archived')) {
+            $query->withTrashed();
+        }
+
+        if ($request->boolean('only_archived')) {
+            $query->onlyTrashed();
+        }
+
+        return response()->json($query->get());
     }
 
     /**
@@ -36,7 +46,7 @@ class DepartmentController extends Controller
      */
     public function show($id)
     {
-        $department = Department::with('facultyHead')->findOrFail($id);
+        $department = Department::withTrashed()->with('facultyHead')->findOrFail($id);
 
         return response()->json($department);
     }
@@ -46,7 +56,7 @@ class DepartmentController extends Controller
      */
     public function update(Request $request, $id)
     {
-        $department = Department::findOrFail($id);
+        $department = Department::withTrashed()->findOrFail($id);
 
         $validated = $request->validate([
             'name' => 'required|string',
@@ -63,9 +73,24 @@ class DepartmentController extends Controller
      */
     public function destroy($id)
     {
-        $department = Department::findOrFail($id);
+        $department = Department::withTrashed()->findOrFail($id);
+
+        if ($department->trashed()) {
+            $department->forceDelete();
+
+            return response()->json(['message' => 'Department permanently deleted']);
+        }
+
         $department->delete();
 
-        return response()->json(null, 204);
+        return response()->json(['message' => 'Department archived']);
+    }
+
+    public function restore($id)
+    {
+        $department = Department::onlyTrashed()->findOrFail($id);
+        $department->restore();
+
+        return response()->json(['message' => 'Department restored']);
     }
 }

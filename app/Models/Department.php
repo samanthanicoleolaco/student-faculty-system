@@ -16,6 +16,6 @@ class Department extends Model
 
     public function facultyHead()
     {
-        return $this->belongsTo(Faculty::class, 'faculty_head_id', 'faculty_id');
+        return $this->belongsTo(Faculty::class, 'faculty_head_id', 'faculty_id')->withTrashed();
     }
 }

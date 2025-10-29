@@ -29,7 +29,12 @@ use App\Http\Controllers\AcademicYearController;
 Route::post('/admin/login', [AdminLoginController::class, 'login']);
 
 Route::apiResource('students', StudentController::class);
+Route::post('students/{student}/restore', [StudentController::class, 'restore']);
 Route::apiResource('faculty', FacultyController::class);
+Route::post('faculty/{faculty}/restore', [FacultyController::class, 'restore']);
 Route::apiResource('courses', CourseController::class);
+Route::post('courses/{course}/restore', [CourseController::class, 'restore']);
 Route::apiResource('departments', DepartmentController::class);
+Route::post('departments/{department}/restore', [DepartmentController::class, 'restore']);
 Route::apiResource('academic-years', AcademicYearController::class);
+Route::post('academic-years/{academic_year}/restore', [AcademicYearController::class, 'restore']);

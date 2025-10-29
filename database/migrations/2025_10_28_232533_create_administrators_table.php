@@ -17,6 +17,9 @@ class CreateAdministratorsTable extends Migration
             $table->bigIncrements('admin_id');
             $table->string('username')->unique();
             $table->string('password');
+            $table->timestamp('last_login_at')->nullable();
+            $table->string('last_login_ip')->nullable();
+            $table->text('last_login_user_agent')->nullable();
             $table->timestamps();
             $table->softDeletes();
         });

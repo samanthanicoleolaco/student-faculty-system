@@ -15,10 +15,19 @@ class StudentController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function index()
+    public function index(Request $request)
     {
-        // List all students
-        return Student::with(['courseRelation', 'departmentRelation', 'academicYear'])->get();
+        $query = Student::query()->with(['courseRelation', 'departmentRelation', 'academicYear']);
+
+        if ($request->boolean('include_archived')) {
+            $query->withTrashed();
+        }
+
+        if ($request->boolean('only_archived')) {
+            $query->onlyTrashed();
+        }
+
+        return $query->get();
     }
 
     /**
@@ -64,7 +73,7 @@ class StudentController extends Controller
     public function show($id)
     {
         // Show a single student
-        $student = Student::findOrFail($id);
+        $student = Student::withTrashed()->findOrFail($id);
         return response()->json($student);
     }
 
@@ -78,7 +87,7 @@ class StudentController extends Controller
     public function update(Request $request, $id)
     {
         // Update student
-        $student = \App\Models\Student::findOrFail($id);
+        $student = Student::withTrashed()->findOrFail($id);
         $validated = $request->validate([
             'first_name' => 'sometimes|required|string',
             'last_name' => 'sometimes|required|string',
@@ -110,11 +119,24 @@ class StudentController extends Controller
      */
     public function destroy($id)
     {
-        // Delete student
-        $student = \App\Models\Student::findOrFail($id);
+        $student = Student::withTrashed()->findOrFail($id);
+
+        if ($student->trashed()) {
+            $student->forceDelete();
+
+            return response()->json(['message' => 'Student permanently deleted']);
+        }
+
         $student->delete();
-        return response()->json(['message' => 'Student deleted']);
+
+        return response()->json(['message' => 'Student archived']);
     }
-        //
+
+    public function restore($id)
+    {
+        $student = Student::onlyTrashed()->findOrFail($id);
+        $student->restore();
+
+        return response()->json(['message' => 'Student restored']);
     }
-// ...existing code...
+}

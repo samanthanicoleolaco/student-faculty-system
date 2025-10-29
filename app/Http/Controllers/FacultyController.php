@@ -11,10 +11,19 @@ class FacultyController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function index()
+    public function index(Request $request)
     {
-        // List all faculty
-        return \App\Models\Faculty::all();
+        $query = \App\Models\Faculty::query();
+
+        if ($request->boolean('include_archived')) {
+            $query->withTrashed();
+        }
+
+        if ($request->boolean('only_archived')) {
+            $query->onlyTrashed();
+        }
+
+        return $query->get();
     }
 
     /**
@@ -53,7 +62,7 @@ class FacultyController extends Controller
     public function show($id)
     {
         // Show a single faculty
-        $faculty = \App\Models\Faculty::findOrFail($id);
+        $faculty = \App\Models\Faculty::withTrashed()->findOrFail($id);
         return response()->json($faculty);
     }
 
@@ -67,7 +76,7 @@ class FacultyController extends Controller
     public function update(Request $request, $id)
     {
         // Update faculty
-        $faculty = \App\Models\Faculty::findOrFail($id);
+        $faculty = \App\Models\Faculty::withTrashed()->findOrFail($id);
         $validated = $request->validate([
             'first_name' => 'sometimes|required|string',
             'middle_name' => 'nullable|string',
@@ -94,11 +103,24 @@ class FacultyController extends Controller
      */
     public function destroy($id)
     {
-        // Delete faculty
-        $faculty = \App\Models\Faculty::findOrFail($id);
+        $faculty = \App\Models\Faculty::withTrashed()->findOrFail($id);
+
+        if ($faculty->trashed()) {
+            $faculty->forceDelete();
+
+            return response()->json(['message' => 'Faculty permanently deleted']);
+        }
+
         $faculty->delete();
-        return response()->json(['message' => 'Faculty deleted']);
+
+        return response()->json(['message' => 'Faculty archived']);
     }
-        //
+
+    public function restore($id)
+    {
+        $faculty = \App\Models\Faculty::onlyTrashed()->findOrFail($id);
+        $faculty->restore();
+
+        return response()->json(['message' => 'Faculty restored']);
     }
-// ...existing code...
+}
