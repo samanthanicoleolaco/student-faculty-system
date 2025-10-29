@@ -12,7 +12,11 @@ class Administrator extends Model implements AuthenticatableContract
     protected $table = 'administrators';
     protected $primaryKey = 'admin_id';
     protected $fillable = [
-        'username', 'password',
+        'username',
+        'password',
+        'last_login_at',
+        'last_login_ip',
+        'last_login_user_agent',
     ];
     public $timestamps = true;
 }

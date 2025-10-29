@@ -27,6 +27,9 @@ use App\Http\Controllers\DepartmentController;
 use App\Http\Controllers\AcademicYearController;
 
 Route::post('/admin/login', [AdminLoginController::class, 'login']);
+Route::get('/profile', [AdminLoginController::class, 'profile']);
+Route::put('/profile', [AdminLoginController::class, 'updateProfile']);
+Route::post('/profile/password', [AdminLoginController::class, 'updatePassword']);
 
 Route::apiResource('students', StudentController::class);
 Route::post('students/{student}/restore', [StudentController::class, 'restore']);

@@ -21,6 +21,9 @@ const Login = () => {
             });
             const data = await response.json();
             if (data.success) {
+                if (typeof window !== "undefined" && data.last_login_at) {
+                    window.localStorage.setItem("profile_last_login_at", data.last_login_at);
+                }
                 window.location.href = "/dashboard";
             } else {
                 setError(data.message || "Login failed");
