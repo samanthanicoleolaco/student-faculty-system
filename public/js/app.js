@@ -13943,7 +13943,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".faculty-page {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.page-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0 0.25rem;\n}\n\n.page-title {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.page-title h1 {\n  margin: 0;\n  font-size: 1.65rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.page-title span {\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.page-icon {\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.page-pill {\n  background: rgba(13, 110, 253, 0.1);\n  color: #0d6efd;\n  padding: 0.35rem 0.85rem;\n  border-radius: 999px;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.faculty-card {\n  background: #fff;\n  border-radius: 16px;\n  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);\n  padding: 1.75rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.faculty-card__header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.card-heading {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.card-heading__icon {\n  width: 50px;\n  height: 50px;\n  border-radius: 14px;\n  background: rgba(99, 102, 241, 0.14);\n  color: #4f46e5;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.card-heading h2 {\n  margin: 0;\n  font-size: 1.25rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.card-heading p {\n  margin: 0;\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #0d6efd;\n  color: #fff;\n  border: none;\n  border-radius: 12px;\n  padding: 0.6rem 1.3rem;\n  font-weight: 600;\n  cursor: pointer;\n  transition: transform 0.2s ease;\n}\n\n.btn-primary:hover {\n  transform: translateY(-1px);\n}\n\n.faculty-card__controls {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n  align-items: center;\n}\n\n.control {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #f8fafc;\n  border: 1px solid #e2e8f0;\n  border-radius: 12px;\n  padding: 0.55rem 0.9rem;\n  color: #0f172a;\n}\n\n.control input,\n.control select {\n  border: none;\n  background: transparent;\n  outline: none;\n  font-size: 0.9rem;\n  color: inherit;\n}\n\n.control select {\n  padding-right: 1rem;\n}\n\n.stats-chip {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.4rem;\n  background: rgba(79, 70, 229, 0.12);\n  color: #4f46e5;\n  border-radius: 999px;\n  padding: 0.45rem 0.9rem;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.table-wrapper {\n  width: 100%;\n  overflow-x: auto;\n}\n\n.faculty-table {\n  width: 100%;\n  border-collapse: collapse;\n  min-width: 680px;\n}\n\n.faculty-table th {\n  text-align: left;\n  font-size: 0.8rem;\n  letter-spacing: 0.03em;\n  color: #64748b;\n  text-transform: uppercase;\n  font-weight: 600;\n  padding: 0.75rem 0.5rem;\n}\n\n.faculty-table td {\n  padding: 0.85rem 0.5rem;\n  border-top: 1px solid #e2e8f0;\n  font-size: 0.95rem;\n  color: #1f2937;\n}\n\n.table-actions {\n  display: flex;\n  gap: 0.5rem;\n}\n\n.action-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 0.35rem;\n  min-height: 32px;\n  padding: 0.35rem 0.95rem;\n  border-radius: 999px;\n  font-size: 0.82rem;\n  font-weight: 600;\n  line-height: 1;\n  border: 1px solid transparent;\n  background: #fff;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;\n}\n\n.action-pill svg {\n  width: 16px;\n  height: 16px;\n}\n\n.action-pill--edit {\n  color: #4338ca;\n  border-color: rgba(99, 102, 241, 0.25);\n  background: rgba(99, 102, 241, 0.08);\n}\n\n.action-pill--archive {\n  color: #047857;\n  border-color: rgba(16, 185, 129, 0.3);\n  background: rgba(16, 185, 129, 0.1);\n}\n\n.action-pill--edit:hover,\n.action-pill--archive:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.12);\n}\n\n.status-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.35rem 0.75rem;\n  border-radius: 999px;\n  font-size: 0.75rem;\n  font-weight: 600;\n  background: rgba(148, 163, 184, 0.15);\n  color: #475569;\n}\n\n.status-pill--active {\n  background: rgba(34, 197, 94, 0.15);\n  color: #16a34a;\n}\n\n.status-pill--inactive,\n.status-pill--terminated {\n  background: rgba(248, 113, 113, 0.15);\n  color: #dc2626;\n}\n\n.empty-row {\n  text-align: center;\n  padding: 2rem 0;\n  color: #94a3b8;\n}\n\n.modal-overlay {\n  position: fixed;\n  inset: 0;\n  background: rgba(15, 23, 42, 0.35);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  z-index: 999;\n  padding: 1.5rem;\n}\n\n.modal-content {\n  background: #fff;\n  border-radius: 18px;\n  width: min(860px, 100%);\n  max-height: 90vh;\n  overflow-y: auto;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.15);\n  padding: 2rem 2.5rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.modal-header h2 {\n  margin: 0;\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.modal-header p {\n  margin: 0.35rem 0 0;\n  color: #64748b;\n  font-size: 0.95rem;\n}\n\n.faculty-form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.form-section {\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.form-section h3 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.section-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.upload-field {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.upload-field input[type=file] {\n  display: none;\n}\n\n.upload-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.5rem 1rem;\n  border-radius: 999px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  color: #1f2937;\n  font-size: 0.85rem;\n  cursor: pointer;\n  font-weight: 500;\n}\n\n.avatar-preview {\n  width: 72px;\n  height: 72px;\n  border-radius: 50%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  border: 2px solid rgba(13, 110, 253, 0.25);\n}\n\n.grid {\n  display: grid;\n  gap: 0.85rem;\n}\n\n.grid--one {\n  grid-template-columns: 1fr;\n}\n\n.grid--two {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n\n.grid--three {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n\n@media (max-width: 900px) {\n  .grid--three {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 640px) {\n  .grid--two,\n  .grid--three {\n    grid-template-columns: 1fr;\n  }\n}\n.faculty-form input,\n.faculty-form select {\n  width: 100%;\n  padding: 0.6rem 0.85rem;\n  border-radius: 12px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  font-size: 0.9rem;\n  color: #0f172a;\n  outline: none;\n  transition: border 0.2s ease, box-shadow 0.2s ease;\n}\n\n.faculty-form input:focus,\n.faculty-form select:focus {\n  border-color: #0d6efd;\n  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);\n}\n\n.input-with-icon {\n  position: relative;\n}\n\n.select-field select {\n  -webkit-appearance: none;\n     -moz-appearance: none;\n          appearance: none;\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2364758b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' class='feather feather-chevron-down'%3E%3Cpolyline points='6 8 10 12 14 8'%3E%3C/polyline%3E%3C/svg%3E\");\n  background-repeat: no-repeat;\n  background-position: right 0.75rem center;\n  background-size: 16px;\n}\n\n.modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 0.75rem;\n  padding-top: 1rem;\n  border-top: 1px solid #e2e8f0;\n}\n\n.btn-secondary {\n  background: #f8fafc;\n  border: 1px solid #dbe1ea;\n  color: #475569;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  font-weight: 500;\n  cursor: pointer;\n}\n\n.btn-secondary:hover {\n  background: #e2e8f0;\n}\n\n.modal-content .btn-primary {\n  padding: 0.55rem 1.25rem;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".faculty-page {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.page-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0 0.25rem;\n}\n\n.page-title {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.page-title h1 {\n  margin: 0;\n  font-size: 1.65rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.page-title span {\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.page-icon {\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.page-pill {\n  background: rgba(13, 110, 253, 0.1);\n  color: #0d6efd;\n  padding: 0.35rem 0.85rem;\n  border-radius: 999px;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.faculty-card {\n  background: #fff;\n  border-radius: 16px;\n  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);\n  padding: 1.75rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.faculty-card__header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.card-heading {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.card-heading__icon {\n  width: 50px;\n  height: 50px;\n  border-radius: 14px;\n  background: rgba(99, 102, 241, 0.14);\n  color: #4f46e5;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.card-heading h2 {\n  margin: 0;\n  font-size: 1.25rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.card-heading p {\n  margin: 0;\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #0d6efd;\n  color: #fff;\n  border: none;\n  border-radius: 12px;\n  padding: 0.6rem 1.3rem;\n  font-weight: 600;\n  cursor: pointer;\n  transition: transform 0.2s ease;\n}\n\n.btn-primary:hover {\n  transform: translateY(-1px);\n}\n\n.faculty-card__controls {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n  align-items: center;\n}\n\n.control {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #f8fafc;\n  border: 1px solid #e2e8f0;\n  border-radius: 12px;\n  padding: 0.55rem 0.9rem;\n  color: #0f172a;\n}\n\n.control input,\n.control select {\n  border: none;\n  background: transparent;\n  outline: none;\n  font-size: 0.9rem;\n  color: inherit;\n}\n\n.control select {\n  padding-right: 1rem;\n}\n\n.stats-chip {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.4rem;\n  background: rgba(79, 70, 229, 0.12);\n  color: #4f46e5;\n  border-radius: 999px;\n  padding: 0.45rem 0.9rem;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.table-wrapper {\n  width: 100%;\n  overflow-x: auto;\n}\n\n.faculty-table {\n  width: 100%;\n  border-collapse: collapse;\n  min-width: 680px;\n}\n\n.faculty-table th {\n  text-align: left;\n  font-size: 0.8rem;\n  letter-spacing: 0.03em;\n  color: #64748b;\n  text-transform: uppercase;\n  font-weight: 600;\n  padding: 0.75rem 0.5rem;\n}\n\n.faculty-table td {\n  padding: 0.85rem 0.5rem;\n  border-top: 1px solid #e2e8f0;\n  font-size: 0.95rem;\n  color: #1f2937;\n}\n\n.faculty-name {\n  display: flex;\n  align-items: center;\n  gap: 0.75rem;\n}\n\n.faculty-name .avatar-thumb {\n  width: 40px;\n  height: 40px;\n  border-radius: 50%;\n  overflow: hidden;\n  background: #e2e8f0;\n  flex-shrink: 0;\n}\n\n.faculty-name .avatar-thumb img {\n  width: 100%;\n  height: 100%;\n  -o-object-fit: cover;\n     object-fit: cover;\n}\n\n.table-actions {\n  display: flex;\n  gap: 0.5rem;\n}\n\n.action-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 0.35rem;\n  min-height: 32px;\n  padding: 0.35rem 0.95rem;\n  border-radius: 999px;\n  font-size: 0.82rem;\n  font-weight: 600;\n  line-height: 1;\n  border: 1px solid transparent;\n  background: #fff;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;\n}\n\n.action-pill svg {\n  width: 16px;\n  height: 16px;\n}\n\n.action-pill--edit {\n  color: #4338ca;\n  border-color: rgba(99, 102, 241, 0.25);\n  background: rgba(99, 102, 241, 0.08);\n}\n\n.action-pill--archive {\n  color: #047857;\n  border-color: rgba(16, 185, 129, 0.3);\n  background: rgba(16, 185, 129, 0.1);\n}\n\n.action-pill--edit:hover,\n.action-pill--archive:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.12);\n}\n\n.status-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.35rem 0.75rem;\n  border-radius: 999px;\n  font-size: 0.75rem;\n  font-weight: 600;\n  background: rgba(148, 163, 184, 0.15);\n  color: #475569;\n}\n\n.status-pill--active {\n  background: rgba(34, 197, 94, 0.15);\n  color: #16a34a;\n}\n\n.status-pill--inactive,\n.status-pill--terminated {\n  background: rgba(248, 113, 113, 0.15);\n  color: #dc2626;\n}\n\n.empty-row {\n  text-align: center;\n  padding: 2rem 0;\n  color: #94a3b8;\n}\n\n.modal-overlay {\n  position: fixed;\n  inset: 0;\n  background: rgba(15, 23, 42, 0.35);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  z-index: 999;\n  padding: 1.5rem;\n}\n\n.modal-content {\n  background: #fff;\n  border-radius: 18px;\n  width: min(860px, 100%);\n  max-height: 90vh;\n  overflow-y: auto;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.15);\n  padding: 2rem 2.5rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.modal-header h2 {\n  margin: 0;\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.modal-header p {\n  margin: 0.35rem 0 0;\n  color: #64748b;\n  font-size: 0.95rem;\n}\n\n.faculty-form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.form-section {\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.form-section h3 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.section-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.upload-field {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.upload-field input[type=file] {\n  display: none;\n}\n\n.upload-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.5rem 1rem;\n  border-radius: 999px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  color: #1f2937;\n  font-size: 0.85rem;\n  cursor: pointer;\n  font-weight: 500;\n}\n\n.avatar-preview {\n  width: 72px;\n  height: 72px;\n  border-radius: 50%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  border: 2px solid rgba(13, 110, 253, 0.25);\n}\n\n.grid {\n  display: grid;\n  gap: 0.85rem;\n}\n\n.grid--one {\n  grid-template-columns: 1fr;\n}\n\n.grid--two {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n\n.grid--three {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n\n@media (max-width: 900px) {\n  .grid--three {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 640px) {\n  .grid--two,\n  .grid--three {\n    grid-template-columns: 1fr;\n  }\n}\n.faculty-form input,\n.faculty-form select {\n  width: 100%;\n  padding: 0.6rem 0.85rem;\n  border-radius: 12px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  font-size: 0.9rem;\n  color: #0f172a;\n  outline: none;\n  transition: border 0.2s ease, box-shadow 0.2s ease;\n}\n\n.faculty-form input:focus,\n.faculty-form select:focus {\n  border-color: #0d6efd;\n  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);\n}\n\n.input-with-icon {\n  position: relative;\n}\n\n.select-field select {\n  -webkit-appearance: none;\n     -moz-appearance: none;\n          appearance: none;\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2364758b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' class='feather feather-chevron-down'%3E%3Cpolyline points='6 8 10 12 14 8'%3E%3C/polyline%3E%3C/svg%3E\");\n  background-repeat: no-repeat;\n  background-position: right 0.75rem center;\n  background-size: 16px;\n}\n\n.modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 0.75rem;\n  padding-top: 1rem;\n  border-top: 1px solid #e2e8f0;\n}\n\n.btn-secondary {\n  background: #f8fafc;\n  border: 1px solid #dbe1ea;\n  color: #475569;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  font-weight: 500;\n  cursor: pointer;\n}\n\n.btn-secondary:hover {\n  background: #e2e8f0;\n}\n\n.modal-content .btn-primary {\n  padding: 0.55rem 1.25rem;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -14087,7 +14087,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".student-page {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.page-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0 0.25rem;\n}\n\n.page-title {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.page-title h2 {\n  margin: 0;\n  font-size: 1.65rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.page-title span {\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.page-icon {\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.page-pill {\n  background: rgba(13, 110, 253, 0.1);\n  color: #0d6efd;\n  padding: 0.35rem 0.85rem;\n  border-radius: 999px;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.student-card {\n  background: #fff;\n  border-radius: 16px;\n  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.08);\n  padding: 1.75rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.student-card__header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.card-heading {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.card-heading__icon {\n  width: 50px;\n  height: 50px;\n  border-radius: 14px;\n  background: rgba(99, 102, 241, 0.14);\n  color: #4f46e5;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.card-heading h3 {\n  margin: 0;\n  font-size: 1.25rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.card-heading p {\n  margin: 0;\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #4c1d95;\n  color: #fff;\n  border: none;\n  border-radius: 12px;\n  padding: 0.6rem 1.3rem;\n  font-weight: 600;\n  cursor: pointer;\n  transition: transform 0.2s ease;\n}\n\n.btn-primary:hover {\n  transform: translateY(-1px);\n}\n\n.student-toolbar {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n  align-items: center;\n}\n\n.control {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #f8fafc;\n  border: 1px solid #e2e8f0;\n  border-radius: 12px;\n  padding: 0.55rem 0.9rem;\n  color: #0f172a;\n}\n\n.control input,\n.control select {\n  border: none;\n  background: transparent;\n  outline: none;\n  font-size: 0.9rem;\n  color: inherit;\n}\n\n.control select {\n  padding-right: 1rem;\n}\n\n.table-wrapper {\n  width: 100%;\n  overflow-x: auto;\n}\n\n.student-table {\n  width: 100%;\n  border-collapse: collapse;\n  min-width: 720px;\n}\n\n.student-table th {\n  text-align: left;\n  font-size: 0.8rem;\n  letter-spacing: 0.03em;\n  color: #64748b;\n  text-transform: uppercase;\n  font-weight: 600;\n  padding: 0.75rem 0.5rem;\n}\n\n.student-table td {\n  padding: 0.85rem 0.5rem;\n  border-top: 1px solid #e2e8f0;\n  font-size: 0.95rem;\n  color: #1f2937;\n}\n\n.action-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 0.35rem;\n  min-height: 32px;\n  padding: 0.35rem 0.95rem;\n  border-radius: 999px;\n  font-size: 0.82rem;\n  font-weight: 600;\n  line-height: 1;\n  border: 1px solid transparent;\n  background: #fff;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;\n}\n\n.action-pill svg {\n  width: 16px;\n  height: 16px;\n}\n\n.action-pill--edit {\n  color: #4338ca;\n  border-color: rgba(99, 102, 241, 0.25);\n  background: rgba(99, 102, 241, 0.08);\n}\n\n.action-pill--archive {\n  color: #047857;\n  border-color: rgba(16, 185, 129, 0.3);\n  background: rgba(16, 185, 129, 0.1);\n}\n\n.action-pill--edit:hover,\n.action-pill--archive:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.12);\n}\n\n.modal-overlay {\n  position: fixed;\n  inset: 0;\n  background: rgba(15, 23, 42, 0.35);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  z-index: 999;\n  padding: 1.5rem;\n}\n\n.modal-content {\n  background: #fff;\n  border-radius: 18px;\n  width: min(880px, 100%);\n  max-height: 90vh;\n  overflow-y: auto;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.15);\n  padding: 2rem 2.5rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.modal-header h2 {\n  margin: 0;\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.modal-header p {\n  margin: 0.35rem 0 0;\n  color: #64748b;\n  font-size: 0.95rem;\n}\n\n.student-form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.form-section {\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.form-section h3 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.section-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.upload-field {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.upload-field input[type=file] {\n  display: none;\n}\n\n.upload-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.5rem 1rem;\n  border-radius: 999px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  color: #1f2937;\n  font-size: 0.85rem;\n  cursor: pointer;\n  font-weight: 500;\n}\n\n.avatar-preview {\n  width: 72px;\n  height: 72px;\n  border-radius: 50%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  border: 2px solid rgba(13, 110, 253, 0.25);\n}\n\n.grid {\n  display: grid;\n  gap: 0.85rem;\n}\n\n.grid--one {\n  grid-template-columns: 1fr;\n}\n\n.grid--two {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n\n.grid--three {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n\n@media (max-width: 900px) {\n  .grid--three {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 640px) {\n  .grid--two,\n  .grid--three {\n    grid-template-columns: 1fr;\n  }\n}\n.student-form input,\n.student-form select {\n  width: 100%;\n  padding: 0.6rem 0.85rem;\n  border-radius: 12px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  font-size: 0.9rem;\n  color: #0f172a;\n  outline: none;\n  transition: border 0.2s ease, box-shadow 0.2s ease;\n}\n\n.student-form input:focus,\n.student-form select:focus {\n  border-color: #0d6efd;\n  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);\n}\n\n.input-with-icon {\n  position: relative;\n}\n\n.select-field select {\n  -webkit-appearance: none;\n     -moz-appearance: none;\n          appearance: none;\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2364758b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' class='feather feather-chevron-down'%3E%3Cpolyline points='6 8 10 12 14 8'%3E%3C/polyline%3E%3C/svg%3E\");\n  background-repeat: no-repeat;\n  background-position: right 0.75rem center;\n  background-size: 16px;\n}\n\n.modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 0.75rem;\n  padding-top: 1rem;\n  border-top: 1px solid #e2e8f0;\n}\n\n.btn-secondary {\n  background: #f8fafc;\n  border: 1px solid #dbe1ea;\n  color: #475569;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  font-weight: 500;\n  cursor: pointer;\n}\n\n.btn-secondary:hover {\n  background: #e2e8f0;\n}\n\n.modal-content .btn-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  border: none;\n  background: #0d6efd;\n  color: #fff;\n  font-weight: 600;\n  cursor: pointer;\n}\n\n.modal-content .btn-primary:hover {\n  filter: brightness(0.95);\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".student-page {\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.page-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 0 0.25rem;\n}\n\n.page-title {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.page-title h2 {\n  margin: 0;\n  font-size: 1.65rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.page-title span {\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.page-icon {\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.page-pill {\n  background: rgba(13, 110, 253, 0.1);\n  color: #0d6efd;\n  padding: 0.35rem 0.85rem;\n  border-radius: 999px;\n  font-size: 0.8rem;\n  font-weight: 600;\n}\n\n.student-card {\n  background: #fff;\n  border-radius: 16px;\n  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.08);\n  padding: 1.75rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.5rem;\n}\n\n.student-card__header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.card-heading {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.card-heading__icon {\n  width: 50px;\n  height: 50px;\n  border-radius: 14px;\n  background: rgba(99, 102, 241, 0.14);\n  color: #4f46e5;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.card-heading h3 {\n  margin: 0;\n  font-size: 1.25rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.card-heading p {\n  margin: 0;\n  font-size: 0.9rem;\n  color: #64748b;\n}\n\n.btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #4c1d95;\n  color: #fff;\n  border: none;\n  border-radius: 12px;\n  padding: 0.6rem 1.3rem;\n  font-weight: 600;\n  cursor: pointer;\n  transition: transform 0.2s ease;\n}\n\n.btn-primary:hover {\n  transform: translateY(-1px);\n}\n\n.student-toolbar {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.75rem;\n  align-items: center;\n}\n\n.control {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.5rem;\n  background: #f8fafc;\n  border: 1px solid #e2e8f0;\n  border-radius: 12px;\n  padding: 0.55rem 0.9rem;\n  color: #0f172a;\n}\n\n.control input,\n.control select {\n  border: none;\n  background: transparent;\n  outline: none;\n  font-size: 0.9rem;\n  color: inherit;\n}\n\n.control select {\n  padding-right: 1rem;\n}\n\n.table-wrapper {\n  width: 100%;\n  overflow-x: auto;\n}\n\n.student-table {\n  width: 100%;\n  border-collapse: collapse;\n  min-width: 720px;\n}\n\n.student-table th {\n  text-align: left;\n  font-size: 0.8rem;\n  letter-spacing: 0.03em;\n  color: #64748b;\n  text-transform: uppercase;\n  font-weight: 600;\n  padding: 0.75rem 0.5rem;\n}\n\n.student-table td {\n  padding: 0.85rem 0.5rem;\n  border-top: 1px solid #e2e8f0;\n  font-size: 0.95rem;\n  color: #1f2937;\n}\n\n.student-name {\n  display: flex;\n  align-items: center;\n  gap: 0.75rem;\n}\n\n.student-name .avatar-thumb {\n  width: 40px;\n  height: 40px;\n  border-radius: 50%;\n  overflow: hidden;\n  background: #e2e8f0;\n  flex-shrink: 0;\n}\n\n.student-name .avatar-thumb img {\n  width: 100%;\n  height: 100%;\n  -o-object-fit: cover;\n     object-fit: cover;\n}\n\n.action-pill {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 0.35rem;\n  min-height: 32px;\n  padding: 0.35rem 0.95rem;\n  border-radius: 999px;\n  font-size: 0.82rem;\n  font-weight: 600;\n  line-height: 1;\n  border: 1px solid transparent;\n  background: #fff;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;\n}\n\n.action-pill svg {\n  width: 16px;\n  height: 16px;\n}\n\n.action-pill--edit {\n  color: #4338ca;\n  border-color: rgba(99, 102, 241, 0.25);\n  background: rgba(99, 102, 241, 0.08);\n}\n\n.action-pill--archive {\n  color: #047857;\n  border-color: rgba(16, 185, 129, 0.3);\n  background: rgba(16, 185, 129, 0.1);\n}\n\n.action-pill--edit:hover,\n.action-pill--archive:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.12);\n}\n\n.modal-overlay {\n  position: fixed;\n  inset: 0;\n  background: rgba(15, 23, 42, 0.35);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  z-index: 999;\n  padding: 1.5rem;\n}\n\n.modal-content {\n  background: #fff;\n  border-radius: 18px;\n  width: min(880px, 100%);\n  max-height: 90vh;\n  overflow-y: auto;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.15);\n  padding: 2rem 2.5rem;\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.modal-header h2 {\n  margin: 0;\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.modal-header p {\n  margin: 0.35rem 0 0;\n  color: #64748b;\n  font-size: 0.95rem;\n}\n\n.student-form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.75rem;\n}\n\n.form-section {\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.form-section h3 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.section-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n\n.upload-field {\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.upload-field input[type=file] {\n  display: none;\n}\n\n.upload-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.5rem 1rem;\n  border-radius: 999px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  color: #1f2937;\n  font-size: 0.85rem;\n  cursor: pointer;\n  font-weight: 500;\n}\n\n.avatar-preview {\n  width: 72px;\n  height: 72px;\n  border-radius: 50%;\n  -o-object-fit: cover;\n     object-fit: cover;\n  border: 2px solid rgba(13, 110, 253, 0.25);\n}\n\n.grid {\n  display: grid;\n  gap: 0.85rem;\n}\n\n.grid--one {\n  grid-template-columns: 1fr;\n}\n\n.grid--two {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n\n.grid--three {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n\n@media (max-width: 900px) {\n  .grid--three {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 640px) {\n  .grid--two,\n  .grid--three {\n    grid-template-columns: 1fr;\n  }\n}\n.student-form input,\n.student-form select {\n  width: 100%;\n  padding: 0.6rem 0.85rem;\n  border-radius: 12px;\n  border: 1px solid #dbe1ea;\n  background: #f8fafc;\n  font-size: 0.9rem;\n  color: #0f172a;\n  outline: none;\n  transition: border 0.2s ease, box-shadow 0.2s ease;\n}\n\n.student-form input:focus,\n.student-form select:focus {\n  border-color: #0d6efd;\n  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);\n}\n\n.input-with-icon {\n  position: relative;\n}\n\n.select-field select {\n  -webkit-appearance: none;\n     -moz-appearance: none;\n          appearance: none;\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%2364758b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' class='feather feather-chevron-down'%3E%3Cpolyline points='6 8 10 12 14 8'%3E%3C/polyline%3E%3C/svg%3E\");\n  background-repeat: no-repeat;\n  background-position: right 0.75rem center;\n  background-size: 16px;\n}\n\n.modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 0.75rem;\n  padding-top: 1rem;\n  border-top: 1px solid #e2e8f0;\n}\n\n.btn-secondary {\n  background: #f8fafc;\n  border: 1px solid #dbe1ea;\n  color: #475569;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  font-weight: 500;\n  cursor: pointer;\n}\n\n.btn-secondary:hover {\n  background: #e2e8f0;\n}\n\n.modal-content .btn-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.55rem 1.25rem;\n  border-radius: 12px;\n  border: none;\n  background: #0d6efd;\n  color: #fff;\n  font-weight: 600;\n  cursor: pointer;\n}\n\n.modal-content .btn-primary:hover {\n  filter: brightness(0.95);\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -113858,7 +113858,12 @@ try {
  */
 
 window.axios = __webpack_require__(/*! axios */ "./node_modules/axios/index.js");
+window.axios.defaults.withCredentials = true;
 window.axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
+var tokenMeta = document.head.querySelector('meta[name="csrf-token"]');
+if (tokenMeta) {
+  window.axios.defaults.headers.common['X-CSRF-TOKEN'] = tokenMeta.content;
+}
 
 /**
  * Echo exposes an expressive API for subscribing to channels and listening
@@ -113926,7 +113931,7 @@ var Login = function Login() {
     setLoading = _useState8[1];
   var handleSubmit = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee(e) {
-      var response, data, _t;
+      var tokenMeta, csrfToken, payload, _yield$window$axios$p, data, _err$response, _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
           case 0:
@@ -113934,43 +113939,51 @@ var Login = function Login() {
             setLoading(true);
             setError("");
             _context.p = 1;
+            tokenMeta = document.head.querySelector('meta[name="csrf-token"]');
+            csrfToken = tokenMeta ? tokenMeta.content : null;
+            payload = csrfToken ? {
+              username: username,
+              password: password,
+              _token: csrfToken
+            } : {
+              username: username,
+              password: password
+            };
             _context.n = 2;
-            return fetch("/api/admin/login", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify({
-                username: username,
-                password: password
-              })
+            return window.axios.post("/api/admin/login", payload, {
+              headers: csrfToken ? {
+                "X-CSRF-TOKEN": csrfToken
+              } : undefined
             });
           case 2:
-            response = _context.v;
-            _context.n = 3;
-            return response.json();
-          case 3:
-            data = _context.v;
-            if (data.success) {
+            _yield$window$axios$p = _context.v;
+            data = _yield$window$axios$p.data;
+            if (data !== null && data !== void 0 && data.success) {
               if (typeof window !== "undefined" && data.last_login_at) {
                 window.localStorage.setItem("profile_last_login_at", data.last_login_at);
               }
               window.location.href = "/dashboard";
             } else {
-              setError(data.message || "Login failed");
+              setError((data === null || data === void 0 ? void 0 : data.message) || "Login failed");
             }
-            _context.n = 5;
+            _context.n = 4;
             break;
+          case 3:
+            _context.p = 3;
+            _t = _context.v;
+            if ((_err$response = _t.response) !== null && _err$response !== void 0 && (_err$response = _err$response.data) !== null && _err$response !== void 0 && _err$response.message) {
+              setError(_t.response.data.message);
+            } else {
+              setError("Server error");
+            }
           case 4:
             _context.p = 4;
-            _t = _context.v;
-            setError("Server error");
-          case 5:
             setLoading(false);
-          case 6:
+            return _context.f(4);
+          case 5:
             return _context.a(2);
         }
-      }, _callee, null, [[1, 4]]);
+      }, _callee, null, [[1, 3, 4, 5]]);
     }));
     return function handleSubmit(_x) {
       return _ref.apply(this, arguments);
@@ -114404,7 +114417,7 @@ function Archive() {
   };
   var handleRestore = /*#__PURE__*/function () {
     var _ref11 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(record) {
-      var resource, id, res, _t3;
+      var resource, id, _t3;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.p = _context4.n) {
           case 0:
@@ -114420,34 +114433,25 @@ function Archive() {
             setActionRecordId(id);
             setActionType("restore");
             _context4.n = 2;
-            return fetch(resource.restore(id), {
-              method: "POST"
-            });
+            return window.axios.post(resource.restore(id));
           case 2:
-            res = _context4.v;
-            if (res.ok) {
-              _context4.n = 3;
-              break;
-            }
-            throw new Error("Failed to restore record");
-          case 3:
             fetchArchive();
-            _context4.n = 5;
+            _context4.n = 4;
             break;
-          case 4:
-            _context4.p = 4;
+          case 3:
+            _context4.p = 3;
             _t3 = _context4.v;
             console.error(_t3);
             setError(_t3.message || "Unable to restore record");
-          case 5:
-            _context4.p = 5;
+          case 4:
+            _context4.p = 4;
             setActionRecordId(null);
             setActionType(null);
-            return _context4.f(5);
-          case 6:
+            return _context4.f(4);
+          case 5:
             return _context4.a(2);
         }
-      }, _callee4, null, [[1, 4, 5, 6]]);
+      }, _callee4, null, [[1, 3, 4, 5]]);
     }));
     return function handleRestore(_x2) {
       return _ref11.apply(this, arguments);
@@ -114455,7 +114459,7 @@ function Archive() {
   }();
   var handleDestroy = /*#__PURE__*/function () {
     var _ref12 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(record) {
-      var resource, id, res, _t4;
+      var resource, id, _t4;
       return _regenerator().w(function (_context5) {
         while (1) switch (_context5.p = _context5.n) {
           case 0:
@@ -114477,34 +114481,25 @@ function Archive() {
             setActionRecordId(id);
             setActionType("destroy");
             _context5.n = 3;
-            return fetch(resource.destroy(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"](resource.destroy(id));
           case 3:
-            res = _context5.v;
-            if (res.ok) {
-              _context5.n = 4;
-              break;
-            }
-            throw new Error("Failed to delete record");
-          case 4:
             fetchArchive();
-            _context5.n = 6;
+            _context5.n = 5;
             break;
-          case 5:
-            _context5.p = 5;
+          case 4:
+            _context5.p = 4;
             _t4 = _context5.v;
             console.error(_t4);
             setError(_t4.message || "Unable to delete record");
-          case 6:
-            _context5.p = 6;
+          case 5:
+            _context5.p = 5;
             setActionRecordId(null);
             setActionType(null);
-            return _context5.f(6);
-          case 7:
+            return _context5.f(5);
+          case 6:
             return _context5.a(2);
         }
-      }, _callee5, null, [[2, 5, 6, 7]]);
+      }, _callee5, null, [[2, 4, 5, 6]]);
     }));
     return function handleDestroy(_x3) {
       return _ref12.apply(this, arguments);
@@ -115451,30 +115446,27 @@ function Faculty() {
   }, []);
   var fetchFaculty = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var res, data, _t;
+      var _yield$window$axios$g, data, _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
           case 0:
             _context.p = 0;
             _context.n = 1;
-            return fetch("/api/faculty");
+            return window.axios.get("/api/faculty");
           case 1:
-            res = _context.v;
-            _context.n = 2;
-            return res.json();
-          case 2:
-            data = _context.v;
+            _yield$window$axios$g = _context.v;
+            data = _yield$window$axios$g.data;
             setFaculty(Array.isArray(data) ? data : []);
-            _context.n = 4;
+            _context.n = 3;
             break;
-          case 3:
-            _context.p = 3;
+          case 2:
+            _context.p = 2;
             _t = _context.v;
             console.error("Faculty fetch error", _t);
-          case 4:
+          case 3:
             return _context.a(2);
         }
-      }, _callee, null, [[0, 3]]);
+      }, _callee, null, [[0, 2]]);
     }));
     return function fetchFaculty() {
       return _ref.apply(this, arguments);
@@ -115482,30 +115474,27 @@ function Faculty() {
   }();
   var fetchDepartments = /*#__PURE__*/function () {
     var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
-      var res, data, _t2;
+      var _yield$window$axios$g2, data, _t2;
       return _regenerator().w(function (_context2) {
         while (1) switch (_context2.p = _context2.n) {
           case 0:
             _context2.p = 0;
             _context2.n = 1;
-            return fetch("/api/departments");
+            return window.axios.get("/api/departments");
           case 1:
-            res = _context2.v;
-            _context2.n = 2;
-            return res.json();
-          case 2:
-            data = _context2.v;
+            _yield$window$axios$g2 = _context2.v;
+            data = _yield$window$axios$g2.data;
             setDepartmentsList(Array.isArray(data) ? data : []);
-            _context2.n = 4;
+            _context2.n = 3;
             break;
-          case 3:
-            _context2.p = 3;
+          case 2:
+            _context2.p = 2;
             _t2 = _context2.v;
             console.error("Departments fetch error", _t2);
-          case 4:
+          case 3:
             return _context2.a(2);
         }
-      }, _callee2, null, [[0, 3]]);
+      }, _callee2, null, [[0, 2]]);
     }));
     return function fetchDepartments() {
       return _ref2.apply(this, arguments);
@@ -115576,7 +115565,7 @@ function Faculty() {
   };
   var updateDepartmentHead = /*#__PURE__*/function () {
     var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(departmentId, facultyId) {
-      var res, errorBody, _t3;
+      var _t3;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.p = _context3.n) {
           case 0:
@@ -115588,39 +115577,20 @@ function Faculty() {
           case 1:
             _context3.p = 1;
             _context3.n = 2;
-            return fetch("/api/departments/".concat(departmentId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify({
-                faculty_head_id: facultyId
-              })
+            return window.axios.put("/api/departments/".concat(departmentId), {
+              faculty_head_id: facultyId
             });
           case 2:
-            res = _context3.v;
-            if (res.ok) {
-              _context3.n = 4;
-              break;
-            }
-            _context3.n = 3;
-            return res.json()["catch"](function () {
-              return {};
-            });
-          case 3:
-            errorBody = _context3.v;
-            console.error("Failed to update department head", res.status, errorBody);
-          case 4:
-            _context3.n = 6;
+            _context3.n = 4;
             break;
-          case 5:
-            _context3.p = 5;
+          case 3:
+            _context3.p = 3;
             _t3 = _context3.v;
             console.error("Failed to update department head", _t3);
-          case 6:
+          case 4:
             return _context3.a(2);
         }
-      }, _callee3, null, [[1, 5]]);
+      }, _callee3, null, [[1, 3]]);
     }));
     return function updateDepartmentHead(_x, _x2) {
       return _ref3.apply(this, arguments);
@@ -115628,7 +115598,7 @@ function Faculty() {
   }();
   var handleAddFaculty = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(e) {
-      var faculty_id_display, payload, res, result, _t4;
+      var faculty_id_display, payload, _yield$window$axios$p, result, _t4;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.p = _context4.n) {
           case 0:
@@ -115636,47 +115606,30 @@ function Faculty() {
             _context4.p = 1;
             faculty_id_display = form.faculty_id_display, payload = _objectWithoutProperties(form, _excluded);
             _context4.n = 2;
-            return fetch("/api/faculty", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.post("/api/faculty", payload);
           case 2:
-            res = _context4.v;
-            _context4.n = 3;
-            return res.json();
-          case 3:
-            result = _context4.v;
-            if (res.ok) {
-              _context4.n = 4;
-              break;
-            }
-            alert("Error: " + (result.message || JSON.stringify(result)));
-            console.error("Add Faculty Error:", result);
-            return _context4.a(2);
-          case 4:
+            _yield$window$axios$p = _context4.v;
+            result = _yield$window$axios$p.data;
             if (!(payload.position === "Department Head")) {
-              _context4.n = 5;
+              _context4.n = 3;
               break;
             }
-            _context4.n = 5;
+            _context4.n = 3;
             return updateDepartmentHead(payload.department_id, result.faculty_id);
-          case 5:
+          case 3:
             resetForm();
             fetchFaculty();
-            _context4.n = 7;
+            _context4.n = 5;
             break;
-          case 6:
-            _context4.p = 6;
+          case 4:
+            _context4.p = 4;
             _t4 = _context4.v;
             alert("Network error: " + _t4);
             console.error("Network error:", _t4);
-          case 7:
+          case 5:
             return _context4.a(2);
         }
-      }, _callee4, null, [[1, 6]]);
+      }, _callee4, null, [[1, 4]]);
     }));
     return function handleAddFaculty(_x3) {
       return _ref4.apply(this, arguments);
@@ -115708,13 +115661,7 @@ function Faculty() {
             previousDepartmentId = resolveDepartmentId(previousRecord);
             wasDepartmentHead = (previousRecord.position || "").toLowerCase() === "department head";
             _context5.n = 1;
-            return fetch("/api/faculty/".concat(editId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.put("/api/faculty/".concat(editId), payload);
           case 1:
             isDepartmentHead = payload.position === "Department Head";
             currentDepartmentId = resolveDepartmentId(payload);
@@ -115760,9 +115707,7 @@ function Faculty() {
         while (1) switch (_context6.n) {
           case 0:
             _context6.n = 1;
-            return fetch("/api/faculty/".concat(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"]("/api/faculty/".concat(id));
           case 1:
             fetchFaculty();
           case 2:
@@ -115906,7 +115851,16 @@ function Faculty() {
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("td", {
                     children: formatFacultyId(member.faculty_id)
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("td", {
-                    children: [member.first_name, " ", member.last_name]
+                    className: "faculty-name",
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("span", {
+                      className: "avatar-thumb",
+                      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("img", {
+                        src: member.profile_photo_url || member.avatar_url || "/images/avatar-placeholder.png",
+                        alt: "".concat(member.first_name || "Faculty", " ").concat(member.last_name || "").trim()
+                      })
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("span", {
+                      children: [member.first_name, " ", member.last_name]
+                    })]
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("td", {
                     children: member.position || "—"
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("td", {
@@ -116299,30 +116253,17 @@ var Profile = function Profile() {
   };
   var fetchProfile = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var _ref2, _data$created_at, _ref3, _data$last_login_at, _merged$username, response, data, merged, fallback, _t;
+      var _ref2, _data$created_at, _ref3, _data$last_login_at, _merged$username, _yield$window$axios$g, data, merged, fallback, _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
           case 0:
             setLoading(true);
             _context.p = 1;
             _context.n = 2;
-            return fetch("/api/profile", {
-              headers: {
-                Accept: "application/json"
-              }
-            });
+            return window.axios.get("/api/profile");
           case 2:
-            response = _context.v;
-            if (response.ok) {
-              _context.n = 3;
-              break;
-            }
-            throw new Error("Profile request failed with status ".concat(response.status));
-          case 3:
-            _context.n = 4;
-            return response.json();
-          case 4:
-            data = _context.v;
+            _yield$window$axios$g = _context.v;
+            data = _yield$window$axios$g.data;
             merged = _objectSpread(_objectSpread(_objectSpread({}, defaultProfile), data), {}, {
               created_at: (_ref2 = (_data$created_at = data === null || data === void 0 ? void 0 : data.created_at) !== null && _data$created_at !== void 0 ? _data$created_at : data === null || data === void 0 ? void 0 : data.createdAt) !== null && _ref2 !== void 0 ? _ref2 : defaultProfile.created_at,
               last_login_at: (_ref3 = (_data$last_login_at = data === null || data === void 0 ? void 0 : data.last_login_at) !== null && _data$last_login_at !== void 0 ? _data$last_login_at : data === null || data === void 0 ? void 0 : data.lastLogin) !== null && _ref3 !== void 0 ? _ref3 : defaultProfile.last_login_at
@@ -116341,10 +116282,10 @@ var Profile = function Profile() {
               type: null,
               message: ""
             });
-            _context.n = 6;
+            _context.n = 4;
             break;
-          case 5:
-            _context.p = 5;
+          case 3:
+            _context.p = 3;
             _t = _context.v;
             console.error("Failed to fetch profile", _t);
             fallback = _objectSpread({}, defaultProfile);
@@ -116354,14 +116295,14 @@ var Profile = function Profile() {
               type: null,
               message: ""
             });
-          case 6:
-            _context.p = 6;
+          case 4:
+            _context.p = 4;
             setLoading(false);
-            return _context.f(6);
-          case 7:
+            return _context.f(4);
+          case 5:
             return _context.a(2);
         }
-      }, _callee, null, [[1, 5, 6, 7]]);
+      }, _callee, null, [[1, 3, 4, 5]]);
     }));
     return function fetchProfile() {
       return _ref.apply(this, arguments);
@@ -116390,7 +116331,7 @@ var Profile = function Profile() {
   };
   var handleUsernameSubmit = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2(event) {
-      var _merged$username2, response, updated, merged, _t2;
+      var _merged$username2, _yield$window$axios$p, updated, merged, _error$response, _t2;
       return _regenerator().w(function (_context2) {
         while (1) switch (_context2.p = _context2.n) {
           case 0:
@@ -116405,29 +116346,15 @@ var Profile = function Profile() {
               type: null,
               message: ""
             });
+            setLoading(true);
             _context2.p = 2;
             _context2.n = 3;
-            return fetch("/api/profile", {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify({
-                username: usernameForm
-              })
+            return window.axios.put("/api/profile", {
+              username: usernameForm
             });
           case 3:
-            response = _context2.v;
-            if (response.ok) {
-              _context2.n = 4;
-              break;
-            }
-            throw new Error("Failed to update username");
-          case 4:
-            _context2.n = 5;
-            return response.json();
-          case 5:
-            updated = _context2.v;
+            _yield$window$axios$p = _context2.v;
+            updated = _yield$window$axios$p.data;
             merged = _objectSpread(_objectSpread({}, profile), updated);
             setProfile(merged);
             setUsernameForm((_merged$username2 = merged.username) !== null && _merged$username2 !== void 0 ? _merged$username2 : defaultProfile.username);
@@ -116441,20 +116368,24 @@ var Profile = function Profile() {
               new_password: "",
               confirm_password: ""
             });
-            _context2.n = 7;
+            _context2.n = 5;
             break;
-          case 6:
-            _context2.p = 6;
+          case 4:
+            _context2.p = 4;
             _t2 = _context2.v;
             console.error(_t2);
             setStatus({
               type: "error",
-              message: "Unable to update username."
+              message: ((_error$response = _t2.response) === null || _error$response === void 0 || (_error$response = _error$response.data) === null || _error$response === void 0 ? void 0 : _error$response.message) || "Unable to update username."
             });
-          case 7:
+          case 5:
+            _context2.p = 5;
+            setLoading(false);
+            return _context2.f(5);
+          case 6:
             return _context2.a(2);
         }
-      }, _callee2, null, [[2, 6]]);
+      }, _callee2, null, [[2, 4, 5, 6]]);
     }));
     return function handleUsernameSubmit(_x) {
       return _ref4.apply(this, arguments);
@@ -116462,7 +116393,7 @@ var Profile = function Profile() {
   }();
   var handlePasswordSubmit = /*#__PURE__*/function () {
     var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(event) {
-      var response, _t3;
+      var _error$response2, _t3;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.p = _context3.n) {
           case 0:
@@ -116483,22 +116414,10 @@ var Profile = function Profile() {
             });
             return _context3.a(2);
           case 2:
-            _context3.p = 2;
-            _context3.n = 3;
-            return fetch("/api/profile/password", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(passwordForm)
-            });
-          case 3:
-            response = _context3.v;
-            if (response.ok) {
-              _context3.n = 4;
-              break;
-            }
-            throw new Error("Password update failed");
+            setLoading(true);
+            _context3.p = 3;
+            _context3.n = 4;
+            return window.axios.post("/api/profile/password", passwordForm);
           case 4:
             setPasswordForm({
               current_password: "",
@@ -116518,12 +116437,16 @@ var Profile = function Profile() {
             console.error(_t3);
             setStatus({
               type: "error",
-              message: "Unable to update password."
+              message: ((_error$response2 = _t3.response) === null || _error$response2 === void 0 || (_error$response2 = _error$response2.data) === null || _error$response2 === void 0 ? void 0 : _error$response2.message) || "Unable to update password."
             });
           case 6:
+            _context3.p = 6;
+            setLoading(false);
+            return _context3.f(6);
+          case 7:
             return _context3.a(2);
         }
-      }, _callee3, null, [[2, 5]]);
+      }, _callee3, null, [[3, 5, 6, 7]]);
     }));
     return function handlePasswordSubmit(_x2) {
       return _ref5.apply(this, arguments);
@@ -117488,22 +117411,19 @@ function Settings() {
   // Fetch logic
   var fetchCourses = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var res, data;
+      var _yield$window$axios$g, data;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.n) {
           case 0:
             _context.n = 1;
-            return fetch("/api/courses");
+            return window.axios.get("/api/courses");
           case 1:
-            res = _context.v;
-            _context.n = 2;
-            return res.json();
-          case 2:
-            data = _context.v;
+            _yield$window$axios$g = _context.v;
+            data = _yield$window$axios$g.data;
             setCourses(Array.isArray(data) ? data.filter(function (course) {
               return !course.deleted_at;
             }) : []);
-          case 3:
+          case 2:
             return _context.a(2);
         }
       }, _callee);
@@ -117514,22 +117434,19 @@ function Settings() {
   }();
   var fetchDepartments = /*#__PURE__*/function () {
     var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
-      var res, data;
+      var _yield$window$axios$g2, data;
       return _regenerator().w(function (_context2) {
         while (1) switch (_context2.n) {
           case 0:
             _context2.n = 1;
-            return fetch("/api/departments");
+            return window.axios.get("/api/departments");
           case 1:
-            res = _context2.v;
-            _context2.n = 2;
-            return res.json();
-          case 2:
-            data = _context2.v;
+            _yield$window$axios$g2 = _context2.v;
+            data = _yield$window$axios$g2.data;
             setDepartments(Array.isArray(data) ? data.filter(function (dept) {
               return !dept.deleted_at;
             }) : []);
-          case 3:
+          case 2:
             return _context2.a(2);
         }
       }, _callee2);
@@ -117540,22 +117457,19 @@ function Settings() {
   }();
   var fetchFacultyOptions = /*#__PURE__*/function () {
     var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
-      var res, data;
+      var _yield$window$axios$g3, data;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.n) {
           case 0:
             _context3.n = 1;
-            return fetch("/api/faculty");
+            return window.axios.get("/api/faculty");
           case 1:
-            res = _context3.v;
-            _context3.n = 2;
-            return res.json();
-          case 2:
-            data = _context3.v;
+            _yield$window$axios$g3 = _context3.v;
+            data = _yield$window$axios$g3.data;
             setFacultyOptions(Array.isArray(data) ? data.filter(function (member) {
               return !member.deleted_at;
             }) : []);
-          case 3:
+          case 2:
             return _context3.a(2);
         }
       }, _callee3);
@@ -117566,22 +117480,19 @@ function Settings() {
   }();
   var fetchYears = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4() {
-      var res, data;
+      var _yield$window$axios$g4, data;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.n) {
           case 0:
             _context4.n = 1;
-            return fetch("/api/academic-years");
+            return window.axios.get("/api/academic-years");
           case 1:
-            res = _context4.v;
-            _context4.n = 2;
-            return res.json();
-          case 2:
-            data = _context4.v;
+            _yield$window$axios$g4 = _context4.v;
+            data = _yield$window$axios$g4.data;
             setYears(Array.isArray(data) ? data.filter(function (year) {
               return !year.deleted_at;
             }) : []);
-          case 3:
+          case 2:
             return _context4.a(2);
         }
       }, _callee4);
@@ -117602,13 +117513,7 @@ function Settings() {
             payload = _objectSpread({}, courseForm);
             delete payload.course_code;
             _context5.n = 1;
-            return fetch("/api/courses", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.post("/api/courses", payload);
           case 1:
             setShowCourseModal(false);
             setCourseForm({
@@ -117647,13 +117552,7 @@ function Settings() {
           case 0:
             e.preventDefault();
             _context6.n = 1;
-            return fetch("/api/courses/".concat(editCourseId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(courseForm)
-            });
+            return window.axios.put("/api/courses/".concat(editCourseId), courseForm);
           case 1:
             setShowCourseModal(false);
             setEditCourseId(null);
@@ -117680,9 +117579,7 @@ function Settings() {
         while (1) switch (_context7.n) {
           case 0:
             _context7.n = 1;
-            return fetch("/api/courses/".concat(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"]("/api/courses/".concat(id));
           case 1:
             fetchCourses();
           case 2:
@@ -117703,13 +117600,7 @@ function Settings() {
           case 0:
             e.preventDefault();
             _context8.n = 1;
-            return fetch("/api/departments", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(deptForm)
-            });
+            return window.axios.post("/api/departments", deptForm);
           case 1:
             setShowDeptModal(false);
             setDeptForm({
@@ -117742,13 +117633,7 @@ function Settings() {
           case 0:
             e.preventDefault();
             _context9.n = 1;
-            return fetch("/api/departments/".concat(editDeptId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(deptForm)
-            });
+            return window.axios.put("/api/departments/".concat(editDeptId), deptForm);
           case 1:
             setShowDeptModal(false);
             setEditDeptId(null);
@@ -117772,9 +117657,7 @@ function Settings() {
         while (1) switch (_context0.n) {
           case 0:
             _context0.n = 1;
-            return fetch("/api/departments/".concat(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"]("/api/departments/".concat(id));
           case 1:
             fetchDepartments();
           case 2:
@@ -117801,13 +117684,7 @@ function Settings() {
               status: yearForm.status
             };
             _context1.n = 1;
-            return fetch("/api/academic-years", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.post("/api/academic-years", payload);
           case 1:
             setShowYearModal(false);
             setYearForm({
@@ -117848,13 +117725,7 @@ function Settings() {
               status: yearForm.status
             };
             _context10.n = 1;
-            return fetch("/api/academic-years/".concat(editYearId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.put("/api/academic-years/".concat(editYearId), payload);
           case 1:
             setShowYearModal(false);
             setEditYearId(null);
@@ -117879,9 +117750,7 @@ function Settings() {
         while (1) switch (_context11.n) {
           case 0:
             _context11.n = 1;
-            return fetch("/api/academic-years/".concat(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"]("/api/academic-years/".concat(id));
           case 1:
             fetchYears();
           case 2:
@@ -118804,13 +118673,11 @@ var Sidebar = function Sidebar(_ref) {
           case 0:
             _context2.p = 0;
             _context2.n = 1;
-            return fetch("/logout", {
-              method: "POST",
-              headers: {
-                "X-Requested-With": "XMLHttpRequest"
-              }
-            });
+            return window.axios.post("/api/admin/logout");
           case 1:
+            if (typeof window !== "undefined") {
+              window.localStorage.removeItem(STORAGE_KEYS.lastLoginAt);
+            }
             _context2.n = 3;
             break;
           case 2:
@@ -118819,9 +118686,13 @@ var Sidebar = function Sidebar(_ref) {
             console.error("Failed to sign out", _t2);
           case 3:
             _context2.p = 3;
-            navigate("/login", {
-              replace: true
-            });
+            if (typeof window !== "undefined") {
+              window.location.href = "/login";
+            } else {
+              navigate("/login", {
+                replace: true
+              });
+            }
             return _context2.f(3);
           case 4:
             return _context2.a(2);
@@ -119063,30 +118934,27 @@ function Student() {
   }, []);
   var fetchStudents = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var res, data, _t;
+      var _yield$window$axios$g, data, _t;
       return _regenerator().w(function (_context) {
         while (1) switch (_context.p = _context.n) {
           case 0:
             _context.p = 0;
             _context.n = 1;
-            return fetch("/api/students");
+            return window.axios.get("/api/students");
           case 1:
-            res = _context.v;
-            _context.n = 2;
-            return res.json();
-          case 2:
-            data = _context.v;
+            _yield$window$axios$g = _context.v;
+            data = _yield$window$axios$g.data;
             setStudents(Array.isArray(data) ? data : []);
-            _context.n = 4;
+            _context.n = 3;
             break;
-          case 3:
-            _context.p = 3;
+          case 2:
+            _context.p = 2;
             _t = _context.v;
             console.error("Students fetch error", _t);
-          case 4:
+          case 3:
             return _context.a(2);
         }
-      }, _callee, null, [[0, 3]]);
+      }, _callee, null, [[0, 2]]);
     }));
     return function fetchStudents() {
       return _ref.apply(this, arguments);
@@ -119094,30 +118962,27 @@ function Student() {
   }();
   var fetchCourses = /*#__PURE__*/function () {
     var _ref2 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
-      var res, data, _t2;
+      var _yield$window$axios$g2, data, _t2;
       return _regenerator().w(function (_context2) {
         while (1) switch (_context2.p = _context2.n) {
           case 0:
             _context2.p = 0;
             _context2.n = 1;
-            return fetch("/api/courses");
+            return window.axios.get("/api/courses");
           case 1:
-            res = _context2.v;
-            _context2.n = 2;
-            return res.json();
-          case 2:
-            data = _context2.v;
+            _yield$window$axios$g2 = _context2.v;
+            data = _yield$window$axios$g2.data;
             setCourseOptions(Array.isArray(data) ? data : []);
-            _context2.n = 4;
+            _context2.n = 3;
             break;
-          case 3:
-            _context2.p = 3;
+          case 2:
+            _context2.p = 2;
             _t2 = _context2.v;
             console.error("Courses fetch error", _t2);
-          case 4:
+          case 3:
             return _context2.a(2);
         }
-      }, _callee2, null, [[0, 3]]);
+      }, _callee2, null, [[0, 2]]);
     }));
     return function fetchCourses() {
       return _ref2.apply(this, arguments);
@@ -119125,30 +118990,27 @@ function Student() {
   }();
   var fetchDepartments = /*#__PURE__*/function () {
     var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
-      var res, data, _t3;
+      var _yield$window$axios$g3, data, _t3;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.p = _context3.n) {
           case 0:
             _context3.p = 0;
             _context3.n = 1;
-            return fetch("/api/departments");
+            return window.axios.get("/api/departments");
           case 1:
-            res = _context3.v;
-            _context3.n = 2;
-            return res.json();
-          case 2:
-            data = _context3.v;
+            _yield$window$axios$g3 = _context3.v;
+            data = _yield$window$axios$g3.data;
             setDepartmentOptions(Array.isArray(data) ? data : []);
-            _context3.n = 4;
+            _context3.n = 3;
             break;
-          case 3:
-            _context3.p = 3;
+          case 2:
+            _context3.p = 2;
             _t3 = _context3.v;
             console.error("Departments fetch error", _t3);
-          case 4:
+          case 3:
             return _context3.a(2);
         }
-      }, _callee3, null, [[0, 3]]);
+      }, _callee3, null, [[0, 2]]);
     }));
     return function fetchDepartments() {
       return _ref3.apply(this, arguments);
@@ -119156,30 +119018,27 @@ function Student() {
   }();
   var fetchAcademicYears = /*#__PURE__*/function () {
     var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4() {
-      var res, data, _t4;
+      var _yield$window$axios$g4, data, _t4;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.p = _context4.n) {
           case 0:
             _context4.p = 0;
             _context4.n = 1;
-            return fetch("/api/academic-years");
+            return window.axios.get("/api/academic-years");
           case 1:
-            res = _context4.v;
-            _context4.n = 2;
-            return res.json();
-          case 2:
-            data = _context4.v;
+            _yield$window$axios$g4 = _context4.v;
+            data = _yield$window$axios$g4.data;
             setAcademicYearOptions(Array.isArray(data) ? data : []);
-            _context4.n = 4;
+            _context4.n = 3;
             break;
-          case 3:
-            _context4.p = 3;
+          case 2:
+            _context4.p = 2;
             _t4 = _context4.v;
             console.error("Academic years fetch error", _t4);
-          case 4:
+          case 3:
             return _context4.a(2);
         }
-      }, _callee4, null, [[0, 3]]);
+      }, _callee4, null, [[0, 2]]);
     }));
     return function fetchAcademicYears() {
       return _ref4.apply(this, arguments);
@@ -119255,13 +119114,7 @@ function Student() {
             e.preventDefault();
             student_id = form.student_id, course = form.course, department = form.department, payload = _objectWithoutProperties(form, _excluded);
             _context5.n = 1;
-            return fetch("/api/students", {
-              method: "POST",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.post("/api/students", payload);
           case 1:
             setShowModal(false);
             setForm({
@@ -119308,13 +119161,7 @@ function Student() {
             e.preventDefault();
             course = form.course, department = form.department, payload = _objectWithoutProperties(form, _excluded2);
             _context6.n = 1;
-            return fetch("/api/students/".concat(editId), {
-              method: "PUT",
-              headers: {
-                "Content-Type": "application/json"
-              },
-              body: JSON.stringify(payload)
-            });
+            return window.axios.put("/api/students/".concat(editId), payload);
           case 1:
             setShowModal(false);
             setEditId(null);
@@ -119354,9 +119201,7 @@ function Student() {
         while (1) switch (_context7.n) {
           case 0:
             _context7.n = 1;
-            return fetch("/api/students/".concat(id), {
-              method: "DELETE"
-            });
+            return window.axios["delete"]("/api/students/".concat(id));
           case 1:
             fetchStudents();
           case 2:
@@ -119530,7 +119375,16 @@ function Student() {
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("td", {
                     children: formatStudentId(student.student_id)
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("td", {
-                    children: [student.first_name, " ", student.last_name]
+                    className: "student-name",
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("span", {
+                      className: "avatar-thumb",
+                      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("img", {
+                        src: student.profile_photo_url || student.avatar_url || "/images/avatar-placeholder.png",
+                        alt: "".concat(student.first_name || "Student", " ").concat(student.last_name || "").trim()
+                      })
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("span", {
+                      children: [student.first_name, " ", student.last_name]
+                    })]
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("td", {
                     children: courseNameById(student.course_id) || student.course
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("td", {

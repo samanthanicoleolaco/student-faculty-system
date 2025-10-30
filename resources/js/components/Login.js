@@ -12,26 +12,29 @@ const Login = () => {
         setLoading(true);
         setError("");
         try {
-            const response = await fetch("/api/admin/login", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                },
-                body: JSON.stringify({ username, password }),
+            const tokenMeta = document.head.querySelector('meta[name="csrf-token"]');
+            const csrfToken = tokenMeta ? tokenMeta.content : null;
+            const payload = csrfToken ? { username, password, _token: csrfToken } : { username, password };
+            const { data } = await window.axios.post("/api/admin/login", payload, {
+                headers: csrfToken ? { "X-CSRF-TOKEN": csrfToken } : undefined,
             });
-            const data = await response.json();
-            if (data.success) {
+            if (data?.success) {
                 if (typeof window !== "undefined" && data.last_login_at) {
                     window.localStorage.setItem("profile_last_login_at", data.last_login_at);
                 }
                 window.location.href = "/dashboard";
             } else {
-                setError(data.message || "Login failed");
+                setError(data?.message || "Login failed");
             }
         } catch (err) {
-            setError("Server error");
+            if (err.response?.data?.message) {
+                setError(err.response.data.message);
+            } else {
+                setError("Server error");
+            }
+        } finally {
+            setLoading(false);
         }
-        setLoading(false);
     };
 
     return (

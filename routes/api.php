@@ -26,18 +26,22 @@ use App\Http\Controllers\CourseController;
 use App\Http\Controllers\DepartmentController;
 use App\Http\Controllers\AcademicYearController;
 
-Route::post('/admin/login', [AdminLoginController::class, 'login']);
-Route::get('/profile', [AdminLoginController::class, 'profile']);
-Route::put('/profile', [AdminLoginController::class, 'updateProfile']);
-Route::post('/profile/password', [AdminLoginController::class, 'updatePassword']);
+Route::middleware('guest:web')->post('/admin/login', [AdminLoginController::class, 'login']);
 
-Route::apiResource('students', StudentController::class);
-Route::post('students/{student}/restore', [StudentController::class, 'restore']);
-Route::apiResource('faculty', FacultyController::class);
-Route::post('faculty/{faculty}/restore', [FacultyController::class, 'restore']);
-Route::apiResource('courses', CourseController::class);
-Route::post('courses/{course}/restore', [CourseController::class, 'restore']);
-Route::apiResource('departments', DepartmentController::class);
-Route::post('departments/{department}/restore', [DepartmentController::class, 'restore']);
-Route::apiResource('academic-years', AcademicYearController::class);
-Route::post('academic-years/{academic_year}/restore', [AcademicYearController::class, 'restore']);
+Route::middleware('auth:web')->group(function () {
+    Route::post('/admin/logout', [AdminLoginController::class, 'logout']);
+    Route::get('/profile', [AdminLoginController::class, 'profile']);
+    Route::put('/profile', [AdminLoginController::class, 'updateProfile']);
+    Route::post('/profile/password', [AdminLoginController::class, 'updatePassword']);
+
+    Route::apiResource('students', StudentController::class);
+    Route::post('students/{student}/restore', [StudentController::class, 'restore']);
+    Route::apiResource('faculty', FacultyController::class);
+    Route::post('faculty/{faculty}/restore', [FacultyController::class, 'restore']);
+    Route::apiResource('courses', CourseController::class);
+    Route::post('courses/{course}/restore', [CourseController::class, 'restore']);
+    Route::apiResource('departments', DepartmentController::class);
+    Route::post('departments/{department}/restore', [DepartmentController::class, 'restore']);
+    Route::apiResource('academic-years', AcademicYearController::class);
+    Route::post('academic-years/{academic_year}/restore', [AcademicYearController::class, 'restore']);
+});

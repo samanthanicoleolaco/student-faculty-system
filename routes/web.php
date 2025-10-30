@@ -13,10 +13,12 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->name('admin.dashboard');
+Route::middleware('guest:web')->group(function () {
+    Route::view('/login', 'dashboard')->name('login');
+    Route::redirect('/', '/login');
+});
 
-Route::get('/{any}', function () {
-    return view('dashboard');
-})->where('any', '^(?!api/).*');
+Route::middleware('auth:web')->group(function () {
+    Route::view('/dashboard', 'dashboard')->name('admin.dashboard');
+    Route::view('/{any}', 'dashboard')->where('any', '^(?!api/).*');
+});

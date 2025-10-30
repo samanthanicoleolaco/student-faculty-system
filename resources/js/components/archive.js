@@ -253,10 +253,7 @@ function Archive() {
         try {
             setActionRecordId(id);
             setActionType("restore");
-            const res = await fetch(resource.restore(id), { method: "POST" });
-            if (!res.ok) {
-                throw new Error("Failed to restore record");
-            }
+            await window.axios.post(resource.restore(id));
             fetchArchive();
         } catch (err) {
             console.error(err);
@@ -279,10 +276,7 @@ function Archive() {
         try {
             setActionRecordId(id);
             setActionType("destroy");
-            const res = await fetch(resource.destroy(id), { method: "DELETE" });
-            if (!res.ok) {
-                throw new Error("Failed to delete record");
-            }
+            await window.axios.delete(resource.destroy(id));
             fetchArchive();
         } catch (err) {
             console.error(err);

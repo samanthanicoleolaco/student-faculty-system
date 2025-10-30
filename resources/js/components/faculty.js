@@ -47,8 +47,7 @@ function Faculty() {
 
     const fetchFaculty = async () => {
         try {
-            const res = await fetch("/api/faculty");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/faculty");
             setFaculty(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Faculty fetch error", err);
@@ -57,8 +56,7 @@ function Faculty() {
 
     const fetchDepartments = async () => {
         try {
-            const res = await fetch("/api/departments");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/departments");
             setDepartmentsList(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Departments fetch error", err);
@@ -139,15 +137,9 @@ function Faculty() {
     const updateDepartmentHead = async (departmentId, facultyId) => {
         if (departmentId === undefined || departmentId === null || departmentId === "") return;
         try {
-            const res = await fetch(`/api/departments/${departmentId}`, {
-                method: "PUT",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ faculty_head_id: facultyId }),
+            await window.axios.put(`/api/departments/${departmentId}`, {
+                faculty_head_id: facultyId,
             });
-            if (!res.ok) {
-                const errorBody = await res.json().catch(() => ({}));
-                console.error("Failed to update department head", res.status, errorBody);
-            }
         } catch (error) {
             console.error("Failed to update department head", error);
         }
@@ -157,17 +149,7 @@ function Faculty() {
         e.preventDefault();
         try {
             const { faculty_id_display, ...payload } = form;
-            const res = await fetch("/api/faculty", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(payload),
-            });
-            const result = await res.json();
-            if (!res.ok) {
-                alert("Error: " + (result.message || JSON.stringify(result)));
-                console.error("Add Faculty Error:", result);
-                return;
-            }
+            const { data: result } = await window.axios.post("/api/faculty", payload);
             if (payload.position === "Department Head") {
                 await updateDepartmentHead(payload.department_id, result.faculty_id);
             }
@@ -202,11 +184,7 @@ function Faculty() {
         const previousDepartmentId = resolveDepartmentId(previousRecord);
         const wasDepartmentHead = (previousRecord.position || "").toLowerCase() === "department head";
 
-        await fetch(`/api/faculty/${editId}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.put(`/api/faculty/${editId}`, payload);
 
         const isDepartmentHead = payload.position === "Department Head";
         const currentDepartmentId = resolveDepartmentId(payload);
@@ -227,7 +205,7 @@ function Faculty() {
     };
 
     const handleArchiveFaculty = async (id) => {
-        await fetch(`/api/faculty/${id}`, { method: "DELETE" });
+        await window.axios.delete(`/api/faculty/${id}`);
         fetchFaculty();
     };
 
@@ -334,8 +312,16 @@ function Faculty() {
                                     filteredFaculty.map((member) => (
                                         <tr key={member.faculty_id}>
                                             <td>{formatFacultyId(member.faculty_id)}</td>
-                                            <td>
-                                                {member.first_name} {member.last_name}
+                                            <td className="faculty-name">
+                                                <span className="avatar-thumb">
+                                                    <img
+                                                        src={member.profile_photo_url || member.avatar_url || "/images/avatar-placeholder.png"}
+                                                        alt={`${member.first_name || "Faculty"} ${member.last_name || ""}`.trim()}
+                                                    />
+                                                </span>
+                                                <span>
+                                                    {member.first_name} {member.last_name}
+                                                </span>
                                             </td>
                                             <td>{member.position || "—"}</td>
                                             <td>{departmentNameById(member.department_id)}</td>

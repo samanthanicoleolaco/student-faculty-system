@@ -149,11 +149,18 @@ const Sidebar = ({ profileOverride = null }) => {
 
     const handleSignOut = async () => {
         try {
-            await fetch("/logout", { method: "POST", headers: { "X-Requested-With": "XMLHttpRequest" } });
+            await window.axios.post("/api/admin/logout");
+            if (typeof window !== "undefined") {
+                window.localStorage.removeItem(STORAGE_KEYS.lastLoginAt);
+            }
         } catch (error) {
             console.error("Failed to sign out", error);
         } finally {
-            navigate("/login", { replace: true });
+            if (typeof window !== "undefined") {
+                window.location.href = "/login";
+            } else {
+                navigate("/login", { replace: true });
+            }
         }
     };
 

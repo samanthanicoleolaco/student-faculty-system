@@ -54,8 +54,7 @@ function Student() {
 
     const fetchStudents = async () => {
         try {
-            const res = await fetch("/api/students");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/students");
             setStudents(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Students fetch error", err);
@@ -64,8 +63,7 @@ function Student() {
 
     const fetchCourses = async () => {
         try {
-            const res = await fetch("/api/courses");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/courses");
             setCourseOptions(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Courses fetch error", err);
@@ -74,8 +72,7 @@ function Student() {
 
     const fetchDepartments = async () => {
         try {
-            const res = await fetch("/api/departments");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/departments");
             setDepartmentOptions(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Departments fetch error", err);
@@ -84,8 +81,7 @@ function Student() {
 
     const fetchAcademicYears = async () => {
         try {
-            const res = await fetch("/api/academic-years");
-            const data = await res.json();
+            const { data } = await window.axios.get("/api/academic-years");
             setAcademicYearOptions(Array.isArray(data) ? data : []);
         } catch (err) {
             console.error("Academic years fetch error", err);
@@ -155,11 +151,7 @@ function Student() {
     const handleAddStudent = async (e) => {
         e.preventDefault();
         const { student_id, course, department, ...payload } = form;
-        await fetch("/api/students", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.post("/api/students", payload);
         setShowModal(false);
         setForm({
             first_name: "",
@@ -195,11 +187,7 @@ function Student() {
     const handleUpdateStudent = async (e) => {
         e.preventDefault();
         const { course, department, ...payload } = form;
-        await fetch(`/api/students/${editId}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.put(`/api/students/${editId}`, payload);
         setShowModal(false);
         setEditId(null);
         setForm({
@@ -226,7 +214,7 @@ function Student() {
     };
 
     const handleArchiveStudent = async (id) => {
-        await fetch(`/api/students/${id}`, { method: "DELETE" });
+        await window.axios.delete(`/api/students/${id}`);
         fetchStudents();
     };
 
@@ -371,8 +359,16 @@ function Student() {
                                 {filteredStudents.map((student) => (
                                     <tr key={student.student_id}>
                                         <td>{formatStudentId(student.student_id)}</td>
-                                        <td>
-                                            {student.first_name} {student.last_name}
+                                        <td className="student-name">
+                                            <span className="avatar-thumb">
+                                                <img
+                                                    src={student.profile_photo_url || student.avatar_url || "/images/avatar-placeholder.png"}
+                                                    alt={`${student.first_name || "Student"} ${student.last_name || ""}`.trim()}
+                                                />
+                                            </span>
+                                            <span>
+                                                {student.first_name} {student.last_name}
+                                            </span>
                                         </td>
                                         <td>{courseNameById(student.course_id) || student.course}</td>
                                         <td>{departmentNameById(student.department_id) || student.department}</td>

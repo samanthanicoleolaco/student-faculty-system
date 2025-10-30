@@ -5,13 +5,17 @@ namespace App\Http\Controllers;
 use App\Models\Administrator;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 
 class AdminLoginController extends Controller
 {
     protected function currentAdmin(): Administrator
     {
-        return Administrator::query()->firstOrFail();
+        $admin = Auth::guard('web')->user();
+        abort_unless($admin instanceof Administrator, 401);
+
+        return $admin;
     }
 
     protected function detectPlatform(?string $userAgent): string
@@ -109,6 +113,9 @@ class AdminLoginController extends Controller
                 'last_login_user_agent' => $userAgent,
             ])->save();
 
+            Auth::guard('web')->login($admin, true);
+            $request->session()->regenerate();
+
             return response()->json([
                 'success' => true,
                 'message' => 'Login successful.',
@@ -177,6 +184,17 @@ class AdminLoginController extends Controller
         return response()->json([
             'message' => 'Password updated successfully.',
             'last_login_at' => optional($admin->last_login_at)->toIso8601String(),
+        ]);
+    }
+
+    public function logout(Request $request): JsonResponse
+    {
+        Auth::guard('web')->logout();
+        $request->session()->invalidate();
+        $request->session()->regenerateToken();
+
+        return response()->json([
+            'message' => 'Logged out successfully.',
         ]);
     }
 }

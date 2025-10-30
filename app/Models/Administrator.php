@@ -18,5 +18,21 @@ class Administrator extends Model implements AuthenticatableContract
         'last_login_ip',
         'last_login_user_agent',
     ];
+
     public $timestamps = true;
+
+    public function getRememberTokenName()
+    {
+        return null;
+    }
+
+    public function setRememberToken($value)
+    {
+        // Remember tokens are disabled for administrators.
+    }
+
+    public function getRememberToken()
+    {
+        return null;
+    }
 }

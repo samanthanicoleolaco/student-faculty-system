@@ -81,13 +81,7 @@ const Profile = () => {
     const fetchProfile = async () => {
         setLoading(true);
         try {
-            const response = await fetch("/api/profile", { headers: { Accept: "application/json" } });
-
-            if (!response.ok) {
-                throw new Error(`Profile request failed with status ${response.status}`);
-            }
-
-            const data = await response.json();
+            const { data } = await window.axios.get("/api/profile");
             const merged = {
                 ...defaultProfile,
                 ...data,
@@ -137,16 +131,11 @@ const Profile = () => {
         event.preventDefault();
         if (!profile || !editMode) return;
         setStatus({ type: null, message: "" });
+        setLoading(true);
         try {
-            const response = await fetch("/api/profile", {
-                method: "PUT",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ username: usernameForm }),
+            const { data: updated } = await window.axios.put("/api/profile", {
+                username: usernameForm,
             });
-
-            if (!response.ok) throw new Error("Failed to update username");
-
-            const updated = await response.json();
             const merged = { ...profile, ...updated };
             setProfile(merged);
             setUsernameForm(merged.username ?? defaultProfile.username);
@@ -155,7 +144,12 @@ const Profile = () => {
             setPasswordForm({ current_password: "", new_password: "", confirm_password: "" });
         } catch (error) {
             console.error(error);
-            setStatus({ type: "error", message: "Unable to update username." });
+            setStatus({
+                type: "error",
+                message: error.response?.data?.message || "Unable to update username.",
+            });
+        } finally {
+            setLoading(false);
         }
     };
 
@@ -167,21 +161,21 @@ const Profile = () => {
             return;
         }
 
+        setLoading(true);
         try {
-            const response = await fetch("/api/profile/password", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(passwordForm),
-            });
-
-            if (!response.ok) throw new Error("Password update failed");
+            await window.axios.post("/api/profile/password", passwordForm);
 
             setPasswordForm({ current_password: "", new_password: "", confirm_password: "" });
             setStatus({ type: "success", message: "Password updated successfully." });
             setEditMode(false);
         } catch (error) {
             console.error(error);
-            setStatus({ type: "error", message: "Unable to update password." });
+            setStatus({
+                type: "error",
+                message: error.response?.data?.message || "Unable to update password.",
+            });
+        } finally {
+            setLoading(false);
         }
     };
 

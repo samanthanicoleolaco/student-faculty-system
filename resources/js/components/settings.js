@@ -68,23 +68,19 @@ function Settings() {
 
     // Fetch logic
     const fetchCourses = async () => {
-        const res = await fetch("/api/courses");
-        const data = await res.json();
+        const { data } = await window.axios.get("/api/courses");
         setCourses(Array.isArray(data) ? data.filter((course) => !course.deleted_at) : []);
     };
     const fetchDepartments = async () => {
-        const res = await fetch("/api/departments");
-        const data = await res.json();
+        const { data } = await window.axios.get("/api/departments");
         setDepartments(Array.isArray(data) ? data.filter((dept) => !dept.deleted_at) : []);
     };
     const fetchFacultyOptions = async () => {
-        const res = await fetch("/api/faculty");
-        const data = await res.json();
+        const { data } = await window.axios.get("/api/faculty");
         setFacultyOptions(Array.isArray(data) ? data.filter((member) => !member.deleted_at) : []);
     };
     const fetchYears = async () => {
-        const res = await fetch("/api/academic-years");
-        const data = await res.json();
+        const { data } = await window.axios.get("/api/academic-years");
         setYears(Array.isArray(data) ? data.filter((year) => !year.deleted_at) : []);
     };
 
@@ -93,11 +89,7 @@ function Settings() {
         e.preventDefault();
         const payload = { ...courseForm };
         delete payload.course_code;
-        await fetch("/api/courses", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.post("/api/courses", payload);
         setShowCourseModal(false);
         setCourseForm({
     course_name: "",
@@ -124,11 +116,7 @@ function Settings() {
     };
     const handleUpdateCourse = async (e) => {
         e.preventDefault();
-        await fetch(`/api/courses/${editCourseId}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(courseForm),
-        });
+        await window.axios.put(`/api/courses/${editCourseId}`, courseForm);
         setShowCourseModal(false);
         setEditCourseId(null);
         setCourseForm({
@@ -141,18 +129,14 @@ function Settings() {
         fetchCourses();
     };
     const handleArchiveCourse = async (id) => {
-        await fetch(`/api/courses/${id}`, { method: "DELETE" });
+        await window.axios.delete(`/api/courses/${id}`);
         fetchCourses();
     };
 
     // Add/Edit/Archive logic for Departments
     const handleAddDept = async (e) => {
         e.preventDefault();
-        await fetch("/api/departments", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(deptForm),
-        });
+        await window.axios.post("/api/departments", deptForm);
         setShowDeptModal(false);
         setDeptForm({ name: "", status: "Active" });
         fetchDepartments();
@@ -167,18 +151,14 @@ function Settings() {
     };
     const handleUpdateDept = async (e) => {
         e.preventDefault();
-        await fetch(`/api/departments/${editDeptId}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(deptForm),
-        });
+        await window.axios.put(`/api/departments/${editDeptId}`, deptForm);
         setShowDeptModal(false);
         setEditDeptId(null);
         setDeptForm({ name: "", status: "Active" });
         fetchDepartments();
     };
     const handleArchiveDept = async (id) => {
-        await fetch(`/api/departments/${id}`, { method: "DELETE" });
+        await window.axios.delete(`/api/departments/${id}`);
         fetchDepartments();
     };
 
@@ -191,11 +171,7 @@ function Settings() {
             status: yearForm.status,
         };
 
-        await fetch("/api/academic-years", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.post("/api/academic-years", payload);
         setShowYearModal(false);
         setYearForm({
             start_date: "",
@@ -221,11 +197,7 @@ function Settings() {
             status: yearForm.status,
         };
 
-        await fetch(`/api/academic-years/${editYearId}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-        });
+        await window.axios.put(`/api/academic-years/${editYearId}`, payload);
         setShowYearModal(false);
         setEditYearId(null);
         setYearForm({
@@ -236,7 +208,7 @@ function Settings() {
         fetchYears();
     };
     const handleArchiveYear = async (id) => {
-        await fetch(`/api/academic-years/${id}`, { method: "DELETE" });
+        await window.axios.delete(`/api/academic-years/${id}`);
         fetchYears();
     };
 
