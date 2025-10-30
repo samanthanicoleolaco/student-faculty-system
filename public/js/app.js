@@ -13967,7 +13967,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".login-page {\n  position: relative;\n  min-height: 100vh;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #0f172a;\n  color: #0f172a;\n}\n.login-page::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: url(\"/LOG-IN-BG.jpg\") no-repeat center center/cover;\n  filter: brightness(0.75);\n  z-index: 0;\n}\n\n.login-overlay {\n  position: relative;\n  z-index: 1;\n  width: min(640px, 92vw);\n  background: rgba(255, 255, 255, 0.229);\n  border: 1px solid rgba(255, 255, 255, 0.55);\n  border-radius: 16px;\n  padding: 3.5rem 3rem 3rem;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);\n  backdrop-filter: blur(10px);\n}\n\n.login-card {\n  display: flex;\n  flex-direction: column;\n  gap: 2rem;\n}\n\n.login-card__header {\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n  gap: 0.5rem;\n}\n\n.login-card__title {\n  font-size: clamp(2.25rem, 4vw, 2.8rem);\n  font-weight: 700;\n  color: #0f172a;\n  letter-spacing: 0.08em;\n}\n\n.login-card__subtitle {\n  font-size: 1.05rem;\n  color: #334155;\n  margin: 0;\n}\n\n.login-card__form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.25rem;\n}\n\n.login-alert {\n  background: rgba(220, 38, 38, 0.08);\n  border: 1px solid rgba(220, 38, 38, 0.35);\n  color: #b91c1c;\n  padding: 0.85rem 1rem;\n  border-radius: 12px;\n  font-size: 0.95rem;\n  text-align: center;\n}\n\n.login-field {\n  display: flex;\n  flex-direction: column;\n  gap: 0.45rem;\n  font-size: 0.92rem;\n  color: #1e293b;\n}\n.login-field input {\n  border: 1px solid rgba(148, 163, 184, 0.6);\n  background: rgba(255, 255, 255, 0.9);\n  border-radius: 999px;\n  padding: 0.85rem 1.2rem;\n  font-size: 0.98rem;\n  transition: border-color 0.2s ease, box-shadow 0.2s ease;\n}\n.login-field input:focus {\n  outline: none;\n  border-color: #2563eb;\n  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);\n}\n\n.login-utility {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: #1e293b;\n  font-size: 0.85rem;\n}\n\n.remember-checkbox {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.45rem;\n  color: inherit;\n}\n.remember-checkbox input {\n  width: 16px;\n  height: 16px;\n  accent-color: #2563eb;\n  cursor: not-allowed;\n}\n\n.login-button {\n  background: #0d6efd;\n  color: #fff;\n  border: none;\n  border-radius: 999px;\n  padding: 0.9rem 1.5rem;\n  font-weight: 600;\n  font-size: 1rem;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;\n}\n.login-button:hover:not(:disabled) {\n  transform: translateY(-1px);\n  box-shadow: 0 12px 24px rgba(13, 110, 253, 0.25);\n  background: #0b5ed7;\n}\n.login-button:disabled {\n  background: rgba(148, 163, 184, 0.6);\n  cursor: wait;\n}\n\n@media (max-width: 640px) {\n  .login-overlay {\n    padding: 2.5rem 1.75rem;\n    width: min(520px, 94vw);\n  }\n  .login-card__title {\n    font-size: clamp(1.9rem, 7vw, 2.4rem);\n  }\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".login-page {\n  position: relative;\n  min-height: 100vh;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #0f172a;\n  color: #0f172a;\n}\n.login-page::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: url(\"/LOG-IN-BG.jpg\") no-repeat center center/cover;\n  filter: brightness(0.75);\n  z-index: 0;\n}\n\n.login-overlay {\n  position: relative;\n  z-index: 1;\n  width: min(640px, 92vw);\n  background: rgba(255, 255, 255, 0.579);\n  border: 1px solid rgba(255, 255, 255, 0.55);\n  border-radius: 16px;\n  padding: 3.5rem 3rem 3rem;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);\n  backdrop-filter: blur(10px);\n}\n\n.login-card {\n  display: flex;\n  flex-direction: column;\n  gap: 2rem;\n}\n\n.login-card__header {\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n  gap: 0.5rem;\n}\n\n.login-card__title {\n  font-size: clamp(2.25rem, 4vw, 2.8rem);\n  font-weight: 700;\n  color: #0f172a;\n  letter-spacing: 0.08em;\n}\n\n.login-card__subtitle {\n  font-size: 1.05rem;\n  color: #334155;\n  margin: 0;\n}\n\n.login-card__form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.25rem;\n}\n\n.login-alert {\n  background: rgba(220, 38, 38, 0.08);\n  border: 1px solid rgba(220, 38, 38, 0.35);\n  color: #b91c1c;\n  padding: 0.85rem 1rem;\n  border-radius: 12px;\n  font-size: 0.95rem;\n  text-align: center;\n}\n\n.login-field {\n  display: flex;\n  flex-direction: column;\n  gap: 0.45rem;\n  font-size: 0.92rem;\n  color: #1e293b;\n}\n.login-field input {\n  border: 1px solid rgba(148, 163, 184, 0.6);\n  background: rgba(255, 255, 255, 0.9);\n  border-radius: 999px;\n  padding: 0.85rem 1.2rem;\n  font-size: 0.98rem;\n  transition: border-color 0.2s ease, box-shadow 0.2s ease;\n}\n.login-field input:focus {\n  outline: none;\n  border-color: #2563eb;\n  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);\n}\n\n.login-utility {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: #1e293b;\n  font-size: 0.85rem;\n}\n\n.remember-checkbox {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.45rem;\n  color: inherit;\n}\n.remember-checkbox input {\n  width: 16px;\n  height: 16px;\n  accent-color: #2563eb;\n  cursor: not-allowed;\n}\n\n.login-button {\n  background: #0d6efd;\n  color: #fff;\n  border: none;\n  border-radius: 999px;\n  padding: 0.9rem 1.5rem;\n  font-weight: 600;\n  font-size: 1rem;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;\n}\n.login-button:hover:not(:disabled) {\n  transform: translateY(-1px);\n  box-shadow: 0 12px 24px rgba(13, 110, 253, 0.25);\n  background: #0b5ed7;\n}\n.login-button:disabled {\n  background: rgba(148, 163, 184, 0.6);\n  cursor: wait;\n}\n\n@media (max-width: 640px) {\n  .login-overlay {\n    padding: 2.5rem 1.75rem;\n    width: min(520px, 94vw);\n  }\n  .login-card__title {\n    font-size: clamp(1.9rem, 7vw, 2.4rem);\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -115415,6 +115415,20 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
+var AVATAR_PLACEHOLDER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'><rect width='80' height='80' rx='16' fill='%23e2e8f0'/><circle cx='40' cy='32' r='18' fill='%2394a3b8'/><path d='M16 72c2.5-13.5 12.8-22 24-22s21.5 8.5 24 22' fill='%23cbd5f5'/></svg>";
+var FACULTY_AVATAR_STORAGE_KEY = "faculty_avatar_map";
+var loadStoredAvatars = function loadStoredAvatars() {
+  if (typeof window === "undefined") {
+    return {};
+  }
+  try {
+    var raw = window.localStorage.getItem(FACULTY_AVATAR_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (error) {
+    console.warn("Failed to read stored faculty avatars", error);
+    return {};
+  }
+};
 var defaultForm = {
   first_name: "",
   middle_name: "",
@@ -115435,6 +115449,12 @@ function Faculty() {
     _useState2 = _slicedToArray(_useState, 2),
     showModal = _useState2[0],
     setShowModal = _useState2[1];
+  var handleAvatarError = function handleAvatarError(event) {
+    if (event !== null && event !== void 0 && event.target) {
+      event.target.onerror = null;
+      event.target.src = AVATAR_PLACEHOLDER;
+    }
+  };
   var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState4 = _slicedToArray(_useState3, 2),
     avatar = _useState4[0],
@@ -115447,34 +115467,49 @@ function Faculty() {
     _useState8 = _slicedToArray(_useState7, 2),
     faculty = _useState8[0],
     setFaculty = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(function () {
+      return loadStoredAvatars();
+    }),
     _useState0 = _slicedToArray(_useState9, 2),
-    search = _useState0[0],
-    setSearch = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
+    avatarMap = _useState0[0],
+    setAvatarMap = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState10 = _slicedToArray(_useState1, 2),
-    departmentFilter = _useState10[0],
-    setDepartmentFilter = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultForm),
+    search = _useState10[0],
+    setSearch = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
     _useState12 = _slicedToArray(_useState11, 2),
-    form = _useState12[0],
-    setForm = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    departmentFilter = _useState12[0],
+    setDepartmentFilter = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultForm),
     _useState14 = _slicedToArray(_useState13, 2),
-    editId = _useState14[0],
-    setEditId = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    form = _useState14[0],
+    setForm = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState16 = _slicedToArray(_useState15, 2),
-    departmentsList = _useState16[0],
-    setDepartmentsList = _useState16[1];
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    editId = _useState16[0],
+    setEditId = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState18 = _slicedToArray(_useState17, 2),
-    selectedDepartmentHeadFacultyId = _useState18[0],
-    setSelectedDepartmentHeadFacultyId = _useState18[1];
+    departmentsList = _useState18[0],
+    setDepartmentsList = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState20 = _slicedToArray(_useState19, 2),
+    selectedDepartmentHeadFacultyId = _useState20[0],
+    setSelectedDepartmentHeadFacultyId = _useState20[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     fetchFaculty();
     fetchDepartments();
   }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    if (typeof window !== "undefined") {
+      try {
+        window.localStorage.setItem(FACULTY_AVATAR_STORAGE_KEY, JSON.stringify(avatarMap));
+      } catch (error) {
+        console.warn("Failed to persist faculty avatars", error);
+      }
+    }
+  }, [avatarMap]);
   var fetchFaculty = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
       var _yield$window$axios$g, data, _t;
@@ -115641,6 +115676,11 @@ function Faculty() {
           case 2:
             _yield$window$axios$p = _context4.v;
             result = _yield$window$axios$p.data;
+            if (result !== null && result !== void 0 && result.faculty_id && avatarPreview) {
+              setAvatarMap(function (prev) {
+                return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, result.faculty_id, avatarPreview));
+              });
+            }
             if (!(payload.position === "Department Head")) {
               _context4.n = 3;
               break;
@@ -115671,6 +115711,7 @@ function Faculty() {
     setForm(_objectSpread(_objectSpread(_objectSpread({}, defaultForm), member), {}, {
       faculty_id_display: formatFacultyId(member.faculty_id)
     }));
+    setAvatarPreview(avatarMap[member.faculty_id] || null);
     setSelectedDepartmentHeadFacultyId((member.position || "").toLowerCase() === "department head" ? member.faculty_id : null);
     setShowModal(true);
   };
@@ -115694,6 +115735,11 @@ function Faculty() {
             _context5.n = 1;
             return window.axios.put("/api/faculty/".concat(editId), payload);
           case 1:
+            if (editId && avatarPreview) {
+              setAvatarMap(function (prev) {
+                return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, editId, avatarPreview));
+              });
+            }
             isDepartmentHead = payload.position === "Department Head";
             currentDepartmentId = resolveDepartmentId(payload);
             if (!(wasDepartmentHead && previousDepartmentId && previousDepartmentId !== currentDepartmentId)) {
@@ -115886,8 +115932,9 @@ function Faculty() {
                     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("span", {
                       className: "avatar-thumb",
                       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("img", {
-                        src: member.profile_photo_url || member.avatar_url || "/images/avatar-placeholder.png",
-                        alt: "".concat(member.first_name || "Faculty", " ").concat(member.last_name || "").trim()
+                        src: avatarMap[member.faculty_id] || member.profile_photo_url || member.avatar_url || AVATAR_PLACEHOLDER,
+                        alt: "".concat(member.first_name || "Faculty", " ").concat(member.last_name || "").trim(),
+                        onError: handleAvatarError
                       })
                     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("span", {
                       children: [member.first_name, " ", member.last_name]
@@ -118890,6 +118937,20 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
+var AVATAR_PLACEHOLDER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'><rect width='80' height='80' rx='16' fill='%23e2e8f0'/><circle cx='40' cy='32' r='18' fill='%2394a3b8'/><path d='M16 72c2.5-13.5 12.8-22 24-22s21.5 8.5 24 22' fill='%23cbd5f5'/></svg>";
+var STUDENT_AVATAR_STORAGE_KEY = "student_avatar_map";
+var loadStoredAvatars = function loadStoredAvatars() {
+  if (typeof window === "undefined") {
+    return {};
+  }
+  try {
+    var raw = window.localStorage.getItem(STUDENT_AVATAR_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (error) {
+    console.warn("Failed to read stored student avatars", error);
+    return {};
+  }
+};
 var defaultForm = {
   first_name: "",
   middle_name: "",
@@ -118913,6 +118974,12 @@ function Student() {
     _useState2 = _slicedToArray(_useState, 2),
     showModal = _useState2[0],
     setShowModal = _useState2[1];
+  var handleAvatarError = function handleAvatarError(event) {
+    if (event !== null && event !== void 0 && event.target) {
+      event.target.onerror = null;
+      event.target.src = AVATAR_PLACEHOLDER;
+    }
+  };
   var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState4 = _slicedToArray(_useState3, 2),
     avatar = _useState4[0],
@@ -118925,44 +118992,59 @@ function Student() {
     _useState8 = _slicedToArray(_useState7, 2),
     students = _useState8[0],
     setStudents = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(function () {
+      return loadStoredAvatars();
+    }),
     _useState0 = _slicedToArray(_useState9, 2),
-    search = _useState0[0],
-    setSearch = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
+    avatarMap = _useState0[0],
+    setAvatarMap = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(""),
     _useState10 = _slicedToArray(_useState1, 2),
-    courseFilter = _useState10[0],
-    setCourseFilter = _useState10[1];
+    search = _useState10[0],
+    setSearch = _useState10[1];
   var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
     _useState12 = _slicedToArray(_useState11, 2),
-    departmentFilter = _useState12[0],
-    setDepartmentFilter = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultForm),
+    courseFilter = _useState12[0],
+    setCourseFilter = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
     _useState14 = _slicedToArray(_useState13, 2),
-    form = _useState14[0],
-    setForm = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    departmentFilter = _useState14[0],
+    setDepartmentFilter = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultForm),
     _useState16 = _slicedToArray(_useState15, 2),
-    editId = _useState16[0],
-    setEditId = _useState16[1];
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    form = _useState16[0],
+    setForm = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState18 = _slicedToArray(_useState17, 2),
-    courseOptions = _useState18[0],
-    setCourseOptions = _useState18[1];
+    editId = _useState18[0],
+    setEditId = _useState18[1];
   var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState20 = _slicedToArray(_useState19, 2),
-    departmentOptions = _useState20[0],
-    setDepartmentOptions = _useState20[1];
+    courseOptions = _useState20[0],
+    setCourseOptions = _useState20[1];
   var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState22 = _slicedToArray(_useState21, 2),
-    academicYearOptions = _useState22[0],
-    setAcademicYearOptions = _useState22[1];
+    departmentOptions = _useState22[0],
+    setDepartmentOptions = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    _useState24 = _slicedToArray(_useState23, 2),
+    academicYearOptions = _useState24[0],
+    setAcademicYearOptions = _useState24[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     fetchStudents();
     fetchCourses();
     fetchDepartments();
     fetchAcademicYears();
   }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    if (typeof window !== "undefined") {
+      try {
+        window.localStorage.setItem(STUDENT_AVATAR_STORAGE_KEY, JSON.stringify(avatarMap));
+      } catch (error) {
+        console.warn("Failed to persist student avatars", error);
+      }
+    }
+  }, [avatarMap]);
   var fetchStudents = /*#__PURE__*/function () {
     var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
       var _yield$window$axios$g, data, _t;
@@ -119106,7 +119188,11 @@ function Student() {
     var file = e.target.files[0];
     setAvatar(file);
     if (file) {
-      setAvatarPreview(URL.createObjectURL(file));
+      var reader = new FileReader();
+      reader.onloadend = function () {
+        setAvatarPreview(reader.result);
+      };
+      reader.readAsDataURL(file);
     } else {
       setAvatarPreview(null);
     }
@@ -119138,7 +119224,7 @@ function Student() {
   }, [showModal, editId, students]);
   var handleAddStudent = /*#__PURE__*/function () {
     var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(e) {
-      var student_id, course, department, payload;
+      var student_id, course, department, payload, _yield$window$axios$p, created;
       return _regenerator().w(function (_context5) {
         while (1) switch (_context5.n) {
           case 0:
@@ -119147,6 +119233,13 @@ function Student() {
             _context5.n = 1;
             return window.axios.post("/api/students", payload);
           case 1:
+            _yield$window$axios$p = _context5.v;
+            created = _yield$window$axios$p.data;
+            if (created !== null && created !== void 0 && created.student_id && avatarPreview) {
+              setAvatarMap(function (prev) {
+                return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, created.student_id, avatarPreview));
+              });
+            }
             setShowModal(false);
             setForm({
               first_name: "",
@@ -119181,6 +119274,7 @@ function Student() {
   var handleEditStudent = function handleEditStudent(student) {
     setEditId(student.student_id);
     setForm(_objectSpread({}, student));
+    setAvatarPreview(avatarMap[student.student_id] || null);
     setShowModal(true);
   };
   var handleUpdateStudent = /*#__PURE__*/function () {
@@ -119194,6 +119288,11 @@ function Student() {
             _context6.n = 1;
             return window.axios.put("/api/students/".concat(editId), payload);
           case 1:
+            if (editId && avatarPreview) {
+              setAvatarMap(function (prev) {
+                return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, editId, avatarPreview));
+              });
+            }
             setShowModal(false);
             setEditId(null);
             setForm({
@@ -119410,8 +119509,9 @@ function Student() {
                     children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("span", {
                       className: "avatar-thumb",
                       children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsx)("img", {
-                        src: student.profile_photo_url || student.avatar_url || "/images/avatar-placeholder.png",
-                        alt: "".concat(student.first_name || "Student", " ").concat(student.last_name || "").trim()
+                        src: avatarMap[student.student_id] || student.profile_photo_url || student.avatar_url || AVATAR_PLACEHOLDER,
+                        alt: "".concat(student.first_name || "Student", " ").concat(student.last_name || "").trim(),
+                        onError: handleAvatarError
                       })
                     }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_10__.jsxs)("span", {
                       children: [student.first_name, " ", student.last_name]

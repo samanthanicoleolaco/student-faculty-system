@@ -12,6 +12,22 @@ import {
 } from "lucide-react";
 import "../../sass/student.scss";
 
+const AVATAR_PLACEHOLDER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'><rect width='80' height='80' rx='16' fill='%23e2e8f0'/><circle cx='40' cy='32' r='18' fill='%2394a3b8'/><path d='M16 72c2.5-13.5 12.8-22 24-22s21.5 8.5 24 22' fill='%23cbd5f5'/></svg>";
+const STUDENT_AVATAR_STORAGE_KEY = "student_avatar_map";
+
+const loadStoredAvatars = () => {
+    if (typeof window === "undefined") {
+        return {};
+    }
+    try {
+        const raw = window.localStorage.getItem(STUDENT_AVATAR_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+    } catch (error) {
+        console.warn("Failed to read stored student avatars", error);
+        return {};
+    }
+};
+
 const defaultForm = {
     first_name: "",
     middle_name: "",
@@ -33,9 +49,16 @@ const defaultForm = {
 
 function Student() {
     const [showModal, setShowModal] = useState(false);
+    const handleAvatarError = (event) => {
+        if (event?.target) {
+            event.target.onerror = null;
+            event.target.src = AVATAR_PLACEHOLDER;
+        }
+    };
     const [avatar, setAvatar] = useState(null);
     const [avatarPreview, setAvatarPreview] = useState(null);
     const [students, setStudents] = useState([]);
+    const [avatarMap, setAvatarMap] = useState(() => loadStoredAvatars());
     const [search, setSearch] = useState("");
     const [courseFilter, setCourseFilter] = useState("all");
     const [departmentFilter, setDepartmentFilter] = useState("all");
@@ -51,6 +74,19 @@ function Student() {
         fetchDepartments();
         fetchAcademicYears();
     }, []);
+
+    useEffect(() => {
+        if (typeof window !== "undefined") {
+            try {
+                window.localStorage.setItem(
+                    STUDENT_AVATAR_STORAGE_KEY,
+                    JSON.stringify(avatarMap)
+                );
+            } catch (error) {
+                console.warn("Failed to persist student avatars", error);
+            }
+        }
+    }, [avatarMap]);
 
     const fetchStudents = async () => {
         try {
@@ -124,7 +160,11 @@ function Student() {
         const file = e.target.files[0];
         setAvatar(file);
         if (file) {
-            setAvatarPreview(URL.createObjectURL(file));
+            const reader = new FileReader();
+            reader.onloadend = () => {
+                setAvatarPreview(reader.result);
+            };
+            reader.readAsDataURL(file);
         } else {
             setAvatarPreview(null);
         }
@@ -151,7 +191,13 @@ function Student() {
     const handleAddStudent = async (e) => {
         e.preventDefault();
         const { student_id, course, department, ...payload } = form;
-        await window.axios.post("/api/students", payload);
+        const { data: created } = await window.axios.post("/api/students", payload);
+        if (created?.student_id && avatarPreview) {
+            setAvatarMap((prev) => ({
+                ...prev,
+                [created.student_id]: avatarPreview,
+            }));
+        }
         setShowModal(false);
         setForm({
             first_name: "",
@@ -181,6 +227,7 @@ function Student() {
         setForm({
             ...student,
         });
+        setAvatarPreview(avatarMap[student.student_id] || null);
         setShowModal(true);
     };
 
@@ -188,6 +235,12 @@ function Student() {
         e.preventDefault();
         const { course, department, ...payload } = form;
         await window.axios.put(`/api/students/${editId}`, payload);
+        if (editId && avatarPreview) {
+            setAvatarMap((prev) => ({
+                ...prev,
+                [editId]: avatarPreview,
+            }));
+        }
         setShowModal(false);
         setEditId(null);
         setForm({
@@ -362,8 +415,14 @@ function Student() {
                                         <td className="student-name">
                                             <span className="avatar-thumb">
                                                 <img
-                                                    src={student.profile_photo_url || student.avatar_url || "/images/avatar-placeholder.png"}
+                                                    src={
+                                                        avatarMap[student.student_id] ||
+                                                        student.profile_photo_url ||
+                                                        student.avatar_url ||
+                                                        AVATAR_PLACEHOLDER
+                                                    }
                                                     alt={`${student.first_name || "Student"} ${student.last_name || ""}`.trim()}
+                                                    onError={handleAvatarError}
                                                 />
                                             </span>
                                             <span>

@@ -12,6 +12,22 @@ import {
 } from "lucide-react";
 import "../../sass/faculty.scss";
 
+const AVATAR_PLACEHOLDER = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'><rect width='80' height='80' rx='16' fill='%23e2e8f0'/><circle cx='40' cy='32' r='18' fill='%2394a3b8'/><path d='M16 72c2.5-13.5 12.8-22 24-22s21.5 8.5 24 22' fill='%23cbd5f5'/></svg>";
+const FACULTY_AVATAR_STORAGE_KEY = "faculty_avatar_map";
+
+const loadStoredAvatars = () => {
+    if (typeof window === "undefined") {
+        return {};
+    }
+    try {
+        const raw = window.localStorage.getItem(FACULTY_AVATAR_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : {};
+    } catch (error) {
+        console.warn("Failed to read stored faculty avatars", error);
+        return {};
+    }
+};
+
 const defaultForm = {
     first_name: "",
     middle_name: "",
@@ -30,9 +46,16 @@ const defaultForm = {
 
 function Faculty() {
     const [showModal, setShowModal] = useState(false);
+    const handleAvatarError = (event) => {
+        if (event?.target) {
+            event.target.onerror = null;
+            event.target.src = AVATAR_PLACEHOLDER;
+        }
+    };
     const [avatar, setAvatar] = useState(null);
     const [avatarPreview, setAvatarPreview] = useState(null);
     const [faculty, setFaculty] = useState([]);
+    const [avatarMap, setAvatarMap] = useState(() => loadStoredAvatars());
     const [search, setSearch] = useState("");
     const [departmentFilter, setDepartmentFilter] = useState("all");
     const [form, setForm] = useState(defaultForm);
@@ -44,6 +67,19 @@ function Faculty() {
         fetchFaculty();
         fetchDepartments();
     }, []);
+
+    useEffect(() => {
+        if (typeof window !== "undefined") {
+            try {
+                window.localStorage.setItem(
+                    FACULTY_AVATAR_STORAGE_KEY,
+                    JSON.stringify(avatarMap)
+                );
+            } catch (error) {
+                console.warn("Failed to persist faculty avatars", error);
+            }
+        }
+    }, [avatarMap]);
 
     const fetchFaculty = async () => {
         try {
@@ -150,6 +186,12 @@ function Faculty() {
         try {
             const { faculty_id_display, ...payload } = form;
             const { data: result } = await window.axios.post("/api/faculty", payload);
+            if (result?.faculty_id && avatarPreview) {
+                setAvatarMap((prev) => ({
+                    ...prev,
+                    [result.faculty_id]: avatarPreview,
+                }));
+            }
             if (payload.position === "Department Head") {
                 await updateDepartmentHead(payload.department_id, result.faculty_id);
             }
@@ -168,6 +210,7 @@ function Faculty() {
             ...member,
             faculty_id_display: formatFacultyId(member.faculty_id),
         });
+        setAvatarPreview(avatarMap[member.faculty_id] || null);
         setSelectedDepartmentHeadFacultyId(
             (member.position || "").toLowerCase() === "department head" ? member.faculty_id : null
         );
@@ -185,6 +228,12 @@ function Faculty() {
         const wasDepartmentHead = (previousRecord.position || "").toLowerCase() === "department head";
 
         await window.axios.put(`/api/faculty/${editId}`, payload);
+        if (editId && avatarPreview) {
+            setAvatarMap((prev) => ({
+                ...prev,
+                [editId]: avatarPreview,
+            }));
+        }
 
         const isDepartmentHead = payload.position === "Department Head";
         const currentDepartmentId = resolveDepartmentId(payload);
@@ -315,8 +364,14 @@ function Faculty() {
                                             <td className="faculty-name">
                                                 <span className="avatar-thumb">
                                                     <img
-                                                        src={member.profile_photo_url || member.avatar_url || "/images/avatar-placeholder.png"}
+                                                        src={
+                                                            avatarMap[member.faculty_id] ||
+                                                            member.profile_photo_url ||
+                                                            member.avatar_url ||
+                                                            AVATAR_PLACEHOLDER
+                                                        }
                                                         alt={`${member.first_name || "Faculty"} ${member.last_name || ""}`.trim()}
+                                                        onError={handleAvatarError}
                                                     />
                                                 </span>
                                                 <span>
