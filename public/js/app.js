@@ -13967,7 +13967,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".login-container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 100vh;\n  background: rgba(255, 255, 255, 0.7);\n}\n\n.login-form {\n  background: #fff;\n  padding: 2rem 3rem;\n  border-radius: 10px;\n  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);\n  display: flex;\n  flex-direction: column;\n  min-width: 350px;\n}\n\n.login-form h2 {\n  margin-bottom: 0.5rem;\n  color: #0a3d62;\n}\n\n.login-form p {\n  margin-bottom: 1.5rem;\n  color: #333;\n}\n\n.login-form label {\n  margin-top: 1rem;\n  margin-bottom: 0.3rem;\n  font-weight: 500;\n}\n\n.login-form input {\n  padding: 0.7rem;\n  border: 1px solid #ccc;\n  border-radius: 5px;\n  margin-bottom: 1rem;\n  font-size: 1rem;\n}\n\n.login-form button {\n  background: #0a3d62;\n  color: #fff;\n  border: none;\n  padding: 0.8rem;\n  border-radius: 5px;\n  font-size: 1rem;\n  cursor: pointer;\n  margin-top: 1rem;\n  transition: background 0.2s;\n}\n\n.login-form button:disabled {\n  background: #ccc;\n  cursor: not-allowed;\n}\n\n.error {\n  color: #c0392b;\n  margin-bottom: 1rem;\n  font-size: 0.95rem;\n  text-align: center;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".login-page {\n  position: relative;\n  min-height: 100vh;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #0f172a;\n  color: #0f172a;\n}\n.login-page::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  background: url(\"/LOG-IN-BG.jpg\") no-repeat center center/cover;\n  filter: brightness(0.75);\n  z-index: 0;\n}\n\n.login-overlay {\n  position: relative;\n  z-index: 1;\n  width: min(640px, 92vw);\n  background: rgba(255, 255, 255, 0.229);\n  border: 1px solid rgba(255, 255, 255, 0.55);\n  border-radius: 16px;\n  padding: 3.5rem 3rem 3rem;\n  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);\n  backdrop-filter: blur(10px);\n}\n\n.login-card {\n  display: flex;\n  flex-direction: column;\n  gap: 2rem;\n}\n\n.login-card__header {\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n  gap: 0.5rem;\n}\n\n.login-card__title {\n  font-size: clamp(2.25rem, 4vw, 2.8rem);\n  font-weight: 700;\n  color: #0f172a;\n  letter-spacing: 0.08em;\n}\n\n.login-card__subtitle {\n  font-size: 1.05rem;\n  color: #334155;\n  margin: 0;\n}\n\n.login-card__form {\n  display: flex;\n  flex-direction: column;\n  gap: 1.25rem;\n}\n\n.login-alert {\n  background: rgba(220, 38, 38, 0.08);\n  border: 1px solid rgba(220, 38, 38, 0.35);\n  color: #b91c1c;\n  padding: 0.85rem 1rem;\n  border-radius: 12px;\n  font-size: 0.95rem;\n  text-align: center;\n}\n\n.login-field {\n  display: flex;\n  flex-direction: column;\n  gap: 0.45rem;\n  font-size: 0.92rem;\n  color: #1e293b;\n}\n.login-field input {\n  border: 1px solid rgba(148, 163, 184, 0.6);\n  background: rgba(255, 255, 255, 0.9);\n  border-radius: 999px;\n  padding: 0.85rem 1.2rem;\n  font-size: 0.98rem;\n  transition: border-color 0.2s ease, box-shadow 0.2s ease;\n}\n.login-field input:focus {\n  outline: none;\n  border-color: #2563eb;\n  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);\n}\n\n.login-utility {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: #1e293b;\n  font-size: 0.85rem;\n}\n\n.remember-checkbox {\n  display: inline-flex;\n  align-items: center;\n  gap: 0.45rem;\n  color: inherit;\n}\n.remember-checkbox input {\n  width: 16px;\n  height: 16px;\n  accent-color: #2563eb;\n  cursor: not-allowed;\n}\n\n.login-button {\n  background: #0d6efd;\n  color: #fff;\n  border: none;\n  border-radius: 999px;\n  padding: 0.9rem 1.5rem;\n  font-weight: 600;\n  font-size: 1rem;\n  cursor: pointer;\n  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;\n}\n.login-button:hover:not(:disabled) {\n  transform: translateY(-1px);\n  box-shadow: 0 12px 24px rgba(13, 110, 253, 0.25);\n  background: #0b5ed7;\n}\n.login-button:disabled {\n  background: rgba(148, 163, 184, 0.6);\n  cursor: wait;\n}\n\n@media (max-width: 640px) {\n  .login-overlay {\n    padding: 2.5rem 1.75rem;\n    width: min(520px, 94vw);\n  }\n  .login-card__title {\n    font-size: clamp(1.9rem, 7vw, 2.4rem);\n  }\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -113990,42 +113990,73 @@ var Login = function Login() {
     };
   }();
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-    className: "login-container",
-    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("form", {
-      className: "login-form",
-      onSubmit: handleSubmit,
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h2", {
-        children: "EduOne"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
-        children: "Welcome Back!"
-      }), error && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
-        className: "error",
-        children: error
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
-        children: "Username"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
-        type: "text",
-        value: username,
-        onChange: function onChange(e) {
-          return setUsername(e.target.value);
-        },
-        placeholder: "Enter your username",
-        required: true
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("label", {
-        children: "Password"
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
-        type: "password",
-        value: password,
-        onChange: function onChange(e) {
-          return setPassword(e.target.value);
-        },
-        placeholder: "Enter password",
-        required: true
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
-        type: "submit",
-        disabled: loading,
-        children: loading ? "Logging in..." : "Login"
-      })]
+    className: "login-page",
+    children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+      className: "login-overlay",
+      children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+        className: "login-card",
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("div", {
+          className: "login-card__header",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("h1", {
+            className: "login-card__title",
+            children: "EduOne"
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("p", {
+            className: "login-card__subtitle",
+            children: "Welcome Back!"
+          })]
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("form", {
+          className: "login-card__form",
+          onSubmit: handleSubmit,
+          children: [error && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+            className: "login-alert",
+            children: error
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+            className: "login-field",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+              children: "Username"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+              type: "text",
+              value: username,
+              onChange: function onChange(e) {
+                return setUsername(e.target.value);
+              },
+              placeholder: "Enter your username",
+              required: true,
+              autoComplete: "username"
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+            className: "login-field",
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+              children: "Password"
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+              type: "password",
+              value: password,
+              onChange: function onChange(e) {
+                return setPassword(e.target.value);
+              },
+              placeholder: "Enter password",
+              required: true,
+              autoComplete: "current-password"
+            })]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("div", {
+            className: "login-utility",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsxs)("label", {
+              className: "remember-checkbox",
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("input", {
+                type: "checkbox",
+                disabled: true
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("span", {
+                children: "Remember me"
+              })]
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_2__.jsx)("button", {
+            type: "submit",
+            disabled: loading,
+            className: "login-button",
+            children: loading ? "Logging in..." : "Login"
+          })]
+        })]
+      })
     })
   });
 };

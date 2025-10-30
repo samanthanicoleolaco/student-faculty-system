@@ -38,31 +38,49 @@ const Login = () => {
     };
 
     return (
-        <div className="login-container">
-            <form className="login-form" onSubmit={handleSubmit}>
-                <h2>EduOne</h2>
-                <p>Welcome Back!</p>
-                {error && <div className="error">{error}</div>}
-                <label>Username</label>
-                <input
-                    type="text"
-                    value={username}
-                    onChange={(e) => setUsername(e.target.value)}
-                    placeholder="Enter your username"
-                    required
-                />
-                <label>Password</label>
-                <input
-                    type="password"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    placeholder="Enter password"
-                    required
-                />
-                <button type="submit" disabled={loading}>
-                    {loading ? "Logging in..." : "Login"}
-                </button>
-            </form>
+        <div className="login-page">
+            <div className="login-overlay">
+                <div className="login-card">
+                    <div className="login-card__header">
+                        <h1 className="login-card__title">EduOne</h1>
+                        <p className="login-card__subtitle">Welcome Back!</p>
+                    </div>
+                    <form className="login-card__form" onSubmit={handleSubmit}>
+                        {error && <div className="login-alert">{error}</div>}
+                        <label className="login-field">
+                            <span>Username</span>
+                            <input
+                                type="text"
+                                value={username}
+                                onChange={(e) => setUsername(e.target.value)}
+                                placeholder="Enter your username"
+                                required
+                                autoComplete="username"
+                            />
+                        </label>
+                        <label className="login-field">
+                            <span>Password</span>
+                            <input
+                                type="password"
+                                value={password}
+                                onChange={(e) => setPassword(e.target.value)}
+                                placeholder="Enter password"
+                                required
+                                autoComplete="current-password"
+                            />
+                        </label>
+                        <div className="login-utility">
+                            <label className="remember-checkbox">
+                                <input type="checkbox" disabled />
+                                <span>Remember me</span>
+                            </label>
+                        </div>
+                        <button type="submit" disabled={loading} className="login-button">
+                            {loading ? "Logging in..." : "Login"}
+                        </button>
+                    </form>
+                </div>
+            </div>
         </div>
     );
 };
