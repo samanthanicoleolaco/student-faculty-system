@@ -119,16 +119,70 @@
     font-size: 0.9rem;
 }
 
-.dashboard-chart ul {
-    list-style: none;
-    padding: 0;
+.chart-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
 }
 
-.dashboard-chart li {
+.chart-summary__item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 0.75rem;
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.05);
+}
+
+.chart-summary__color {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.chart-summary__details {
     display: flex;
-    justify-content: space-between;
-    margin-bottom: 0.5rem;
-    font-size: 0.9rem;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.chart-summary__label {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.chart-summary__meta {
+    font-size: 0.78rem;
+    color: #64748b;
+}
+
+.chart-summary__value {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.1rem;
+}
+
+.chart-summary__value strong {
+    font-size: 1rem;
+    color: #0f172a;
+}
+
+.chart-summary__value span {
+    font-size: 0.75rem;
+    color: #64748b;
+}
+
+.chart-summary__empty {
+    background: #f1f5f9;
+    border-radius: 12px;
+    padding: 0.75rem;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.85rem;
 }
 
 .card-icon {

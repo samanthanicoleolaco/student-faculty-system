@@ -18,6 +18,12 @@ const STORAGE_KEYS = {
     lastLoginAt: "profile_last_login_at",
 };
 
+const defaultProfile = {
+    name: "Administrator Account",
+    email: "",
+    role: "System Administrator",
+};
+
 const formatDateTime = (value) => {
     if (!value) return "—";
     const parsed = new Date(value);
@@ -50,10 +56,11 @@ const formatRelativeTime = (value) => {
     return `${days} day${days !== 1 ? "s" : ""} ${inFuture ? "from now" : "ago"}`;
 };
 
-const Sidebar = () => {
+const Sidebar = ({ profileOverride = null }) => {
     const navigate = useNavigate();
     const { pathname } = useLocation();
     const [lastLoginLabel, setLastLoginLabel] = useState({ absolute: "—", relative: "" });
+    const [profile, setProfile] = useState(defaultProfile);
 
     useEffect(() => {
         if (typeof window === "undefined") return;
@@ -63,6 +70,60 @@ const Sidebar = () => {
             absolute: formatDateTime(stored),
             relative: formatRelativeTime(stored),
         });
+    }, []);
+
+    useEffect(() => {
+        if (!profileOverride) return;
+        const merged = { ...defaultProfile, ...profileOverride };
+        setProfile(merged);
+        const lastLogin = profileOverride?.last_login_at ?? profileOverride?.lastLogin ?? null;
+        if (lastLogin) {
+            setLastLoginLabel({
+                absolute: formatDateTime(lastLogin),
+                relative: formatRelativeTime(lastLogin),
+            });
+        }
+    }, [profileOverride]);
+
+    useEffect(() => {
+        if (profileOverride) return;
+        let isMounted = true;
+        const loadProfile = async () => {
+            try {
+                const res = await fetch("/api/profile", { headers: { Accept: "application/json" } });
+                if (!res.ok) {
+                    throw new Error(`Profile request failed with status ${res.status}`);
+                }
+                const data = await res.json();
+                const merged = {
+                    name: data?.name ?? data?.full_name ?? defaultProfile.name,
+                    email: data?.email ?? data?.username ?? defaultProfile.email,
+                    role: data?.role ?? defaultProfile.role,
+                };
+
+                if (isMounted) {
+                    setProfile(merged);
+                }
+
+                const lastLogin = data?.last_login_at ?? data?.lastLogin ?? null;
+                if (typeof window !== "undefined" && lastLogin) {
+                    window.localStorage.setItem(STORAGE_KEYS.lastLoginAt, lastLogin);
+                    if (isMounted) {
+                        setLastLoginLabel({
+                            absolute: formatDateTime(lastLogin),
+                            relative: formatRelativeTime(lastLogin),
+                        });
+                    }
+                }
+            } catch (error) {
+                console.error("Failed to load administrator profile", error);
+            }
+        };
+
+        loadProfile();
+        return () => {
+            isMounted = false;
+        };
     }, []);
 
     const primaryLinks = useMemo(
@@ -79,7 +140,7 @@ const Sidebar = () => {
 
     const accountLinks = useMemo(
         () => [
-            { label: "Admin Account", path: "/admin-account", icon: Shield },
+            { label: "Admin Account", icon: Shield, type: "label" },
             { label: "My Profile", path: "/profile", icon: UserRound },
             { label: "Sign Out", path: "/logout", icon: LogOut },
         ],
@@ -97,8 +158,20 @@ const Sidebar = () => {
     };
 
     const renderLinks = (links) =>
-        links.map(({ label, path, icon: Icon }) => {
+        links.map(({ label, path, icon: Icon, type }) => {
             const isActive = pathname === path;
+
+            if (type === "label") {
+                return (
+                    <li key={label} className="sidebar-link sidebar-link--static">
+                        <span className="sidebar-link-icon">
+                            <Icon size={18} />
+                        </span>
+                        <span className="sidebar-link-label">{label}</span>
+                    </li>
+                );
+            }
+
             if (label === "Sign Out") {
                 return (
                     <li
@@ -113,6 +186,7 @@ const Sidebar = () => {
                     </li>
                 );
             }
+
             return (
                 <li
                     key={label}
@@ -135,9 +209,9 @@ const Sidebar = () => {
                         <GraduationCap size={20} />
                     </div>
                     <div className="admin-meta">
-                        <div className="admin-role">Administrator Account</div>
-                        <div className="admin-email">sam@gmail.com</div>
-                        <div className="admin-status">System Administrator</div>
+                        <div className="admin-role">{profile.name || defaultProfile.name}</div>
+                        <div className="admin-email">{profile.email || "—"}</div>
+                        <div className="admin-status">{profile.role || defaultProfile.role}</div>
                     </div>
                 </div>
                 <button className="sidebar-last-login" type="button">

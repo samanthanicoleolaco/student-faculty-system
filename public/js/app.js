@@ -13919,7 +13919,7 @@ __webpack_require__.r(__webpack_exports__);
 
 var ___CSS_LOADER_EXPORT___ = _node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_0___default()(function(i){return i[1]});
 // Module
-___CSS_LOADER_EXPORT___.push([module.id, ".dashboard-container {\n  display: flex;\n  font-family: \"Inter\", Arial, sans-serif;\n  background: #f8f9fa;\n}\n\n.dashboard-main {\n  flex: 1;\n  padding: 2rem;\n}\n\n.dashboard-header {\n  background: #0d6efd;\n  color: #fff;\n  border-radius: 12px;\n  padding: 1.5rem;\n  margin-bottom: 2rem;\n}\n\n.dashboard-cards {\n  display: flex;\n  gap: 1.5rem;\n  margin-bottom: 2rem;\n}\n\n.dashboard-card {\n  background: #fff;\n  border-radius: 12px;\n  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);\n  padding: 1.25rem;\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.dashboard-charts {\n  display: flex;\n  gap: 2rem;\n}\n\n.dashboard-chart {\n  background: #fff;\n  border-radius: 8px;\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);\n  padding: 1.5rem;\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.chart-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  gap: 1rem;\n}\n\n.chart-title {\n  display: flex;\n  align-items: center;\n  gap: 0.75rem;\n}\n\n.chart-title h4 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n}\n\n.chart-title p {\n  margin: 0;\n  font-size: 0.85rem;\n  color: #6c757d;\n}\n\n.chart-icon {\n  width: 42px;\n  height: 42px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  border-radius: 12px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.chart-icon--circle {\n  border-radius: 50%;\n}\n\n.chart-icon--square {\n  border-radius: 12px;\n}\n\n.chart-badge {\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  border-radius: 999px;\n  padding: 0.25rem 0.75rem;\n  font-size: 0.75rem;\n  font-weight: 600;\n}\n\n.chart-wrapper {\n  width: 100%;\n  height: 260px;\n}\n\n.chart-empty {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #f2f4f7;\n  border-radius: 8px;\n  height: 100%;\n  color: #6c757d;\n  font-size: 0.9rem;\n}\n\n.dashboard-chart ul {\n  list-style: none;\n  padding: 0;\n}\n\n.dashboard-chart li {\n  display: flex;\n  justify-content: space-between;\n  margin-bottom: 0.5rem;\n  font-size: 0.9rem;\n}\n\n.card-icon {\n  width: 52px;\n  height: 52px;\n  border-radius: 16px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.card-icon--students {\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.card-icon--faculty {\n  background: rgba(16, 185, 129, 0.12);\n  color: #10b981;\n}\n\n.card-icon--courses {\n  background: rgba(251, 191, 36, 0.15);\n  color: #f59e0b;\n}\n\n.card-icon--departments {\n  background: rgba(99, 102, 241, 0.15);\n  color: #6366f1;\n}\n\n.card-content {\n  display: flex;\n  flex-direction: column;\n  gap: 0.1rem;\n}\n\n.card-label {\n  margin: 0;\n  font-size: 0.95rem;\n  color: #334155;\n}\n\n.card-value {\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.card-subtext {\n  font-size: 0.8rem;\n  color: #6c757d;\n}", ""]);
+___CSS_LOADER_EXPORT___.push([module.id, ".dashboard-container {\n  display: flex;\n  font-family: \"Inter\", Arial, sans-serif;\n  background: #f8f9fa;\n}\n\n.dashboard-main {\n  flex: 1;\n  padding: 2rem;\n}\n\n.dashboard-header {\n  background: #0d6efd;\n  color: #fff;\n  border-radius: 12px;\n  padding: 1.5rem;\n  margin-bottom: 2rem;\n}\n\n.dashboard-cards {\n  display: flex;\n  gap: 1.5rem;\n  margin-bottom: 2rem;\n}\n\n.dashboard-card {\n  background: #fff;\n  border-radius: 12px;\n  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);\n  padding: 1.25rem;\n  flex: 1;\n  display: flex;\n  align-items: center;\n  gap: 1rem;\n}\n\n.dashboard-charts {\n  display: flex;\n  gap: 2rem;\n}\n\n.dashboard-chart {\n  background: #fff;\n  border-radius: 8px;\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);\n  padding: 1.5rem;\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  gap: 1rem;\n}\n\n.chart-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  gap: 1rem;\n}\n\n.chart-title {\n  display: flex;\n  align-items: center;\n  gap: 0.75rem;\n}\n\n.chart-title h4 {\n  margin: 0;\n  font-size: 1rem;\n  font-weight: 600;\n}\n\n.chart-title p {\n  margin: 0;\n  font-size: 0.85rem;\n  color: #6c757d;\n}\n\n.chart-icon {\n  width: 42px;\n  height: 42px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  border-radius: 12px;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.chart-icon--circle {\n  border-radius: 50%;\n}\n\n.chart-icon--square {\n  border-radius: 12px;\n}\n\n.chart-badge {\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n  border-radius: 999px;\n  padding: 0.25rem 0.75rem;\n  font-size: 0.75rem;\n  font-weight: 600;\n}\n\n.chart-wrapper {\n  width: 100%;\n  height: 260px;\n}\n\n.chart-empty {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: #f2f4f7;\n  border-radius: 8px;\n  height: 100%;\n  color: #6c757d;\n  font-size: 0.9rem;\n}\n\n.chart-summary {\n  display: flex;\n  flex-direction: column;\n  gap: 0.75rem;\n}\n\n.chart-summary__item {\n  display: grid;\n  grid-template-columns: auto 1fr auto;\n  align-items: center;\n  gap: 0.75rem;\n  background: #f8fafc;\n  border-radius: 12px;\n  padding: 0.75rem 1rem;\n  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.05);\n}\n\n.chart-summary__color {\n  width: 14px;\n  height: 14px;\n  border-radius: 50%;\n}\n\n.chart-summary__details {\n  display: flex;\n  flex-direction: column;\n  gap: 0.15rem;\n}\n\n.chart-summary__label {\n  font-weight: 600;\n  color: #0f172a;\n}\n\n.chart-summary__meta {\n  font-size: 0.78rem;\n  color: #64748b;\n}\n\n.chart-summary__value {\n  text-align: right;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-end;\n  gap: 0.1rem;\n}\n\n.chart-summary__value strong {\n  font-size: 1rem;\n  color: #0f172a;\n}\n\n.chart-summary__value span {\n  font-size: 0.75rem;\n  color: #64748b;\n}\n\n.chart-summary__empty {\n  background: #f1f5f9;\n  border-radius: 12px;\n  padding: 0.75rem;\n  text-align: center;\n  color: #64748b;\n  font-size: 0.85rem;\n}\n\n.card-icon {\n  width: 52px;\n  height: 52px;\n  border-radius: 16px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.card-icon--students {\n  background: rgba(13, 110, 253, 0.12);\n  color: #0d6efd;\n}\n\n.card-icon--faculty {\n  background: rgba(16, 185, 129, 0.12);\n  color: #10b981;\n}\n\n.card-icon--courses {\n  background: rgba(251, 191, 36, 0.15);\n  color: #f59e0b;\n}\n\n.card-icon--departments {\n  background: rgba(99, 102, 241, 0.15);\n  color: #6366f1;\n}\n\n.card-content {\n  display: flex;\n  flex-direction: column;\n  gap: 0.1rem;\n}\n\n.card-label {\n  margin: 0;\n  font-size: 0.95rem;\n  color: #334155;\n}\n\n.card-value {\n  font-size: 1.5rem;\n  font-weight: 700;\n  color: #0f172a;\n}\n\n.card-subtext {\n  font-size: 0.8rem;\n  color: #6c757d;\n}", ""]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
@@ -96797,194 +96797,6 @@ function Cursor(props) {
 
 /***/ }),
 
-/***/ "./node_modules/recharts/es6/component/DefaultLegendContent.js":
-/*!*********************************************************************!*\
-  !*** ./node_modules/recharts/es6/component/DefaultLegendContent.js ***!
-  \*********************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   DefaultLegendContent: () => (/* binding */ DefaultLegendContent)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var clsx__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! clsx */ "./node_modules/clsx/dist/clsx.mjs");
-/* harmony import */ var _container_Surface__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../container/Surface */ "./node_modules/recharts/es6/container/Surface.js");
-/* harmony import */ var _shape_Symbols__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../shape/Symbols */ "./node_modules/recharts/es6/shape/Symbols.js");
-/* harmony import */ var _util_types__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../util/types */ "./node_modules/recharts/es6/util/types.js");
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
-function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
-function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
-function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
-function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-/**
- * @fileOverview Default Legend Content
- */
-
-
-
-
-
-
-var SIZE = 32;
-class DefaultLegendContent extends react__WEBPACK_IMPORTED_MODULE_0__.PureComponent {
-  /**
-   * Render the path of icon
-   * @param data Data of each legend item
-   * @param iconType if defined, it will always render this icon. If undefined then it uses icon from data.type
-   * @return Path element
-   */
-  renderIcon(data, iconType) {
-    var {
-      inactiveColor
-    } = this.props;
-    var halfSize = SIZE / 2;
-    var sixthSize = SIZE / 6;
-    var thirdSize = SIZE / 3;
-    var color = data.inactive ? inactiveColor : data.color;
-    var preferredIcon = iconType !== null && iconType !== void 0 ? iconType : data.type;
-    if (preferredIcon === 'none') {
-      return null;
-    }
-    if (preferredIcon === 'plainline') {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("line", {
-        strokeWidth: 4,
-        fill: "none",
-        stroke: color,
-        strokeDasharray: data.payload.strokeDasharray,
-        x1: 0,
-        y1: halfSize,
-        x2: SIZE,
-        y2: halfSize,
-        className: "recharts-legend-icon"
-      });
-    }
-    if (preferredIcon === 'line') {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("path", {
-        strokeWidth: 4,
-        fill: "none",
-        stroke: color,
-        d: "M0,".concat(halfSize, "h").concat(thirdSize, "\n            A").concat(sixthSize, ",").concat(sixthSize, ",0,1,1,").concat(2 * thirdSize, ",").concat(halfSize, "\n            H").concat(SIZE, "M").concat(2 * thirdSize, ",").concat(halfSize, "\n            A").concat(sixthSize, ",").concat(sixthSize, ",0,1,1,").concat(thirdSize, ",").concat(halfSize),
-        className: "recharts-legend-icon"
-      });
-    }
-    if (preferredIcon === 'rect') {
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("path", {
-        stroke: "none",
-        fill: color,
-        d: "M0,".concat(SIZE / 8, "h").concat(SIZE, "v").concat(SIZE * 3 / 4, "h").concat(-SIZE, "z"),
-        className: "recharts-legend-icon"
-      });
-    }
-    if (/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.isValidElement(data.legendIcon)) {
-      var iconProps = _objectSpread({}, data);
-      delete iconProps.legendIcon;
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.cloneElement(data.legendIcon, iconProps);
-    }
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_shape_Symbols__WEBPACK_IMPORTED_MODULE_3__.Symbols, {
-      fill: color,
-      cx: halfSize,
-      cy: halfSize,
-      size: SIZE,
-      sizeType: "diameter",
-      type: preferredIcon
-    });
-  }
-
-  /**
-   * Draw items of legend
-   * @return Items
-   */
-  renderItems() {
-    var {
-      payload,
-      iconSize,
-      layout,
-      formatter,
-      inactiveColor,
-      iconType
-    } = this.props;
-    var viewBox = {
-      x: 0,
-      y: 0,
-      width: SIZE,
-      height: SIZE
-    };
-    var itemStyle = {
-      display: layout === 'horizontal' ? 'inline-block' : 'block',
-      marginRight: 10
-    };
-    var svgStyle = {
-      display: 'inline-block',
-      verticalAlign: 'middle',
-      marginRight: 4
-    };
-    return payload.map((entry, i) => {
-      var finalFormatter = entry.formatter || formatter;
-      var className = (0,clsx__WEBPACK_IMPORTED_MODULE_1__.clsx)({
-        'recharts-legend-item': true,
-        ["legend-item-".concat(i)]: true,
-        inactive: entry.inactive
-      });
-      if (entry.type === 'none') {
-        return null;
-      }
-      var color = entry.inactive ? inactiveColor : entry.color;
-      var finalValue = finalFormatter ? finalFormatter(entry.value, entry, i) : entry.value;
-      return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("li", _extends({
-        className: className,
-        style: itemStyle
-        // eslint-disable-next-line react/no-array-index-key
-        ,
-        key: "legend-item-".concat(i)
-      }, (0,_util_types__WEBPACK_IMPORTED_MODULE_4__.adaptEventsOfChild)(this.props, entry, i)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_container_Surface__WEBPACK_IMPORTED_MODULE_2__.Surface, {
-        width: iconSize,
-        height: iconSize,
-        viewBox: viewBox,
-        style: svgStyle,
-        "aria-label": "".concat(finalValue, " legend icon")
-      }, this.renderIcon(entry, iconType)), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("span", {
-        className: "recharts-legend-item-text",
-        style: {
-          color
-        }
-      }, finalValue));
-    });
-  }
-  render() {
-    var {
-      payload,
-      layout,
-      align
-    } = this.props;
-    if (!payload || !payload.length) {
-      return null;
-    }
-    var finalStyle = {
-      padding: 0,
-      margin: 0,
-      textAlign: layout === 'horizontal' ? align : 'left'
-    };
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("ul", {
-      className: "recharts-default-legend",
-      style: finalStyle
-    }, this.renderItems());
-  }
-}
-_defineProperty(DefaultLegendContent, "displayName", 'Legend');
-_defineProperty(DefaultLegendContent, "defaultProps", {
-  align: 'center',
-  iconSize: 14,
-  inactiveColor: '#ccc',
-  layout: 'horizontal',
-  verticalAlign: 'middle'
-});
-
-/***/ }),
-
 /***/ "./node_modules/recharts/es6/component/DefaultTooltipContent.js":
 /*!**********************************************************************!*\
   !*** ./node_modules/recharts/es6/component/DefaultTooltipContent.js ***!
@@ -97783,205 +97595,6 @@ function LabelListFromLabelProp(_ref2) {
   }
   return null;
 }
-
-/***/ }),
-
-/***/ "./node_modules/recharts/es6/component/Legend.js":
-/*!*******************************************************!*\
-  !*** ./node_modules/recharts/es6/component/Legend.js ***!
-  \*******************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   Legend: () => (/* binding */ Legend)
-/* harmony export */ });
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
-/* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var react_dom__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! react-dom */ "./node_modules/react-dom/index.js");
-/* harmony import */ var _context_legendPortalContext__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../context/legendPortalContext */ "./node_modules/recharts/es6/context/legendPortalContext.js");
-/* harmony import */ var _DefaultLegendContent__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./DefaultLegendContent */ "./node_modules/recharts/es6/component/DefaultLegendContent.js");
-/* harmony import */ var _util_DataUtils__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../util/DataUtils */ "./node_modules/recharts/es6/util/DataUtils.js");
-/* harmony import */ var _util_payload_getUniqPayload__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../util/payload/getUniqPayload */ "./node_modules/recharts/es6/util/payload/getUniqPayload.js");
-/* harmony import */ var _context_legendPayloadContext__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../context/legendPayloadContext */ "./node_modules/recharts/es6/context/legendPayloadContext.js");
-/* harmony import */ var _util_useElementOffset__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../util/useElementOffset */ "./node_modules/recharts/es6/util/useElementOffset.js");
-/* harmony import */ var _context_chartLayoutContext__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../context/chartLayoutContext */ "./node_modules/recharts/es6/context/chartLayoutContext.js");
-/* harmony import */ var _state_legendSlice__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../state/legendSlice */ "./node_modules/recharts/es6/state/legendSlice.js");
-/* harmony import */ var _state_hooks__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../state/hooks */ "./node_modules/recharts/es6/state/hooks.js");
-var _excluded = ["contextPayload"];
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
-function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
-function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
-function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == typeof i ? i : i + ""; }
-function _toPrimitive(t, r) { if ("object" != typeof t || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != typeof i) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
-function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
-function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
-
-
-
-
-
-
-
-
-
-
-
-
-function defaultUniqBy(entry) {
-  return entry.value;
-}
-function LegendContent(props) {
-  var {
-      contextPayload
-    } = props,
-    otherProps = _objectWithoutProperties(props, _excluded);
-  var finalPayload = (0,_util_payload_getUniqPayload__WEBPACK_IMPORTED_MODULE_5__.getUniqPayload)(contextPayload, props.payloadUniqBy, defaultUniqBy);
-  var contentProps = _objectSpread(_objectSpread({}, otherProps), {}, {
-    payload: finalPayload
-  });
-  if (/*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.isValidElement(props.content)) {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.cloneElement(props.content, contentProps);
-  }
-  if (typeof props.content === 'function') {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(props.content, contentProps);
-  }
-  return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(_DefaultLegendContent__WEBPACK_IMPORTED_MODULE_3__.DefaultLegendContent, contentProps);
-}
-function getDefaultPosition(style, props, margin, chartWidth, chartHeight, box) {
-  var {
-    layout,
-    align,
-    verticalAlign
-  } = props;
-  var hPos, vPos;
-  if (!style || (style.left === undefined || style.left === null) && (style.right === undefined || style.right === null)) {
-    if (align === 'center' && layout === 'vertical') {
-      hPos = {
-        left: ((chartWidth || 0) - box.width) / 2
-      };
-    } else {
-      hPos = align === 'right' ? {
-        right: margin && margin.right || 0
-      } : {
-        left: margin && margin.left || 0
-      };
-    }
-  }
-  if (!style || (style.top === undefined || style.top === null) && (style.bottom === undefined || style.bottom === null)) {
-    if (verticalAlign === 'middle') {
-      vPos = {
-        top: ((chartHeight || 0) - box.height) / 2
-      };
-    } else {
-      vPos = verticalAlign === 'bottom' ? {
-        bottom: margin && margin.bottom || 0
-      } : {
-        top: margin && margin.top || 0
-      };
-    }
-  }
-  return _objectSpread(_objectSpread({}, hPos), vPos);
-}
-function LegendSettingsDispatcher(props) {
-  var dispatch = (0,_state_hooks__WEBPACK_IMPORTED_MODULE_10__.useAppDispatch)();
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
-    dispatch((0,_state_legendSlice__WEBPACK_IMPORTED_MODULE_9__.setLegendSettings)(props));
-  }, [dispatch, props]);
-  return null;
-}
-function LegendSizeDispatcher(props) {
-  var dispatch = (0,_state_hooks__WEBPACK_IMPORTED_MODULE_10__.useAppDispatch)();
-  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(() => {
-    dispatch((0,_state_legendSlice__WEBPACK_IMPORTED_MODULE_9__.setLegendSize)(props));
-    return () => {
-      dispatch((0,_state_legendSlice__WEBPACK_IMPORTED_MODULE_9__.setLegendSize)({
-        width: 0,
-        height: 0
-      }));
-    };
-  }, [dispatch, props]);
-  return null;
-}
-function LegendWrapper(props) {
-  var contextPayload = (0,_context_legendPayloadContext__WEBPACK_IMPORTED_MODULE_6__.useLegendPayload)();
-  var legendPortalFromContext = (0,_context_legendPortalContext__WEBPACK_IMPORTED_MODULE_2__.useLegendPortal)();
-  var margin = (0,_context_chartLayoutContext__WEBPACK_IMPORTED_MODULE_8__.useMargin)();
-  var {
-    width: widthFromProps,
-    height: heightFromProps,
-    wrapperStyle,
-    portal: portalFromProps
-  } = props;
-  // The contextPayload is not used directly inside the hook, but we need the onBBoxUpdate call
-  // when the payload changes, therefore it's here as a dependency.
-  var [lastBoundingBox, updateBoundingBox] = (0,_util_useElementOffset__WEBPACK_IMPORTED_MODULE_7__.useElementOffset)([contextPayload]);
-  var chartWidth = (0,_context_chartLayoutContext__WEBPACK_IMPORTED_MODULE_8__.useChartWidth)();
-  var chartHeight = (0,_context_chartLayoutContext__WEBPACK_IMPORTED_MODULE_8__.useChartHeight)();
-  if (chartWidth == null || chartHeight == null) {
-    return null;
-  }
-  var maxWidth = chartWidth - (margin.left || 0) - (margin.right || 0);
-  // eslint-disable-next-line @typescript-eslint/no-use-before-define
-  var widthOrHeight = Legend.getWidthOrHeight(props.layout, heightFromProps, widthFromProps, maxWidth);
-  // if the user supplies their own portal, only use their defined wrapper styles
-  var outerStyle = portalFromProps ? wrapperStyle : _objectSpread(_objectSpread({
-    position: 'absolute',
-    width: (widthOrHeight === null || widthOrHeight === void 0 ? void 0 : widthOrHeight.width) || widthFromProps || 'auto',
-    height: (widthOrHeight === null || widthOrHeight === void 0 ? void 0 : widthOrHeight.height) || heightFromProps || 'auto'
-  }, getDefaultPosition(wrapperStyle, props, margin, chartWidth, chartHeight, lastBoundingBox)), wrapperStyle);
-  var legendPortal = portalFromProps !== null && portalFromProps !== void 0 ? portalFromProps : legendPortalFromContext;
-  if (legendPortal == null) {
-    return null;
-  }
-  var legendElement = /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement("div", {
-    className: "recharts-legend-wrapper",
-    style: outerStyle,
-    ref: updateBoundingBox
-  }, /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(LegendSettingsDispatcher, {
-    layout: props.layout,
-    align: props.align,
-    verticalAlign: props.verticalAlign,
-    itemSorter: props.itemSorter
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(LegendSizeDispatcher, {
-    width: lastBoundingBox.width,
-    height: lastBoundingBox.height
-  }), /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(LegendContent, _extends({}, props, widthOrHeight, {
-    margin: margin,
-    chartWidth: chartWidth,
-    chartHeight: chartHeight,
-    contextPayload: contextPayload
-  })));
-  return /*#__PURE__*/(0,react_dom__WEBPACK_IMPORTED_MODULE_1__.createPortal)(legendElement, legendPortal);
-}
-class Legend extends react__WEBPACK_IMPORTED_MODULE_0__.PureComponent {
-  static getWidthOrHeight(layout, height, width, maxWidth) {
-    if (layout === 'vertical' && (0,_util_DataUtils__WEBPACK_IMPORTED_MODULE_4__.isNumber)(height)) {
-      return {
-        height
-      };
-    }
-    if (layout === 'horizontal') {
-      return {
-        width: width || maxWidth
-      };
-    }
-    return null;
-  }
-  render() {
-    return /*#__PURE__*/react__WEBPACK_IMPORTED_MODULE_0__.createElement(LegendWrapper, this.props);
-  }
-}
-_defineProperty(Legend, "displayName", 'Legend');
-_defineProperty(Legend, "defaultProps", {
-  align: 'center',
-  iconSize: 14,
-  itemSorter: 'value',
-  layout: 'horizontal',
-  verticalAlign: 'bottom'
-});
 
 /***/ }),
 
@@ -99675,32 +99288,6 @@ var ReportChartMargin = _ref => {
   }, [dispatch, margin]);
   return null;
 };
-
-/***/ }),
-
-/***/ "./node_modules/recharts/es6/context/legendPayloadContext.js":
-/*!*******************************************************************!*\
-  !*** ./node_modules/recharts/es6/context/legendPayloadContext.js ***!
-  \*******************************************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   useLegendPayload: () => (/* binding */ useLegendPayload)
-/* harmony export */ });
-/* harmony import */ var _state_hooks__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../state/hooks */ "./node_modules/recharts/es6/state/hooks.js");
-/* harmony import */ var _state_selectors_legendSelectors__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../state/selectors/legendSelectors */ "./node_modules/recharts/es6/state/selectors/legendSelectors.js");
-
-
-
-/**
- * Use this hook in Legend, or anywhere else where you want to read the current Legend items.
- * @return all Legend items ready to be rendered
- */
-function useLegendPayload() {
-  return (0,_state_hooks__WEBPACK_IMPORTED_MODULE_0__.useAppSelector)(_state_selectors_legendSelectors__WEBPACK_IMPORTED_MODULE_1__.selectLegendPayload);
-}
 
 /***/ }),
 
@@ -114611,22 +114198,38 @@ function Archive() {
     _useState8 = _slicedToArray(_useState7, 2),
     statusFilter = _useState8[0],
     setStatusFilter = _useState8[1];
-  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+  var _useState9 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
     _useState0 = _slicedToArray(_useState9, 2),
-    loading = _useState0[0],
-    setLoading = _useState0[1];
-  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    departmentFilter = _useState0[0],
+    setDepartmentFilter = _useState0[1];
+  var _useState1 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)("all"),
     _useState10 = _slicedToArray(_useState1, 2),
-    error = _useState10[0],
-    setError = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    courseFilter = _useState10[0],
+    setCourseFilter = _useState10[1];
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState12 = _slicedToArray(_useState11, 2),
-    actionRecordId = _useState12[0],
-    setActionRecordId = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    departments = _useState12[0],
+    setDepartments = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState14 = _slicedToArray(_useState13, 2),
-    actionType = _useState14[0],
-    setActionType = _useState14[1];
+    courses = _useState14[0],
+    setCourses = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState16 = _slicedToArray(_useState15, 2),
+    loading = _useState16[0],
+    setLoading = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState18 = _slicedToArray(_useState17, 2),
+    error = _useState18[0],
+    setError = _useState18[1];
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState20 = _slicedToArray(_useState19, 2),
+    actionRecordId = _useState20[0],
+    setActionRecordId = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState22 = _slicedToArray(_useState21, 2),
+    actionType = _useState22[0],
+    setActionType = _useState22[1];
   var fetchArchive = (0,react__WEBPACK_IMPORTED_MODULE_0__.useCallback)(/*#__PURE__*/_asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
     var responses, _t;
     return _regenerator().w(function (_context2) {
@@ -114697,15 +114300,95 @@ function Archive() {
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     fetchArchive();
   }, [fetchArchive]);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    var fetchMeta = /*#__PURE__*/function () {
+      var _ref8 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
+        var _yield$Promise$all, _yield$Promise$all2, deptRes, courseRes, deptData, courseData, _t2;
+        return _regenerator().w(function (_context3) {
+          while (1) switch (_context3.p = _context3.n) {
+            case 0:
+              _context3.p = 0;
+              _context3.n = 1;
+              return Promise.all([fetch("/api/departments"), fetch("/api/courses")]);
+            case 1:
+              _yield$Promise$all = _context3.v;
+              _yield$Promise$all2 = _slicedToArray(_yield$Promise$all, 2);
+              deptRes = _yield$Promise$all2[0];
+              courseRes = _yield$Promise$all2[1];
+              if (!deptRes.ok) {
+                _context3.n = 3;
+                break;
+              }
+              _context3.n = 2;
+              return deptRes.json();
+            case 2:
+              deptData = _context3.v;
+              setDepartments(Array.isArray(deptData) ? deptData.filter(function (dept) {
+                return !dept.deleted_at;
+              }) : []);
+            case 3:
+              if (!courseRes.ok) {
+                _context3.n = 5;
+                break;
+              }
+              _context3.n = 4;
+              return courseRes.json();
+            case 4:
+              courseData = _context3.v;
+              setCourses(Array.isArray(courseData) ? courseData.filter(function (course) {
+                return !course.deleted_at;
+              }) : []);
+            case 5:
+              _context3.n = 7;
+              break;
+            case 6:
+              _context3.p = 6;
+              _t2 = _context3.v;
+              console.error("Failed to load metadata for archive filters", _t2);
+            case 7:
+              return _context3.a(2);
+          }
+        }, _callee3, null, [[0, 6]]);
+      }));
+      return function fetchMeta() {
+        return _ref8.apply(this, arguments);
+      };
+    }();
+    fetchMeta();
+  }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    if (typeFilter !== "student" && typeFilter !== "faculty") {
+      setDepartmentFilter("all");
+    }
+    if (typeFilter !== "student") {
+      setCourseFilter("all");
+    }
+  }, [typeFilter]);
   var filteredRecords = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     return records.filter(function (record) {
       var matchesType = typeFilter === "all" || record.__archiveType === typeFilter;
       var matchesStatus = statusFilter === "all" || (record.status || "").toLowerCase() === statusFilter.toLowerCase();
+      var resolveDepartmentId = function resolveDepartmentId(item) {
+        var _ref9, _ref0, _item$department_id, _item$department, _item$departmentRelat;
+        return (_ref9 = (_ref0 = (_item$department_id = item === null || item === void 0 ? void 0 : item.department_id) !== null && _item$department_id !== void 0 ? _item$department_id : item === null || item === void 0 || (_item$department = item.department) === null || _item$department === void 0 ? void 0 : _item$department.department_id) !== null && _ref0 !== void 0 ? _ref0 : item === null || item === void 0 || (_item$departmentRelat = item.departmentRelation) === null || _item$departmentRelat === void 0 ? void 0 : _item$departmentRelat.department_id) !== null && _ref9 !== void 0 ? _ref9 : null;
+      };
+      var resolveCourseId = function resolveCourseId(item) {
+        var _ref1, _ref10, _item$course_id, _item$course, _item$courseRelation;
+        return (_ref1 = (_ref10 = (_item$course_id = item === null || item === void 0 ? void 0 : item.course_id) !== null && _item$course_id !== void 0 ? _item$course_id : item === null || item === void 0 || (_item$course = item.course) === null || _item$course === void 0 ? void 0 : _item$course.course_id) !== null && _ref10 !== void 0 ? _ref10 : item === null || item === void 0 || (_item$courseRelation = item.courseRelation) === null || _item$courseRelation === void 0 ? void 0 : _item$courseRelation.course_id) !== null && _ref1 !== void 0 ? _ref1 : null;
+      };
+      var matchesDepartment = true;
+      var matchesCourse = true;
+      if ((typeFilter === "student" || typeFilter === "faculty") && departmentFilter !== "all") {
+        matchesDepartment = String(resolveDepartmentId(record)) === String(departmentFilter);
+      }
+      if (typeFilter === "student" && courseFilter !== "all") {
+        matchesCourse = String(resolveCourseId(record)) === String(courseFilter);
+      }
       var searchValue = "".concat(record.first_name || "", " ").concat(record.last_name || "", " ").concat(record.name || "", " ").concat(record.email || "", " ").concat(record.course_name || "", " ").concat(record.year || "").toLowerCase().trim();
       var matchesSearch = !search.trim() || searchValue.includes(search.toLowerCase().trim());
-      return matchesType && matchesStatus && matchesSearch;
+      return matchesType && matchesStatus && matchesDepartment && matchesCourse && matchesSearch;
     });
-  }, [records, search, statusFilter, typeFilter]);
+  }, [records, search, statusFilter, typeFilter, departmentFilter, courseFilter]);
   var totalArchived = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     return filteredRecords.length;
   }, [filteredRecords]);
@@ -114713,116 +114396,118 @@ function Archive() {
     setSearch("");
     setTypeFilter("all");
     setStatusFilter("all");
+    setDepartmentFilter("all");
+    setCourseFilter("all");
   };
   var getResourceConfig = function getResourceConfig(type) {
     return resourceConfig[type] || null;
   };
   var handleRestore = /*#__PURE__*/function () {
-    var _ref8 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(record) {
-      var resource, id, res, _t2;
-      return _regenerator().w(function (_context3) {
-        while (1) switch (_context3.p = _context3.n) {
-          case 0:
-            resource = getResourceConfig(record.__archiveType);
-            id = resolveId(record);
-            if (!(!(resource !== null && resource !== void 0 && resource.restore) || !id)) {
-              _context3.n = 1;
-              break;
-            }
-            return _context3.a(2);
-          case 1:
-            _context3.p = 1;
-            setActionRecordId(id);
-            setActionType("restore");
-            _context3.n = 2;
-            return fetch(resource.restore(id), {
-              method: "POST"
-            });
-          case 2:
-            res = _context3.v;
-            if (res.ok) {
-              _context3.n = 3;
-              break;
-            }
-            throw new Error("Failed to restore record");
-          case 3:
-            fetchArchive();
-            _context3.n = 5;
-            break;
-          case 4:
-            _context3.p = 4;
-            _t2 = _context3.v;
-            console.error(_t2);
-            setError(_t2.message || "Unable to restore record");
-          case 5:
-            _context3.p = 5;
-            setActionRecordId(null);
-            setActionType(null);
-            return _context3.f(5);
-          case 6:
-            return _context3.a(2);
-        }
-      }, _callee3, null, [[1, 4, 5, 6]]);
-    }));
-    return function handleRestore(_x2) {
-      return _ref8.apply(this, arguments);
-    };
-  }();
-  var handleDestroy = /*#__PURE__*/function () {
-    var _ref9 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(record) {
+    var _ref11 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(record) {
       var resource, id, res, _t3;
       return _regenerator().w(function (_context4) {
         while (1) switch (_context4.p = _context4.n) {
           case 0:
             resource = getResourceConfig(record.__archiveType);
             id = resolveId(record);
-            if (!(!(resource !== null && resource !== void 0 && resource.destroy) || !id)) {
+            if (!(!(resource !== null && resource !== void 0 && resource.restore) || !id)) {
               _context4.n = 1;
               break;
             }
             return _context4.a(2);
           case 1:
-            if (window.confirm("Permanently delete this record? This cannot be undone.")) {
-              _context4.n = 2;
+            _context4.p = 1;
+            setActionRecordId(id);
+            setActionType("restore");
+            _context4.n = 2;
+            return fetch(resource.restore(id), {
+              method: "POST"
+            });
+          case 2:
+            res = _context4.v;
+            if (res.ok) {
+              _context4.n = 3;
               break;
             }
+            throw new Error("Failed to restore record");
+          case 3:
+            fetchArchive();
+            _context4.n = 5;
+            break;
+          case 4:
+            _context4.p = 4;
+            _t3 = _context4.v;
+            console.error(_t3);
+            setError(_t3.message || "Unable to restore record");
+          case 5:
+            _context4.p = 5;
+            setActionRecordId(null);
+            setActionType(null);
+            return _context4.f(5);
+          case 6:
             return _context4.a(2);
+        }
+      }, _callee4, null, [[1, 4, 5, 6]]);
+    }));
+    return function handleRestore(_x2) {
+      return _ref11.apply(this, arguments);
+    };
+  }();
+  var handleDestroy = /*#__PURE__*/function () {
+    var _ref12 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(record) {
+      var resource, id, res, _t4;
+      return _regenerator().w(function (_context5) {
+        while (1) switch (_context5.p = _context5.n) {
+          case 0:
+            resource = getResourceConfig(record.__archiveType);
+            id = resolveId(record);
+            if (!(!(resource !== null && resource !== void 0 && resource.destroy) || !id)) {
+              _context5.n = 1;
+              break;
+            }
+            return _context5.a(2);
+          case 1:
+            if (window.confirm("Permanently delete this record? This cannot be undone.")) {
+              _context5.n = 2;
+              break;
+            }
+            return _context5.a(2);
           case 2:
-            _context4.p = 2;
+            _context5.p = 2;
             setActionRecordId(id);
             setActionType("destroy");
-            _context4.n = 3;
+            _context5.n = 3;
             return fetch(resource.destroy(id), {
               method: "DELETE"
             });
           case 3:
-            res = _context4.v;
+            res = _context5.v;
             if (res.ok) {
-              _context4.n = 4;
+              _context5.n = 4;
               break;
             }
             throw new Error("Failed to delete record");
           case 4:
             fetchArchive();
-            _context4.n = 6;
+            _context5.n = 6;
             break;
           case 5:
-            _context4.p = 5;
-            _t3 = _context4.v;
-            console.error(_t3);
-            setError(_t3.message || "Unable to delete record");
+            _context5.p = 5;
+            _t4 = _context5.v;
+            console.error(_t4);
+            setError(_t4.message || "Unable to delete record");
           case 6:
-            _context4.p = 6;
+            _context5.p = 6;
             setActionRecordId(null);
             setActionType(null);
-            return _context4.f(6);
+            return _context5.f(6);
           case 7:
-            return _context4.a(2);
+            return _context5.a(2);
         }
-      }, _callee4, null, [[2, 5, 6, 7]]);
+      }, _callee5, null, [[2, 5, 6, 7]]);
     }));
     return function handleDestroy(_x3) {
-      return _ref9.apply(this, arguments);
+      return _ref12.apply(this, arguments);
     };
   }();
   var renderDetails = function renderDetails(record) {
@@ -114948,6 +114633,34 @@ function Archive() {
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("option", {
                 value: "academic-year",
                 children: "Academic Years"
+              })]
+            }), (typeFilter === "student" || typeFilter === "faculty") && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("select", {
+              value: departmentFilter,
+              onChange: function onChange(e) {
+                return setDepartmentFilter(e.target.value);
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("option", {
+                value: "all",
+                children: "All Departments"
+              }), departments.map(function (dept) {
+                return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("option", {
+                  value: dept.department_id,
+                  children: dept.name
+                }, dept.department_id);
+              })]
+            }), typeFilter === "student" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("select", {
+              value: courseFilter,
+              onChange: function onChange(e) {
+                return setCourseFilter(e.target.value);
+              },
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("option", {
+                value: "all",
+                children: "All Courses"
+              }), courses.map(function (course) {
+                return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("option", {
+                  value: course.course_id,
+                  children: course.course_name || course.name
+                }, course.course_id);
               })]
             }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("select", {
               value: statusFilter,
@@ -115091,25 +114804,30 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! react */ "./node_modules/react/index.js");
 /* harmony import */ var react__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(react__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _sidebar__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./sidebar */ "./resources/js/components/sidebar.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/Legend.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/Tooltip.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/ResponsiveContainer.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/Cell.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/polar/Pie.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/CartesianGrid.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/Bar.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/XAxis.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/YAxis.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/chart/BarChart.js");
-/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/chart/PieChart.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/blocks.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/book-open.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/graduation-cap.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/users.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/chart-column.js");
-/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/chart-pie.js");
-/* harmony import */ var _sass_dashboard_scss__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ../../sass/dashboard.scss */ "./resources/sass/dashboard.scss");
-/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/Tooltip.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/ResponsiveContainer.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/component/Cell.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/polar/Pie.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/CartesianGrid.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/Bar.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/XAxis.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/cartesian/YAxis.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/chart/BarChart.js");
+/* harmony import */ var recharts__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! recharts */ "./node_modules/recharts/es6/chart/PieChart.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/blocks.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/book-open.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/graduation-cap.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/users.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/chart-column.js");
+/* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/chart-pie.js");
+/* harmony import */ var _sass_dashboard_scss__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ../../sass/dashboard.scss */ "./resources/sass/dashboard.scss");
+/* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
 function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
@@ -115126,6 +114844,7 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
+var CHART_COLORS = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7"];
 function Dashboard() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState2 = _slicedToArray(_useState, 2),
@@ -115294,6 +115013,32 @@ function Dashboard() {
   var topFacultyPerDepartment = facultyPerDepartment.slice(0, 5);
   var studentGroupCount = studentsPerCourse.length;
   var facultyGroupCount = facultyPerDepartment.length;
+  var totalStudentsCount = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
+    return studentsPerCourse.reduce(function (sum, item) {
+      return sum + item.count;
+    }, 0);
+  }, [studentsPerCourse]);
+  var totalFacultyCount = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
+    return facultyPerDepartment.reduce(function (sum, item) {
+      return sum + item.count;
+    }, 0);
+  }, [facultyPerDepartment]);
+  var studentSummary = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
+    return topStudentsPerCourse.map(function (item, index) {
+      return _objectSpread(_objectSpread({}, item), {}, {
+        color: CHART_COLORS[index % CHART_COLORS.length],
+        percentage: totalStudentsCount ? item.count / totalStudentsCount * 100 : 0
+      });
+    });
+  }, [topStudentsPerCourse, totalStudentsCount]);
+  var facultySummary = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
+    return topFacultyPerDepartment.map(function (item, index) {
+      return _objectSpread(_objectSpread({}, item), {}, {
+        color: CHART_COLORS[index % CHART_COLORS.length],
+        percentage: totalFacultyCount ? item.count / totalFacultyCount * 100 : 0
+      });
+    });
+  }, [topFacultyPerDepartment, totalFacultyCount]);
   var studentChartData = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     return studentsPerCourse.map(function (_ref5) {
       var label = _ref5.label,
@@ -115314,132 +115059,131 @@ function Dashboard() {
       };
     });
   }, [facultyPerDepartment]);
-  var chartColors = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f", "#edc948", "#b07aa1", "#ff9da7"];
-  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+  return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
     className: "dashboard-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(_sidebar__WEBPACK_IMPORTED_MODULE_1__["default"], {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("main", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(_sidebar__WEBPACK_IMPORTED_MODULE_1__["default"], {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("main", {
       className: "dashboard-main",
-      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("section", {
+      children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("section", {
         className: "dashboard-header",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("h2", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("h2", {
           children: "Welcome to EduOne Portal \uD83C\uDF93"
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
           children: "Comprehensive overview of your educational institution"
         })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
         className: "dashboard-cards",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-card",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "card-icon card-icon--students",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_15__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_14__["default"], {
               size: 22
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "card-content",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
               className: "card-label",
               children: "Total Students"
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
               className: "card-value",
               children: formatCardValue(students.length)
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("small", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("small", {
               className: "card-subtext",
               children: "Active students enrolled"
             })]
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-card",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "card-icon card-icon--faculty",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_16__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_15__["default"], {
               size: 22
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "card-content",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
               className: "card-label",
               children: "Total Faculty"
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
               className: "card-value",
               children: formatCardValue(faculty.length)
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("small", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("small", {
               className: "card-subtext",
               children: "Active faculty members"
             })]
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-card",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "card-icon card-icon--courses",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_14__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_13__["default"], {
               size: 22
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "card-content",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
               className: "card-label",
               children: "All Courses"
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
               className: "card-value",
               children: formatCardValue(courses.length)
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("small", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("small", {
               className: "card-subtext",
               children: "Available programs"
             })]
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-card",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "card-icon card-icon--departments",
-            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_13__["default"], {
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_12__["default"], {
               size: 22
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "card-content",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
               className: "card-label",
               children: "Departments"
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
               className: "card-value",
               children: formatCardValue(departments.length)
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("small", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("small", {
               className: "card-subtext",
               children: "Academic departments"
             })]
           })]
         })]
-      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+      }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
         className: "dashboard-charts",
-        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-chart",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "chart-header",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
               className: "chart-title",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
                 className: "chart-icon chart-icon--circle",
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_18__["default"], {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_17__["default"], {
                   size: 18
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("h4", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("h4", {
                   children: "Students per Course"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
                   children: "Distribution of students across academic programs"
                 })]
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("span", {
               className: "chart-badge",
               children: [studentGroupCount || 0, " ", studentGroupCount === 1 ? "Course" : "Courses"]
             })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "chart-wrapper",
-            children: studentChartData.length ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_4__.ResponsiveContainer, {
+            children: studentChartData.length ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_3__.ResponsiveContainer, {
               width: "100%",
               height: 260,
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)(recharts__WEBPACK_IMPORTED_MODULE_12__.PieChart, {
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_6__.Pie, {
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(recharts__WEBPACK_IMPORTED_MODULE_11__.PieChart, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_5__.Pie, {
                   data: studentChartData,
                   dataKey: "value",
                   nameKey: "name",
@@ -115447,95 +115191,139 @@ function Dashboard() {
                   innerRadius: 60,
                   paddingAngle: 3,
                   children: studentChartData.map(function (entry, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_5__.Cell, {
-                      fill: chartColors[index % chartColors.length]
+                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_4__.Cell, {
+                      fill: CHART_COLORS[index % CHART_COLORS.length]
                     }, "student-slice-".concat(entry.name, "-").concat(index));
                   })
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_3__.Tooltip, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_2__.Tooltip, {
                   formatter: function formatter(value) {
                     return "".concat(value, " students");
                   }
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_2__.Legend, {})]
+                })]
               })
-            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
               className: "chart-empty",
               children: "No chart data yet."
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("ul", {
-            children: topStudentsPerCourse.length ? topStudentsPerCourse.map(function (course) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("li", {
-                children: [course.label, " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("span", {
-                  children: [course.count, " students"]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
+            className: "chart-summary",
+            children: studentSummary.length ? studentSummary.map(function (course) {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                className: "chart-summary__item",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                  className: "chart-summary__color",
+                  style: {
+                    backgroundColor: course.color
+                  }
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                  className: "chart-summary__details",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    className: "chart-summary__label",
+                    children: course.label
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    className: "chart-summary__meta",
+                    children: "".concat(course.percentage % 1 === 0 ? course.percentage.toFixed(0) : course.percentage.toFixed(1), "% of total students")
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                  className: "chart-summary__value",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("strong", {
+                    children: course.count
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    children: "students"
+                  })]
                 })]
               }, course.id || course.label);
-            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("li", {
+            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
+              className: "chart-summary__empty",
               children: "No course data yet."
             })
           })]
-        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+        }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
           className: "dashboard-chart",
-          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
             className: "chart-header",
-            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
+            children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
               className: "chart-title",
-              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+              children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
                 className: "chart-icon chart-icon--square",
-                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_17__["default"], {
+                children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(lucide_react__WEBPACK_IMPORTED_MODULE_16__["default"], {
                   size: 18
                 })
-              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("div", {
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("h4", {
+              }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("h4", {
                   children: "Faculty per Department"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("p", {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("p", {
                   children: "Distribution of faculty members across departments"
                 })]
               })]
-            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("span", {
+            }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("span", {
               className: "chart-badge",
               children: [facultyGroupCount || 0, " ", facultyGroupCount === 1 ? "Department" : "Departments"]
             })]
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
             className: "chart-wrapper",
-            children: facultyChartData.length ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_4__.ResponsiveContainer, {
+            children: facultyChartData.length ? /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_3__.ResponsiveContainer, {
               width: "100%",
               height: 260,
-              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)(recharts__WEBPACK_IMPORTED_MODULE_11__.BarChart, {
+              children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)(recharts__WEBPACK_IMPORTED_MODULE_10__.BarChart, {
                 data: facultyChartData,
-                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_7__.CartesianGrid, {
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_6__.CartesianGrid, {
                   strokeDasharray: "3 3"
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_9__.XAxis, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_8__.XAxis, {
                   dataKey: "name",
                   interval: 0,
                   angle: -15,
                   textAnchor: "end",
                   height: 60
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_10__.YAxis, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_9__.YAxis, {
                   allowDecimals: false
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_3__.Tooltip, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_2__.Tooltip, {
                   formatter: function formatter(value) {
                     return "".concat(value, " members");
                   }
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_2__.Legend, {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_8__.Bar, {
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_7__.Bar, {
                   dataKey: "value",
                   children: facultyChartData.map(function (entry, index) {
-                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_5__.Cell, {
-                      fill: chartColors[index % chartColors.length]
+                    return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)(recharts__WEBPACK_IMPORTED_MODULE_4__.Cell, {
+                      fill: CHART_COLORS[index % CHART_COLORS.length]
                     }, "faculty-bar-".concat(entry.name, "-").concat(index));
                   })
                 })]
               })
-            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("div", {
+            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
               className: "chart-empty",
               children: "No chart data yet."
             })
-          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("ul", {
-            children: topFacultyPerDepartment.length ? topFacultyPerDepartment.map(function (dept) {
-              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("li", {
-                children: [dept.label, " ", /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsxs)("span", {
-                  children: [dept.count, " members"]
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
+            className: "chart-summary",
+            children: facultySummary.length ? facultySummary.map(function (dept) {
+              return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                className: "chart-summary__item",
+                children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                  className: "chart-summary__color",
+                  style: {
+                    backgroundColor: dept.color
+                  }
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                  className: "chart-summary__details",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    className: "chart-summary__label",
+                    children: dept.label
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    className: "chart-summary__meta",
+                    children: "".concat(dept.percentage % 1 === 0 ? dept.percentage.toFixed(0) : dept.percentage.toFixed(1), "% of total faculty")
+                  })]
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsxs)("div", {
+                  className: "chart-summary__value",
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("strong", {
+                    children: dept.count
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("span", {
+                    children: "members"
+                  })]
                 })]
               }, dept.id || dept.label);
-            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_20__.jsx)("li", {
+            }) : /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_19__.jsx)("div", {
+              className: "chart-summary__empty",
               children: "No faculty data yet."
             })
           })]
@@ -115573,11 +115361,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _sass_faculty_scss__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../../sass/faculty.scss */ "./resources/sass/faculty.scss");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+var _excluded = ["faculty_id_display"],
+  _excluded2 = ["faculty_id_display"];
+function _objectWithoutProperties(e, t) { if (null == e) return {}; var o, r, i = _objectWithoutPropertiesLoose(e, t); if (Object.getOwnPropertySymbols) { var n = Object.getOwnPropertySymbols(e); for (r = 0; r < n.length; r++) o = n[r], -1 === t.indexOf(o) && {}.propertyIsEnumerable.call(e, o) && (i[o] = e[o]); } return i; }
+function _objectWithoutPropertiesLoose(r, e) { if (null == r) return {}; var t = {}; for (var n in r) if ({}.hasOwnProperty.call(r, n)) { if (-1 !== e.indexOf(n)) continue; t[n] = r[n]; } return t; }
 function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
 function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
 function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArray(r) { if ("undefined" != typeof Symbol && null != r[Symbol.iterator] || null != r["@@iterator"]) return Array.from(r); }
+function _arrayWithoutHoles(r) { if (Array.isArray(r)) return _arrayLikeToArray(r); }
 function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
 function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
@@ -115605,7 +115401,8 @@ var defaultForm = {
   position: "",
   status: "Active",
   department_id: "",
-  date_hired: ""
+  date_hired: "",
+  faculty_id_display: ""
 };
 function Faculty() {
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
@@ -115644,6 +115441,10 @@ function Faculty() {
     _useState16 = _slicedToArray(_useState15, 2),
     departmentsList = _useState16[0],
     setDepartmentsList = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState18 = _slicedToArray(_useState17, 2),
+    selectedDepartmentHeadFacultyId = _useState18[0],
+    setSelectedDepartmentHeadFacultyId = _useState18[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     fetchFaculty();
     fetchDepartments();
@@ -115722,6 +115523,21 @@ function Faculty() {
       return (member.status || "").toLowerCase() === "active";
     }).length;
   }, [faculty]);
+  var formatFacultyId = function formatFacultyId(value) {
+    if (value === undefined || value === null) return "";
+    var numeric = Number(value);
+    if (Number.isNaN(numeric)) return value;
+    return numeric.toString().padStart(3, "0");
+  };
+  var getNextFacultyId = function getNextFacultyId() {
+    var numericIds = faculty.map(function (member) {
+      return Number(member === null || member === void 0 ? void 0 : member.faculty_id);
+    }).filter(function (id) {
+      return !Number.isNaN(id) && id > 0;
+    });
+    var nextValue = numericIds.length ? Math.max.apply(Math, _toConsumableArray(numericIds)) + 1 : 1;
+    return formatFacultyId(nextValue);
+  };
   var filteredFaculty = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     var q = search.trim().toLowerCase();
     return faculty.filter(function (member) {
@@ -115750,104 +115566,212 @@ function Faculty() {
     setForm(function (prev) {
       return _objectSpread(_objectSpread({}, prev), {}, _defineProperty({}, name, value));
     });
+    if (name === "position") {
+      if (value === "Department Head") {
+        setSelectedDepartmentHeadFacultyId(editId !== null && editId !== void 0 ? editId : form.faculty_id);
+      } else {
+        setSelectedDepartmentHeadFacultyId(null);
+      }
+    }
   };
-  var handleAddFaculty = /*#__PURE__*/function () {
-    var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(e) {
-      var res, result, _t3;
+  var updateDepartmentHead = /*#__PURE__*/function () {
+    var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3(departmentId, facultyId) {
+      var res, errorBody, _t3;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.p = _context3.n) {
           case 0:
-            e.preventDefault();
+            if (!(departmentId === undefined || departmentId === null || departmentId === "")) {
+              _context3.n = 1;
+              break;
+            }
+            return _context3.a(2);
+          case 1:
             _context3.p = 1;
             _context3.n = 2;
-            return fetch("/api/faculty", {
-              method: "POST",
+            return fetch("/api/departments/".concat(departmentId), {
+              method: "PUT",
               headers: {
                 "Content-Type": "application/json"
               },
-              body: JSON.stringify(form)
+              body: JSON.stringify({
+                faculty_head_id: facultyId
+              })
             });
           case 2:
             res = _context3.v;
-            _context3.n = 3;
-            return res.json();
-          case 3:
-            result = _context3.v;
             if (res.ok) {
               _context3.n = 4;
               break;
             }
-            alert("Error: " + (result.message || JSON.stringify(result)));
-            console.error("Add Faculty Error:", result);
-            return _context3.a(2);
+            _context3.n = 3;
+            return res.json()["catch"](function () {
+              return {};
+            });
+          case 3:
+            errorBody = _context3.v;
+            console.error("Failed to update department head", res.status, errorBody);
           case 4:
-            resetForm();
-            fetchFaculty();
             _context3.n = 6;
             break;
           case 5:
             _context3.p = 5;
             _t3 = _context3.v;
-            alert("Network error: " + _t3);
-            console.error("Network error:", _t3);
+            console.error("Failed to update department head", _t3);
           case 6:
             return _context3.a(2);
         }
       }, _callee3, null, [[1, 5]]);
     }));
-    return function handleAddFaculty(_x) {
+    return function updateDepartmentHead(_x, _x2) {
       return _ref3.apply(this, arguments);
+    };
+  }();
+  var handleAddFaculty = /*#__PURE__*/function () {
+    var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(e) {
+      var faculty_id_display, payload, res, result, _t4;
+      return _regenerator().w(function (_context4) {
+        while (1) switch (_context4.p = _context4.n) {
+          case 0:
+            e.preventDefault();
+            _context4.p = 1;
+            faculty_id_display = form.faculty_id_display, payload = _objectWithoutProperties(form, _excluded);
+            _context4.n = 2;
+            return fetch("/api/faculty", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json"
+              },
+              body: JSON.stringify(payload)
+            });
+          case 2:
+            res = _context4.v;
+            _context4.n = 3;
+            return res.json();
+          case 3:
+            result = _context4.v;
+            if (res.ok) {
+              _context4.n = 4;
+              break;
+            }
+            alert("Error: " + (result.message || JSON.stringify(result)));
+            console.error("Add Faculty Error:", result);
+            return _context4.a(2);
+          case 4:
+            if (!(payload.position === "Department Head")) {
+              _context4.n = 5;
+              break;
+            }
+            _context4.n = 5;
+            return updateDepartmentHead(payload.department_id, result.faculty_id);
+          case 5:
+            resetForm();
+            fetchFaculty();
+            _context4.n = 7;
+            break;
+          case 6:
+            _context4.p = 6;
+            _t4 = _context4.v;
+            alert("Network error: " + _t4);
+            console.error("Network error:", _t4);
+          case 7:
+            return _context4.a(2);
+        }
+      }, _callee4, null, [[1, 6]]);
+    }));
+    return function handleAddFaculty(_x3) {
+      return _ref4.apply(this, arguments);
     };
   }();
   var handleEditFaculty = function handleEditFaculty(member) {
     setEditId(member.faculty_id);
-    setForm(_objectSpread(_objectSpread({}, defaultForm), member));
+    setForm(_objectSpread(_objectSpread(_objectSpread({}, defaultForm), member), {}, {
+      faculty_id_display: formatFacultyId(member.faculty_id)
+    }));
+    setSelectedDepartmentHeadFacultyId((member.position || "").toLowerCase() === "department head" ? member.faculty_id : null);
     setShowModal(true);
   };
   var handleUpdateFaculty = /*#__PURE__*/function () {
-    var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(e) {
-      return _regenerator().w(function (_context4) {
-        while (1) switch (_context4.n) {
+    var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(e) {
+      var faculty_id_display, payload, previousRecord, resolveDepartmentId, previousDepartmentId, wasDepartmentHead, isDepartmentHead, currentDepartmentId;
+      return _regenerator().w(function (_context5) {
+        while (1) switch (_context5.n) {
           case 0:
             e.preventDefault();
-            _context4.n = 1;
+            faculty_id_display = form.faculty_id_display, payload = _objectWithoutProperties(form, _excluded2);
+            previousRecord = faculty.find(function (member) {
+              return member.faculty_id === editId;
+            }) || {};
+            resolveDepartmentId = function resolveDepartmentId(record) {
+              var _ref6, _record$department_id, _record$department;
+              return (_ref6 = (_record$department_id = record === null || record === void 0 ? void 0 : record.department_id) !== null && _record$department_id !== void 0 ? _record$department_id : record === null || record === void 0 || (_record$department = record.department) === null || _record$department === void 0 ? void 0 : _record$department.department_id) !== null && _ref6 !== void 0 ? _ref6 : null;
+            };
+            previousDepartmentId = resolveDepartmentId(previousRecord);
+            wasDepartmentHead = (previousRecord.position || "").toLowerCase() === "department head";
+            _context5.n = 1;
             return fetch("/api/faculty/".concat(editId), {
               method: "PUT",
               headers: {
                 "Content-Type": "application/json"
               },
-              body: JSON.stringify(form)
+              body: JSON.stringify(payload)
             });
           case 1:
+            isDepartmentHead = payload.position === "Department Head";
+            currentDepartmentId = resolveDepartmentId(payload);
+            if (!(wasDepartmentHead && previousDepartmentId && previousDepartmentId !== currentDepartmentId)) {
+              _context5.n = 2;
+              break;
+            }
+            _context5.n = 2;
+            return updateDepartmentHead(previousDepartmentId, null);
+          case 2:
+            if (!(isDepartmentHead && currentDepartmentId)) {
+              _context5.n = 4;
+              break;
+            }
+            _context5.n = 3;
+            return updateDepartmentHead(currentDepartmentId, editId);
+          case 3:
+            _context5.n = 5;
+            break;
+          case 4:
+            if (!(wasDepartmentHead && previousDepartmentId)) {
+              _context5.n = 5;
+              break;
+            }
+            _context5.n = 5;
+            return updateDepartmentHead(previousDepartmentId, null);
+          case 5:
             resetForm();
             fetchFaculty();
-          case 2:
-            return _context4.a(2);
+            fetchDepartments();
+          case 6:
+            return _context5.a(2);
         }
-      }, _callee4);
+      }, _callee5);
     }));
-    return function handleUpdateFaculty(_x2) {
-      return _ref4.apply(this, arguments);
+    return function handleUpdateFaculty(_x4) {
+      return _ref5.apply(this, arguments);
     };
   }();
   var handleArchiveFaculty = /*#__PURE__*/function () {
-    var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(id) {
-      return _regenerator().w(function (_context5) {
-        while (1) switch (_context5.n) {
+    var _ref7 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6(id) {
+      return _regenerator().w(function (_context6) {
+        while (1) switch (_context6.n) {
           case 0:
-            _context5.n = 1;
+            _context6.n = 1;
             return fetch("/api/faculty/".concat(id), {
               method: "DELETE"
             });
           case 1:
             fetchFaculty();
           case 2:
-            return _context5.a(2);
+            return _context6.a(2);
         }
-      }, _callee5);
+      }, _callee6);
     }));
-    return function handleArchiveFaculty(_x3) {
-      return _ref5.apply(this, arguments);
+    return function handleArchiveFaculty(_x5) {
+      return _ref7.apply(this, arguments);
     };
   }();
   var handleSearch = function handleSearch(e) {
@@ -115856,7 +115780,9 @@ function Faculty() {
   var resetForm = function resetForm() {
     setShowModal(false);
     setEditId(null);
-    setForm(defaultForm);
+    setForm(_objectSpread(_objectSpread({}, defaultForm), {}, {
+      faculty_id_display: getNextFacultyId()
+    }));
     setAvatar(null);
     setAvatarPreview(null);
   };
@@ -115907,7 +115833,9 @@ function Faculty() {
             onClick: function onClick() {
               setShowModal(true);
               setEditId(null);
-              setForm(defaultForm);
+              setForm(_objectSpread(_objectSpread({}, defaultForm), {}, {
+                faculty_id_display: getNextFacultyId()
+              }));
               setAvatar(null);
               setAvatarPreview(null);
             },
@@ -115959,6 +115887,8 @@ function Faculty() {
             children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("thead", {
               children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("tr", {
                 children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("th", {
+                  children: "Faculty ID"
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("th", {
                   children: "Name"
                 }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("th", {
                   children: "Position"
@@ -115973,7 +115903,9 @@ function Faculty() {
             }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("tbody", {
               children: filteredFaculty.length ? filteredFaculty.map(function (member) {
                 return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("tr", {
-                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("td", {
+                  children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("td", {
+                    children: formatFacultyId(member.faculty_id)
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("td", {
                     children: [member.first_name, " ", member.last_name]
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("td", {
                     children: member.position || "—"
@@ -116149,10 +116081,11 @@ function Faculty() {
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("div", {
                 className: "grid grid--three",
                 children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("input", {
-                  name: "faculty_code",
-                  value: form.faculty_code || "",
+                  name: "faculty_id_display",
+                  value: form.faculty_id_display,
                   onChange: handleChange,
-                  placeholder: "Faculty ID"
+                  placeholder: "Faculty ID",
+                  readOnly: true
                 }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("div", {
                   className: "select-field",
                   children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("select", {
@@ -116170,12 +116103,27 @@ function Faculty() {
                       }, dept.department_id);
                     })]
                   })
-                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("input", {
-                  name: "position",
-                  value: form.position,
-                  onChange: handleChange,
-                  placeholder: "Position",
-                  required: true
+                }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("div", {
+                  className: "select-field",
+                  children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsxs)("select", {
+                    name: "position",
+                    value: form.position,
+                    onChange: handleChange,
+                    required: true,
+                    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("option", {
+                      value: "",
+                      children: "Select Position"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("option", {
+                      value: "Dean",
+                      children: "Dean"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("option", {
+                      value: "Instructor",
+                      children: "Instructor"
+                    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("option", {
+                      value: "Department Head",
+                      children: "Department Head"
+                    })]
+                  })
                 })]
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_11__.jsx)("div", {
                 className: "grid grid--one",
@@ -116284,7 +116232,7 @@ var defaultProfile = {
   last_login_location: ""
 };
 var Profile = function Profile() {
-  var _profile$name, _profile$role;
+  var _profile$name2, _profile$role2;
   var _useState = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultProfile),
     _useState2 = _slicedToArray(_useState, 2),
     profile = _useState2[0],
@@ -116581,6 +116529,16 @@ var Profile = function Profile() {
       return _ref5.apply(this, arguments);
     };
   }();
+  var sidebarProfile = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
+    var _profile$name, _ref6, _profile$username2, _profile$role;
+    return {
+      name: (_profile$name = profile === null || profile === void 0 ? void 0 : profile.name) !== null && _profile$name !== void 0 ? _profile$name : defaultProfile.name,
+      email: (_ref6 = (_profile$username2 = profile === null || profile === void 0 ? void 0 : profile.username) !== null && _profile$username2 !== void 0 ? _profile$username2 : profile === null || profile === void 0 ? void 0 : profile.email) !== null && _ref6 !== void 0 ? _ref6 : defaultProfile.username,
+      role: (_profile$role = profile === null || profile === void 0 ? void 0 : profile.role) !== null && _profile$role !== void 0 ? _profile$role : defaultProfile.role,
+      last_login_at: profile === null || profile === void 0 ? void 0 : profile.last_login_at,
+      lastLogin: profile === null || profile === void 0 ? void 0 : profile.lastLogin
+    };
+  }, [profile]);
   var infoChips = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     var _profile$status;
     if (!profile) return [];
@@ -116612,7 +116570,9 @@ var Profile = function Profile() {
   }, [profile]);
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
     className: "dashboard-container",
-    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(_sidebar__WEBPACK_IMPORTED_MODULE_7__["default"], {}), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("main", {
+    children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)(_sidebar__WEBPACK_IMPORTED_MODULE_7__["default"], {
+      profileOverride: sidebarProfile
+    }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("main", {
       className: "dashboard-main profile-page",
       children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("header", {
         className: "profile-header",
@@ -116647,7 +116607,7 @@ var Profile = function Profile() {
             className: "profile-card__top",
             children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
               children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("h2", {
-                children: (_profile$name = profile === null || profile === void 0 ? void 0 : profile.name) !== null && _profile$name !== void 0 ? _profile$name : defaultProfile.name
+                children: (_profile$name2 = profile === null || profile === void 0 ? void 0 : profile.name) !== null && _profile$name2 !== void 0 ? _profile$name2 : defaultProfile.name
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("div", {
                 className: "profile-card__badges",
                 children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("span", {
@@ -116658,7 +116618,7 @@ var Profile = function Profile() {
                   children: "Active"
                 })]
               }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("p", {
-                children: (_profile$role = profile === null || profile === void 0 ? void 0 : profile.role) !== null && _profile$role !== void 0 ? _profile$role : defaultProfile.role
+                children: (_profile$role2 = profile === null || profile === void 0 ? void 0 : profile.role) !== null && _profile$role2 !== void 0 ? _profile$role2 : defaultProfile.role
               })]
             }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("button", {
               className: "action-pill action-pill--edit",
@@ -116788,12 +116748,12 @@ var Profile = function Profile() {
           })
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
           className: "activity-grid",
-          children: infoChips.map(function (_ref6) {
-            var title = _ref6.title,
-              subtitle = _ref6.subtitle,
-              caption = _ref6.caption,
-              Icon = _ref6.icon,
-              tone = _ref6.tone;
+          children: infoChips.map(function (_ref7) {
+            var title = _ref7.title,
+              subtitle = _ref7.subtitle,
+              caption = _ref7.caption,
+              Icon = _ref7.icon,
+              tone = _ref7.tone;
             return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsxs)("article", {
               className: "activity-card activity-card--".concat(tone),
               children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_9__.jsx)("div", {
@@ -117461,42 +117421,46 @@ function Settings() {
     _useState10 = _slicedToArray(_useState1, 2),
     departments = _useState10[0],
     setDepartments = _useState10[1];
-  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+  var _useState11 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState12 = _slicedToArray(_useState11, 2),
-    showDeptModal = _useState12[0],
-    setShowDeptModal = _useState12[1];
-  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
+    facultyOptions = _useState12[0],
+    setFacultyOptions = _useState12[1];
+  var _useState13 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState14 = _slicedToArray(_useState13, 2),
+    showDeptModal = _useState14[0],
+    setShowDeptModal = _useState14[1];
+  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
       name: "",
       status: "Active"
     }),
-    _useState14 = _slicedToArray(_useState13, 2),
-    deptForm = _useState14[0],
-    setDeptForm = _useState14[1];
-  var _useState15 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState16 = _slicedToArray(_useState15, 2),
-    editDeptId = _useState16[0],
-    setEditDeptId = _useState16[1];
-  // Academic Years
-  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
+    deptForm = _useState16[0],
+    setDeptForm = _useState16[1];
+  var _useState17 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState18 = _slicedToArray(_useState17, 2),
-    years = _useState18[0],
-    setYears = _useState18[1];
-  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    editDeptId = _useState18[0],
+    setEditDeptId = _useState18[1];
+  // Academic Years
+  var _useState19 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)([]),
     _useState20 = _slicedToArray(_useState19, 2),
-    showYearModal = _useState20[0],
-    setShowYearModal = _useState20[1];
-  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
+    years = _useState20[0],
+    setYears = _useState20[1];
+  var _useState21 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(false),
+    _useState22 = _slicedToArray(_useState21, 2),
+    showYearModal = _useState22[0],
+    setShowYearModal = _useState22[1];
+  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)({
       start_date: "",
       end_date: "",
       status: "Active"
     }),
-    _useState22 = _slicedToArray(_useState21, 2),
-    yearForm = _useState22[0],
-    setYearForm = _useState22[1];
-  var _useState23 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
     _useState24 = _slicedToArray(_useState23, 2),
-    editYearId = _useState24[0],
-    setEditYearId = _useState24[1];
+    yearForm = _useState24[0],
+    setYearForm = _useState24[1];
+  var _useState25 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(null),
+    _useState26 = _slicedToArray(_useState25, 2),
+    editYearId = _useState26[0],
+    setEditYearId = _useState26[1];
   var toDateInputValue = function toDateInputValue(value) {
     if (!value) return "";
     return value.includes("T") ? value.split("T")[0] : value;
@@ -117517,6 +117481,7 @@ function Settings() {
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     fetchCourses();
     fetchDepartments();
+    fetchFacultyOptions();
     fetchYears();
   }, []);
 
@@ -117573,44 +117538,70 @@ function Settings() {
       return _ref2.apply(this, arguments);
     };
   }();
-  var fetchYears = /*#__PURE__*/function () {
+  var fetchFacultyOptions = /*#__PURE__*/function () {
     var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee3() {
       var res, data;
       return _regenerator().w(function (_context3) {
         while (1) switch (_context3.n) {
           case 0:
             _context3.n = 1;
-            return fetch("/api/academic-years");
+            return fetch("/api/faculty");
           case 1:
             res = _context3.v;
             _context3.n = 2;
             return res.json();
           case 2:
             data = _context3.v;
-            setYears(Array.isArray(data) ? data.filter(function (year) {
-              return !year.deleted_at;
+            setFacultyOptions(Array.isArray(data) ? data.filter(function (member) {
+              return !member.deleted_at;
             }) : []);
           case 3:
             return _context3.a(2);
         }
       }, _callee3);
     }));
-    return function fetchYears() {
+    return function fetchFacultyOptions() {
       return _ref3.apply(this, arguments);
+    };
+  }();
+  var fetchYears = /*#__PURE__*/function () {
+    var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4() {
+      var res, data;
+      return _regenerator().w(function (_context4) {
+        while (1) switch (_context4.n) {
+          case 0:
+            _context4.n = 1;
+            return fetch("/api/academic-years");
+          case 1:
+            res = _context4.v;
+            _context4.n = 2;
+            return res.json();
+          case 2:
+            data = _context4.v;
+            setYears(Array.isArray(data) ? data.filter(function (year) {
+              return !year.deleted_at;
+            }) : []);
+          case 3:
+            return _context4.a(2);
+        }
+      }, _callee4);
+    }));
+    return function fetchYears() {
+      return _ref4.apply(this, arguments);
     };
   }();
 
   // Add/Edit/Archive logic for Courses
   var handleAddCourse = /*#__PURE__*/function () {
-    var _ref4 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee4(e) {
+    var _ref5 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(e) {
       var payload;
-      return _regenerator().w(function (_context4) {
-        while (1) switch (_context4.n) {
+      return _regenerator().w(function (_context5) {
+        while (1) switch (_context5.n) {
           case 0:
             e.preventDefault();
             payload = _objectSpread({}, courseForm);
             delete payload.course_code;
-            _context4.n = 1;
+            _context5.n = 1;
             return fetch("/api/courses", {
               method: "POST",
               headers: {
@@ -117629,20 +117620,20 @@ function Settings() {
             });
             fetchCourses();
           case 2:
-            return _context4.a(2);
+            return _context5.a(2);
         }
-      }, _callee4);
+      }, _callee5);
     }));
     return function handleAddCourse(_x) {
-      return _ref4.apply(this, arguments);
+      return _ref5.apply(this, arguments);
     };
   }();
   var handleEditCourse = function handleEditCourse(course) {
-    var _ref5, _course$course_name, _ref6, _course$department_id, _course$department, _course$duration, _course$credits, _course$status;
+    var _ref6, _course$course_name, _ref7, _course$department_id, _course$department, _course$duration, _course$credits, _course$status;
     setEditCourseId(course.course_id);
     setCourseForm({
-      course_name: (_ref5 = (_course$course_name = course.course_name) !== null && _course$course_name !== void 0 ? _course$course_name : course.name) !== null && _ref5 !== void 0 ? _ref5 : "",
-      department_id: (_ref6 = (_course$department_id = course.department_id) !== null && _course$department_id !== void 0 ? _course$department_id : (_course$department = course.department) === null || _course$department === void 0 ? void 0 : _course$department.department_id) !== null && _ref6 !== void 0 ? _ref6 : "",
+      course_name: (_ref6 = (_course$course_name = course.course_name) !== null && _course$course_name !== void 0 ? _course$course_name : course.name) !== null && _ref6 !== void 0 ? _ref6 : "",
+      department_id: (_ref7 = (_course$department_id = course.department_id) !== null && _course$department_id !== void 0 ? _course$department_id : (_course$department = course.department) === null || _course$department === void 0 ? void 0 : _course$department.department_id) !== null && _ref7 !== void 0 ? _ref7 : "",
       duration: (_course$duration = course.duration) !== null && _course$duration !== void 0 ? _course$duration : "",
       credits: (_course$credits = course.credits) !== null && _course$credits !== void 0 ? _course$credits : "",
       status: (_course$status = course.status) !== null && _course$status !== void 0 ? _course$status : "Active"
@@ -117650,12 +117641,12 @@ function Settings() {
     setShowCourseModal(true);
   };
   var handleUpdateCourse = /*#__PURE__*/function () {
-    var _ref7 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee5(e) {
-      return _regenerator().w(function (_context5) {
-        while (1) switch (_context5.n) {
+    var _ref8 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6(e) {
+      return _regenerator().w(function (_context6) {
+        while (1) switch (_context6.n) {
           case 0:
             e.preventDefault();
-            _context5.n = 1;
+            _context6.n = 1;
             return fetch("/api/courses/".concat(editCourseId), {
               method: "PUT",
               headers: {
@@ -117675,43 +117666,43 @@ function Settings() {
             });
             fetchCourses();
           case 2:
-            return _context5.a(2);
+            return _context6.a(2);
         }
-      }, _callee5);
+      }, _callee6);
     }));
     return function handleUpdateCourse(_x2) {
-      return _ref7.apply(this, arguments);
+      return _ref8.apply(this, arguments);
     };
   }();
   var handleArchiveCourse = /*#__PURE__*/function () {
-    var _ref8 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee6(id) {
-      return _regenerator().w(function (_context6) {
-        while (1) switch (_context6.n) {
+    var _ref9 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee7(id) {
+      return _regenerator().w(function (_context7) {
+        while (1) switch (_context7.n) {
           case 0:
-            _context6.n = 1;
+            _context7.n = 1;
             return fetch("/api/courses/".concat(id), {
               method: "DELETE"
             });
           case 1:
             fetchCourses();
           case 2:
-            return _context6.a(2);
+            return _context7.a(2);
         }
-      }, _callee6);
+      }, _callee7);
     }));
     return function handleArchiveCourse(_x3) {
-      return _ref8.apply(this, arguments);
+      return _ref9.apply(this, arguments);
     };
   }();
 
   // Add/Edit/Archive logic for Departments
   var handleAddDept = /*#__PURE__*/function () {
-    var _ref9 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee7(e) {
-      return _regenerator().w(function (_context7) {
-        while (1) switch (_context7.n) {
+    var _ref0 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee8(e) {
+      return _regenerator().w(function (_context8) {
+        while (1) switch (_context8.n) {
           case 0:
             e.preventDefault();
-            _context7.n = 1;
+            _context8.n = 1;
             return fetch("/api/departments", {
               method: "POST",
               headers: {
@@ -117727,12 +117718,12 @@ function Settings() {
             });
             fetchDepartments();
           case 2:
-            return _context7.a(2);
+            return _context8.a(2);
         }
-      }, _callee7);
+      }, _callee8);
     }));
     return function handleAddDept(_x4) {
-      return _ref9.apply(this, arguments);
+      return _ref0.apply(this, arguments);
     };
   }();
   var handleEditDept = function handleEditDept(dept) {
@@ -117745,12 +117736,12 @@ function Settings() {
     setShowDeptModal(true);
   };
   var handleUpdateDept = /*#__PURE__*/function () {
-    var _ref0 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee8(e) {
-      return _regenerator().w(function (_context8) {
-        while (1) switch (_context8.n) {
+    var _ref1 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee9(e) {
+      return _regenerator().w(function (_context9) {
+        while (1) switch (_context9.n) {
           case 0:
             e.preventDefault();
-            _context8.n = 1;
+            _context9.n = 1;
             return fetch("/api/departments/".concat(editDeptId), {
               method: "PUT",
               headers: {
@@ -117767,41 +117758,41 @@ function Settings() {
             });
             fetchDepartments();
           case 2:
-            return _context8.a(2);
+            return _context9.a(2);
         }
-      }, _callee8);
+      }, _callee9);
     }));
     return function handleUpdateDept(_x5) {
-      return _ref0.apply(this, arguments);
+      return _ref1.apply(this, arguments);
     };
   }();
   var handleArchiveDept = /*#__PURE__*/function () {
-    var _ref1 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee9(id) {
-      return _regenerator().w(function (_context9) {
-        while (1) switch (_context9.n) {
+    var _ref10 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee0(id) {
+      return _regenerator().w(function (_context0) {
+        while (1) switch (_context0.n) {
           case 0:
-            _context9.n = 1;
+            _context0.n = 1;
             return fetch("/api/departments/".concat(id), {
               method: "DELETE"
             });
           case 1:
             fetchDepartments();
           case 2:
-            return _context9.a(2);
+            return _context0.a(2);
         }
-      }, _callee9);
+      }, _callee0);
     }));
     return function handleArchiveDept(_x6) {
-      return _ref1.apply(this, arguments);
+      return _ref10.apply(this, arguments);
     };
   }();
 
   // Add/Edit/Archive logic for Academic Years
   var handleAddYear = /*#__PURE__*/function () {
-    var _ref10 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee0(e) {
+    var _ref11 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee1(e) {
       var payload;
-      return _regenerator().w(function (_context0) {
-        while (1) switch (_context0.n) {
+      return _regenerator().w(function (_context1) {
+        while (1) switch (_context1.n) {
           case 0:
             e.preventDefault();
             payload = {
@@ -117809,7 +117800,7 @@ function Settings() {
               end_date: yearForm.end_date,
               status: yearForm.status
             };
-            _context0.n = 1;
+            _context1.n = 1;
             return fetch("/api/academic-years", {
               method: "POST",
               headers: {
@@ -117826,12 +117817,12 @@ function Settings() {
             });
             fetchYears();
           case 2:
-            return _context0.a(2);
+            return _context1.a(2);
         }
-      }, _callee0);
+      }, _callee1);
     }));
     return function handleAddYear(_x7) {
-      return _ref10.apply(this, arguments);
+      return _ref11.apply(this, arguments);
     };
   }();
   var handleEditYear = function handleEditYear(year) {
@@ -117845,10 +117836,10 @@ function Settings() {
     setShowYearModal(true);
   };
   var handleUpdateYear = /*#__PURE__*/function () {
-    var _ref11 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee1(e) {
+    var _ref12 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee10(e) {
       var payload;
-      return _regenerator().w(function (_context1) {
-        while (1) switch (_context1.n) {
+      return _regenerator().w(function (_context10) {
+        while (1) switch (_context10.n) {
           case 0:
             e.preventDefault();
             payload = {
@@ -117856,7 +117847,7 @@ function Settings() {
               end_date: yearForm.end_date,
               status: yearForm.status
             };
-            _context1.n = 1;
+            _context10.n = 1;
             return fetch("/api/academic-years/".concat(editYearId), {
               method: "PUT",
               headers: {
@@ -117874,32 +117865,32 @@ function Settings() {
             });
             fetchYears();
           case 2:
-            return _context1.a(2);
+            return _context10.a(2);
         }
-      }, _callee1);
+      }, _callee10);
     }));
     return function handleUpdateYear(_x8) {
-      return _ref11.apply(this, arguments);
+      return _ref12.apply(this, arguments);
     };
   }();
   var handleArchiveYear = /*#__PURE__*/function () {
-    var _ref12 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee10(id) {
-      return _regenerator().w(function (_context10) {
-        while (1) switch (_context10.n) {
+    var _ref13 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee11(id) {
+      return _regenerator().w(function (_context11) {
+        while (1) switch (_context11.n) {
           case 0:
-            _context10.n = 1;
+            _context11.n = 1;
             return fetch("/api/academic-years/".concat(id), {
               method: "DELETE"
             });
           case 1:
             fetchYears();
           case 2:
-            return _context10.a(2);
+            return _context11.a(2);
         }
-      }, _callee10);
+      }, _callee11);
     }));
     return function handleArchiveYear(_x9) {
-      return _ref12.apply(this, arguments);
+      return _ref13.apply(this, arguments);
     };
   }();
   var activeTabConfig = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
@@ -117929,7 +117920,7 @@ function Settings() {
   }, []);
   var tabMeta = activeTabConfig[activeTab];
   var stats = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
-    var _ref13, _years$find$year, _years$find, _years$;
+    var _ref14, _years$find$year, _years$find, _years$;
     return [{
       label: "Active Courses",
       value: courses.length,
@@ -117940,9 +117931,9 @@ function Settings() {
       icon: lucide_react__WEBPACK_IMPORTED_MODULE_3__["default"]
     }, {
       label: "Current Year",
-      value: (_ref13 = (_years$find$year = (_years$find = years.find(function (year) {
+      value: (_ref14 = (_years$find$year = (_years$find = years.find(function (year) {
         return (year.status || "").toLowerCase() === "active";
-      })) === null || _years$find === void 0 ? void 0 : _years$find.year) !== null && _years$find$year !== void 0 ? _years$find$year : (_years$ = years[0]) === null || _years$ === void 0 ? void 0 : _years$.year) !== null && _ref13 !== void 0 ? _ref13 : "—",
+      })) === null || _years$find === void 0 ? void 0 : _years$find.year) !== null && _years$find$year !== void 0 ? _years$find$year : (_years$ = years[0]) === null || _years$ === void 0 ? void 0 : _years$.year) !== null && _ref14 !== void 0 ? _ref14 : "—",
       icon: lucide_react__WEBPACK_IMPORTED_MODULE_5__["default"]
     }];
   }, [courses.length, departments.length, years]);
@@ -117982,10 +117973,10 @@ function Settings() {
           })]
         }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
           className: "settings-stats",
-          children: stats.map(function (_ref14) {
-            var label = _ref14.label,
-              value = _ref14.value,
-              Icon = _ref14.icon;
+          children: stats.map(function (_ref15) {
+            var label = _ref15.label,
+              value = _ref15.value,
+              Icon = _ref15.icon;
             return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("div", {
               className: "settings-stats__item",
               children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
@@ -118017,10 +118008,10 @@ function Settings() {
           key: "years",
           label: "Academic Year Information",
           icon: lucide_react__WEBPACK_IMPORTED_MODULE_4__["default"]
-        }].map(function (_ref15) {
-          var key = _ref15.key,
-            label = _ref15.label,
-            Icon = _ref15.icon;
+        }].map(function (_ref16) {
+          var key = _ref16.key,
+            label = _ref16.label,
+            Icon = _ref16.icon;
           return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("button", {
             className: activeTab === key ? "is-active" : "",
             onClick: function onClick() {
@@ -118104,6 +118095,8 @@ function Settings() {
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("th", {
                     children: "Department"
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("th", {
+                    children: "Department Head"
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("th", {
                     children: "Status"
                   })]
                 }), activeTab === "years" && /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.Fragment, {
@@ -118120,10 +118113,10 @@ function Settings() {
               })
             }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("tbody", {
               children: [activeTab === "courses" && courses.map(function (course) {
-                var _ref16, _course$department$na, _course$department2, _departments$find, _course$course_name2;
-                var departmentName = (_ref16 = (_course$department$na = (_course$department2 = course.department) === null || _course$department2 === void 0 ? void 0 : _course$department2.name) !== null && _course$department$na !== void 0 ? _course$department$na : (_departments$find = departments.find(function (dept) {
+                var _ref17, _course$department$na, _course$department2, _departments$find, _course$course_name2;
+                var departmentName = (_ref17 = (_course$department$na = (_course$department2 = course.department) === null || _course$department2 === void 0 ? void 0 : _course$department2.name) !== null && _course$department$na !== void 0 ? _course$department$na : (_departments$find = departments.find(function (dept) {
                   return dept.department_id === course.department_id;
-                })) === null || _departments$find === void 0 ? void 0 : _departments$find.name) !== null && _ref16 !== void 0 ? _ref16 : "—";
+                })) === null || _departments$find === void 0 ? void 0 : _departments$find.name) !== null && _ref17 !== void 0 ? _ref17 : "—";
                 return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("tr", {
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("td", {
                     children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
@@ -118168,12 +118161,22 @@ function Settings() {
                   })]
                 }, course.course_id);
               }), activeTab === "departments" && departments.map(function (dept) {
+                var _dept$faculty_head, _dept$faculty_head2, _facultyOptions$find, _facultyOptions$find2, _facultyOptions$find3;
+                var headName = (_dept$faculty_head = dept.faculty_head) !== null && _dept$faculty_head !== void 0 && _dept$faculty_head.first_name && (_dept$faculty_head2 = dept.faculty_head) !== null && _dept$faculty_head2 !== void 0 && _dept$faculty_head2.last_name ? "".concat(dept.faculty_head.first_name, " ").concat(dept.faculty_head.last_name) : (_facultyOptions$find = facultyOptions.find(function (member) {
+                  return member.faculty_id === dept.faculty_head_id;
+                })) !== null && _facultyOptions$find !== void 0 && _facultyOptions$find.first_name ? "".concat((_facultyOptions$find2 = facultyOptions.find(function (member) {
+                  return member.faculty_id === dept.faculty_head_id;
+                })) === null || _facultyOptions$find2 === void 0 ? void 0 : _facultyOptions$find2.first_name, " ").concat(((_facultyOptions$find3 = facultyOptions.find(function (member) {
+                  return member.faculty_id === dept.faculty_head_id;
+                })) === null || _facultyOptions$find3 === void 0 ? void 0 : _facultyOptions$find3.last_name) || "").trim() : "—";
                 return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("tr", {
                   children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("td", {
                     children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
                       className: "entity-title",
                       children: dept.name
                     })
+                  }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("td", {
+                    children: headName
                   }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("td", {
                     children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
                       className: "status-chip status-chip--".concat((dept.status || "active").toLowerCase()),
@@ -118587,10 +118590,16 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var lucide_react__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! lucide-react */ "./node_modules/lucide-react/dist/esm/icons/user-round.js");
 /* harmony import */ var _sass_sidebar_scss__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../../sass/sidebar.scss */ "./resources/sass/sidebar.scss");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
 function _regenerator() { /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */ var e, t, r = "function" == typeof Symbol ? Symbol : {}, n = r.iterator || "@@iterator", o = r.toStringTag || "@@toStringTag"; function i(r, n, o, i) { var c = n && n.prototype instanceof Generator ? n : Generator, u = Object.create(c.prototype); return _regeneratorDefine2(u, "_invoke", function (r, n, o) { var i, c, u, f = 0, p = o || [], y = !1, G = { p: 0, n: 0, v: e, a: d, f: d.bind(e, 4), d: function d(t, r) { return i = t, c = 0, u = e, G.n = r, a; } }; function d(r, n) { for (c = r, u = n, t = 0; !y && f && !o && t < p.length; t++) { var o, i = p[t], d = G.p, l = i[2]; r > 3 ? (o = l === n) && (u = i[(c = i[4]) ? 5 : (c = 3, 3)], i[4] = i[5] = e) : i[0] <= d && ((o = r < 2 && d < i[1]) ? (c = 0, G.v = n, G.n = i[1]) : d < l && (o = r < 3 || i[0] > n || n > l) && (i[4] = r, i[5] = n, G.n = l, c = 0)); } if (o || r > 1) return a; throw y = !0, n; } return function (o, p, l) { if (f > 1) throw TypeError("Generator is already running"); for (y && 1 === p && d(p, l), c = p, u = l; (t = c < 2 ? e : u) || !y;) { i || (c ? c < 3 ? (c > 1 && (G.n = -1), d(c, u)) : G.n = u : G.v = u); try { if (f = 2, i) { if (c || (o = "next"), t = i[o]) { if (!(t = t.call(i, u))) throw TypeError("iterator result is not an object"); if (!t.done) return t; u = t.value, c < 2 && (c = 0); } else 1 === c && (t = i["return"]) && t.call(i), c < 2 && (u = TypeError("The iterator does not provide a '" + o + "' method"), c = 1); i = e; } else if ((t = (y = G.n < 0) ? u : r.call(n, G)) !== a) break; } catch (t) { i = e, c = 1, u = t; } finally { f = 1; } } return { value: t, done: y }; }; }(r, o, i), !0), u; } var a = {}; function Generator() {} function GeneratorFunction() {} function GeneratorFunctionPrototype() {} t = Object.getPrototypeOf; var c = [][n] ? t(t([][n]())) : (_regeneratorDefine2(t = {}, n, function () { return this; }), t), u = GeneratorFunctionPrototype.prototype = Generator.prototype = Object.create(c); function f(e) { return Object.setPrototypeOf ? Object.setPrototypeOf(e, GeneratorFunctionPrototype) : (e.__proto__ = GeneratorFunctionPrototype, _regeneratorDefine2(e, o, "GeneratorFunction")), e.prototype = Object.create(u), e; } return GeneratorFunction.prototype = GeneratorFunctionPrototype, _regeneratorDefine2(u, "constructor", GeneratorFunctionPrototype), _regeneratorDefine2(GeneratorFunctionPrototype, "constructor", GeneratorFunction), GeneratorFunction.displayName = "GeneratorFunction", _regeneratorDefine2(GeneratorFunctionPrototype, o, "GeneratorFunction"), _regeneratorDefine2(u), _regeneratorDefine2(u, o, "Generator"), _regeneratorDefine2(u, n, function () { return this; }), _regeneratorDefine2(u, "toString", function () { return "[object Generator]"; }), (_regenerator = function _regenerator() { return { w: i, m: f }; })(); }
 function _regeneratorDefine2(e, r, n, t) { var i = Object.defineProperty; try { i({}, "", {}); } catch (e) { i = 0; } _regeneratorDefine2 = function _regeneratorDefine(e, r, n, t) { function o(r, n) { _regeneratorDefine2(e, r, function (e) { return this._invoke(r, n, e); }); } r ? i ? i(e, r, { value: n, enumerable: !t, configurable: !t, writable: !t }) : e[r] = n : (o("next", 0), o("throw", 1), o("return", 2)); }, _regeneratorDefine2(e, r, n, t); }
 function asyncGeneratorStep(n, t, e, r, o, a, c) { try { var i = n[a](c), u = i.value; } catch (n) { return void e(n); } i.done ? t(u) : Promise.resolve(u).then(r, o); }
 function _asyncToGenerator(n) { return function () { var t = this, e = arguments; return new Promise(function (r, o) { var a = n.apply(t, e); function _next(n) { asyncGeneratorStep(a, r, o, _next, _throw, "next", n); } function _throw(n) { asyncGeneratorStep(a, r, o, _next, _throw, "throw", n); } _next(void 0); }); }; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
 function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
 function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
@@ -118604,6 +118613,11 @@ function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 var STORAGE_KEYS = {
   lastLoginAt: "profile_last_login_at"
+};
+var defaultProfile = {
+  name: "Administrator Account",
+  email: "",
+  role: "System Administrator"
 };
 var formatDateTime = function formatDateTime(value) {
   if (!value) return "—";
@@ -118635,7 +118649,9 @@ var formatRelativeTime = function formatRelativeTime(value) {
   var days = Math.floor(hours / 24);
   return "".concat(days, " day").concat(days !== 1 ? "s" : "", " ").concat(inFuture ? "from now" : "ago");
 };
-var Sidebar = function Sidebar() {
+var Sidebar = function Sidebar(_ref) {
+  var _ref$profileOverride = _ref.profileOverride,
+    profileOverride = _ref$profileOverride === void 0 ? null : _ref$profileOverride;
   var navigate = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_1__.useNavigate)();
   var _useLocation = (0,react_router_dom__WEBPACK_IMPORTED_MODULE_1__.useLocation)(),
     pathname = _useLocation.pathname;
@@ -118646,6 +118662,10 @@ var Sidebar = function Sidebar() {
     _useState2 = _slicedToArray(_useState, 2),
     lastLoginLabel = _useState2[0],
     setLastLoginLabel = _useState2[1];
+  var _useState3 = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(defaultProfile),
+    _useState4 = _slicedToArray(_useState3, 2),
+    profile = _useState4[0],
+    setProfile = _useState4[1];
   (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
     if (typeof window === "undefined") return;
     var stored = window.localStorage.getItem(STORAGE_KEYS.lastLoginAt);
@@ -118654,6 +118674,85 @@ var Sidebar = function Sidebar() {
       absolute: formatDateTime(stored),
       relative: formatRelativeTime(stored)
     });
+  }, []);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    var _ref2, _profileOverride$last;
+    if (!profileOverride) return;
+    var merged = _objectSpread(_objectSpread({}, defaultProfile), profileOverride);
+    setProfile(merged);
+    var lastLogin = (_ref2 = (_profileOverride$last = profileOverride === null || profileOverride === void 0 ? void 0 : profileOverride.last_login_at) !== null && _profileOverride$last !== void 0 ? _profileOverride$last : profileOverride === null || profileOverride === void 0 ? void 0 : profileOverride.lastLogin) !== null && _ref2 !== void 0 ? _ref2 : null;
+    if (lastLogin) {
+      setLastLoginLabel({
+        absolute: formatDateTime(lastLogin),
+        relative: formatRelativeTime(lastLogin)
+      });
+    }
+  }, [profileOverride]);
+  (0,react__WEBPACK_IMPORTED_MODULE_0__.useEffect)(function () {
+    if (profileOverride) return;
+    var isMounted = true;
+    var loadProfile = /*#__PURE__*/function () {
+      var _ref3 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
+        var _ref4, _data$name, _ref5, _data$email, _data$role, _ref6, _data$last_login_at, res, data, merged, lastLogin, _t;
+        return _regenerator().w(function (_context) {
+          while (1) switch (_context.p = _context.n) {
+            case 0:
+              _context.p = 0;
+              _context.n = 1;
+              return fetch("/api/profile", {
+                headers: {
+                  Accept: "application/json"
+                }
+              });
+            case 1:
+              res = _context.v;
+              if (res.ok) {
+                _context.n = 2;
+                break;
+              }
+              throw new Error("Profile request failed with status ".concat(res.status));
+            case 2:
+              _context.n = 3;
+              return res.json();
+            case 3:
+              data = _context.v;
+              merged = {
+                name: (_ref4 = (_data$name = data === null || data === void 0 ? void 0 : data.name) !== null && _data$name !== void 0 ? _data$name : data === null || data === void 0 ? void 0 : data.full_name) !== null && _ref4 !== void 0 ? _ref4 : defaultProfile.name,
+                email: (_ref5 = (_data$email = data === null || data === void 0 ? void 0 : data.email) !== null && _data$email !== void 0 ? _data$email : data === null || data === void 0 ? void 0 : data.username) !== null && _ref5 !== void 0 ? _ref5 : defaultProfile.email,
+                role: (_data$role = data === null || data === void 0 ? void 0 : data.role) !== null && _data$role !== void 0 ? _data$role : defaultProfile.role
+              };
+              if (isMounted) {
+                setProfile(merged);
+              }
+              lastLogin = (_ref6 = (_data$last_login_at = data === null || data === void 0 ? void 0 : data.last_login_at) !== null && _data$last_login_at !== void 0 ? _data$last_login_at : data === null || data === void 0 ? void 0 : data.lastLogin) !== null && _ref6 !== void 0 ? _ref6 : null;
+              if (typeof window !== "undefined" && lastLogin) {
+                window.localStorage.setItem(STORAGE_KEYS.lastLoginAt, lastLogin);
+                if (isMounted) {
+                  setLastLoginLabel({
+                    absolute: formatDateTime(lastLogin),
+                    relative: formatRelativeTime(lastLogin)
+                  });
+                }
+              }
+              _context.n = 5;
+              break;
+            case 4:
+              _context.p = 4;
+              _t = _context.v;
+              console.error("Failed to load administrator profile", _t);
+            case 5:
+              return _context.a(2);
+          }
+        }, _callee, null, [[0, 4]]);
+      }));
+      return function loadProfile() {
+        return _ref3.apply(this, arguments);
+      };
+    }();
+    loadProfile();
+    return function () {
+      isMounted = false;
+    };
   }, []);
   var primaryLinks = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     return [{
@@ -118685,8 +118784,8 @@ var Sidebar = function Sidebar() {
   var accountLinks = (0,react__WEBPACK_IMPORTED_MODULE_0__.useMemo)(function () {
     return [{
       label: "Admin Account",
-      path: "/admin-account",
-      icon: lucide_react__WEBPACK_IMPORTED_MODULE_9__["default"]
+      icon: lucide_react__WEBPACK_IMPORTED_MODULE_9__["default"],
+      type: "label"
     }, {
       label: "My Profile",
       path: "/profile",
@@ -118698,13 +118797,13 @@ var Sidebar = function Sidebar() {
     }];
   }, []);
   var handleSignOut = /*#__PURE__*/function () {
-    var _ref = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee() {
-      var _t;
-      return _regenerator().w(function (_context) {
-        while (1) switch (_context.p = _context.n) {
+    var _ref7 = _asyncToGenerator(/*#__PURE__*/_regenerator().m(function _callee2() {
+      var _t2;
+      return _regenerator().w(function (_context2) {
+        while (1) switch (_context2.p = _context2.n) {
           case 0:
-            _context.p = 0;
-            _context.n = 1;
+            _context2.p = 0;
+            _context2.n = 1;
             return fetch("/logout", {
               method: "POST",
               headers: {
@@ -118712,33 +118811,48 @@ var Sidebar = function Sidebar() {
               }
             });
           case 1:
-            _context.n = 3;
+            _context2.n = 3;
             break;
           case 2:
-            _context.p = 2;
-            _t = _context.v;
-            console.error("Failed to sign out", _t);
+            _context2.p = 2;
+            _t2 = _context2.v;
+            console.error("Failed to sign out", _t2);
           case 3:
-            _context.p = 3;
+            _context2.p = 3;
             navigate("/login", {
               replace: true
             });
-            return _context.f(3);
+            return _context2.f(3);
           case 4:
-            return _context.a(2);
+            return _context2.a(2);
         }
-      }, _callee, null, [[0, 2, 3, 4]]);
+      }, _callee2, null, [[0, 2, 3, 4]]);
     }));
     return function handleSignOut() {
-      return _ref.apply(this, arguments);
+      return _ref7.apply(this, arguments);
     };
   }();
   var renderLinks = function renderLinks(links) {
-    return links.map(function (_ref2) {
-      var label = _ref2.label,
-        path = _ref2.path,
-        Icon = _ref2.icon;
+    return links.map(function (_ref8) {
+      var label = _ref8.label,
+        path = _ref8.path,
+        Icon = _ref8.icon,
+        type = _ref8.type;
       var isActive = pathname === path;
+      if (type === "label") {
+        return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("li", {
+          className: "sidebar-link sidebar-link--static",
+          children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+            className: "sidebar-link-icon",
+            children: /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)(Icon, {
+              size: 18
+            })
+          }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("span", {
+            className: "sidebar-link-label",
+            children: label
+          })]
+        }, label);
+      }
       if (label === "Sign Out") {
         return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("li", {
           className: "sidebar-link".concat(isActive ? " is-active" : ""),
@@ -118786,13 +118900,13 @@ var Sidebar = function Sidebar() {
           className: "admin-meta",
           children: [/*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
             className: "admin-role",
-            children: "Administrator Account"
+            children: profile.name || defaultProfile.name
           }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
             className: "admin-email",
-            children: "sam@gmail.com"
+            children: profile.email || "—"
           }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsx)("div", {
             className: "admin-status",
-            children: "System Administrator"
+            children: profile.role || defaultProfile.role
           })]
         })]
       }), /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_13__.jsxs)("button", {

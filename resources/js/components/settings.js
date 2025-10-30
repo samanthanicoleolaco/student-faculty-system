@@ -29,6 +29,7 @@ function Settings() {
     const [editCourseId, setEditCourseId] = useState(null);
     // Departments
     const [departments, setDepartments] = useState([]);
+    const [facultyOptions, setFacultyOptions] = useState([]);
     const [showDeptModal, setShowDeptModal] = useState(false);
     const [deptForm, setDeptForm] = useState({ name: "", status: "Active" });
     const [editDeptId, setEditDeptId] = useState(null);
@@ -61,6 +62,7 @@ function Settings() {
     useEffect(() => {
         fetchCourses();
         fetchDepartments();
+        fetchFacultyOptions();
         fetchYears();
     }, []);
 
@@ -74,6 +76,11 @@ function Settings() {
         const res = await fetch("/api/departments");
         const data = await res.json();
         setDepartments(Array.isArray(data) ? data.filter((dept) => !dept.deleted_at) : []);
+    };
+    const fetchFacultyOptions = async () => {
+        const res = await fetch("/api/faculty");
+        const data = await res.json();
+        setFacultyOptions(Array.isArray(data) ? data.filter((member) => !member.deleted_at) : []);
     };
     const fetchYears = async () => {
         const res = await fetch("/api/academic-years");
@@ -402,6 +409,7 @@ function Settings() {
                                     {activeTab === "departments" && (
                                         <>
                                             <th>Department</th>
+                                            <th>Department Head</th>
                                             <th>Status</th>
                                         </>
                                     )}
@@ -462,36 +470,42 @@ function Settings() {
                                     })}
 
                                 {activeTab === "departments" &&
-                                    departments.map((dept) => (
-                                        <tr key={dept.department_id}>
-                                            <td>
-                                                <div className="entity-title">{dept.name}</div>
-                                            </td>
-                                            <td>
-                                                <span
-                                                    className={`status-chip status-chip--${(dept.status || "active").toLowerCase()}`}
-                                                >
-                                                    {dept.status}
-                                                </span>
-                                            </td>
-                                            <td className="table-actions">
-                                                <button
-                                                    className="action-pill action-pill--edit"
-                                                    type="button"
-                                                    onClick={() => handleEditDept(dept)}
-                                                >
-                                                    <PenSquare size={16} /> Edit
-                                                </button>
-                                                <button
-                                                    className="action-pill action-pill--archive"
-                                                    type="button"
-                                                    onClick={() => handleArchiveDept(dept.department_id)}
-                                                >
-                                                    <Archive size={16} /> Archive
-                                                </button>
-                                            </td>
-                                        </tr>
-                                    ))}
+    departments.map((dept) => {
+        const headName =
+            dept.faculty_head?.first_name && dept.faculty_head?.last_name
+                ? `${dept.faculty_head.first_name} ${dept.faculty_head.last_name}`
+                : facultyOptions.find((member) => member.faculty_id === dept.faculty_head_id)?.first_name
+                ? `${facultyOptions.find((member) => member.faculty_id === dept.faculty_head_id)?.first_name} ${
+                      facultyOptions.find((member) => member.faculty_id === dept.faculty_head_id)?.last_name || ""
+                  }`.trim()
+                : "—";
+
+        return (
+            <tr key={dept.department_id}>
+                <td>
+                    <div className="entity-title">{dept.name}</div>
+                </td>
+                <td>{headName}</td>
+                <td>
+                    <span className={`status-chip status-chip--${(dept.status || "active").toLowerCase()}`}>
+                        {dept.status}
+                    </span>
+                </td>
+                <td className="table-actions">
+                    <button className="action-pill action-pill--edit" type="button" onClick={() => handleEditDept(dept)}>
+                        <PenSquare size={16} /> Edit
+                    </button>
+                    <button
+                        className="action-pill action-pill--archive"
+                        type="button"
+                        onClick={() => handleArchiveDept(dept.department_id)}
+                    >
+                        <Archive size={16} /> Archive
+                    </button>
+                </td>
+            </tr>
+        );
+    })}
 
                                 {activeTab === "years" &&
                                     years.map((year) => (

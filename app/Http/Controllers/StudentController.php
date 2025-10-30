@@ -41,6 +41,7 @@ class StudentController extends Controller
         // Validate and create new student
         $validated = $request->validate([
             'first_name' => 'required|string',
+            'middle_name' => 'nullable|string',
             'last_name' => 'required|string',
             'date_of_birth' => 'required|date',
             'sex' => 'required|in:male,female,other',
@@ -48,6 +49,7 @@ class StudentController extends Controller
             'status' => 'required|string',
             'email' => 'required|email|unique:student_profiles,email',
             'phone' => 'nullable|string',
+            'address' => 'nullable|string',
             'course_id' => 'required|exists:courses,course_id',
             'academic_year_id' => 'required|exists:academic_years,academic_year_id',
             'department_id' => 'required|exists:departments,department_id',
@@ -90,6 +92,7 @@ class StudentController extends Controller
         $student = Student::withTrashed()->findOrFail($id);
         $validated = $request->validate([
             'first_name' => 'sometimes|required|string',
+            'middle_name' => 'nullable|string',
             'last_name' => 'sometimes|required|string',
             'date_of_birth' => 'sometimes|required|date',
             'sex' => 'sometimes|required|in:male,female,other',
@@ -97,6 +100,7 @@ class StudentController extends Controller
             'status' => 'sometimes|required|string',
             'email' => 'sometimes|required|email|unique:student_profiles,email,' . $id . ',student_id',
             'phone' => 'nullable|string',
+            'address' => 'nullable|string',
             'course_id' => 'sometimes|required|exists:courses,course_id',
             'academic_year_id' => 'sometimes|required|exists:academic_years,academic_year_id',
             'department_id' => 'sometimes|required|exists:departments,department_id',

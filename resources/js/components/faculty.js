@@ -25,6 +25,7 @@ const defaultForm = {
     status: "Active",
     department_id: "",
     date_hired: "",
+    faculty_id_display: "",
 };
 
 function Faculty() {
@@ -37,6 +38,7 @@ function Faculty() {
     const [form, setForm] = useState(defaultForm);
     const [editId, setEditId] = useState(null);
     const [departmentsList, setDepartmentsList] = useState([]);
+    const [selectedDepartmentHeadFacultyId, setSelectedDepartmentHeadFacultyId] = useState(null);
 
     useEffect(() => {
         fetchFaculty();
@@ -79,6 +81,21 @@ function Faculty() {
         [faculty]
     );
 
+    const formatFacultyId = (value) => {
+        if (value === undefined || value === null) return "";
+        const numeric = Number(value);
+        if (Number.isNaN(numeric)) return value;
+        return numeric.toString().padStart(3, "0");
+    };
+
+    const getNextFacultyId = () => {
+        const numericIds = faculty
+            .map((member) => Number(member?.faculty_id))
+            .filter((id) => !Number.isNaN(id) && id > 0);
+        const nextValue = numericIds.length ? Math.max(...numericIds) + 1 : 1;
+        return formatFacultyId(nextValue);
+    };
+
     const filteredFaculty = useMemo(() => {
         const q = search.trim().toLowerCase();
         return faculty.filter((member) => {
@@ -110,21 +127,49 @@ function Faculty() {
     const handleChange = (e) => {
         const { name, value } = e.target;
         setForm((prev) => ({ ...prev, [name]: value }));
+        if (name === "position") {
+            if (value === "Department Head") {
+                setSelectedDepartmentHeadFacultyId(editId ?? form.faculty_id);
+            } else {
+                setSelectedDepartmentHeadFacultyId(null);
+            }
+        }
+    };
+
+    const updateDepartmentHead = async (departmentId, facultyId) => {
+        if (departmentId === undefined || departmentId === null || departmentId === "") return;
+        try {
+            const res = await fetch(`/api/departments/${departmentId}`, {
+                method: "PUT",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ faculty_head_id: facultyId }),
+            });
+            if (!res.ok) {
+                const errorBody = await res.json().catch(() => ({}));
+                console.error("Failed to update department head", res.status, errorBody);
+            }
+        } catch (error) {
+            console.error("Failed to update department head", error);
+        }
     };
 
     const handleAddFaculty = async (e) => {
         e.preventDefault();
         try {
+            const { faculty_id_display, ...payload } = form;
             const res = await fetch("/api/faculty", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(form),
+                body: JSON.stringify(payload),
             });
             const result = await res.json();
             if (!res.ok) {
                 alert("Error: " + (result.message || JSON.stringify(result)));
                 console.error("Add Faculty Error:", result);
                 return;
+            }
+            if (payload.position === "Department Head") {
+                await updateDepartmentHead(payload.department_id, result.faculty_id);
             }
             resetForm();
             fetchFaculty();
@@ -136,19 +181,49 @@ function Faculty() {
 
     const handleEditFaculty = (member) => {
         setEditId(member.faculty_id);
-        setForm({ ...defaultForm, ...member });
+        setForm({
+            ...defaultForm,
+            ...member,
+            faculty_id_display: formatFacultyId(member.faculty_id),
+        });
+        setSelectedDepartmentHeadFacultyId(
+            (member.position || "").toLowerCase() === "department head" ? member.faculty_id : null
+        );
         setShowModal(true);
     };
 
     const handleUpdateFaculty = async (e) => {
         e.preventDefault();
+        const { faculty_id_display, ...payload } = form;
+
+        const previousRecord = faculty.find((member) => member.faculty_id === editId) || {};
+        const resolveDepartmentId = (record) =>
+            record?.department_id ?? record?.department?.department_id ?? null;
+        const previousDepartmentId = resolveDepartmentId(previousRecord);
+        const wasDepartmentHead = (previousRecord.position || "").toLowerCase() === "department head";
+
         await fetch(`/api/faculty/${editId}`, {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(form),
+            body: JSON.stringify(payload),
         });
+
+        const isDepartmentHead = payload.position === "Department Head";
+        const currentDepartmentId = resolveDepartmentId(payload);
+
+        if (wasDepartmentHead && previousDepartmentId && previousDepartmentId !== currentDepartmentId) {
+            await updateDepartmentHead(previousDepartmentId, null);
+        }
+
+        if (isDepartmentHead && currentDepartmentId) {
+            await updateDepartmentHead(currentDepartmentId, editId);
+        } else if (wasDepartmentHead && previousDepartmentId) {
+            await updateDepartmentHead(previousDepartmentId, null);
+        }
+
         resetForm();
         fetchFaculty();
+        fetchDepartments();
     };
 
     const handleArchiveFaculty = async (id) => {
@@ -163,7 +238,7 @@ function Faculty() {
     const resetForm = () => {
         setShowModal(false);
         setEditId(null);
-        setForm(defaultForm);
+        setForm({ ...defaultForm, faculty_id_display: getNextFacultyId() });
         setAvatar(null);
         setAvatarPreview(null);
     };
@@ -201,7 +276,7 @@ function Faculty() {
                             onClick={() => {
                                 setShowModal(true);
                                 setEditId(null);
-                                setForm(defaultForm);
+                                setForm({ ...defaultForm, faculty_id_display: getNextFacultyId() });
                                 setAvatar(null);
                                 setAvatarPreview(null);
                             }}
@@ -246,6 +321,7 @@ function Faculty() {
                         <table className="faculty-table">
                             <thead>
                                 <tr>
+                                    <th>Faculty ID</th>
                                     <th>Name</th>
                                     <th>Position</th>
                                     <th>Department</th>
@@ -257,6 +333,7 @@ function Faculty() {
                                 {filteredFaculty.length ? (
                                     filteredFaculty.map((member) => (
                                         <tr key={member.faculty_id}>
+                                            <td>{formatFacultyId(member.faculty_id)}</td>
                                             <td>
                                                 {member.first_name} {member.last_name}
                                             </td>
@@ -416,10 +493,11 @@ function Faculty() {
                                     </div>
                                     <div className="grid grid--three">
                                         <input
-                                            name="faculty_code"
-                                            value={form.faculty_code || ""}
+                                            name="faculty_id_display"
+                                            value={form.faculty_id_display}
                                             onChange={handleChange}
                                             placeholder="Faculty ID"
+                                            readOnly
                                         />
                                         <div className="select-field">
                                             <select
@@ -439,13 +517,19 @@ function Faculty() {
                                                 ))}
                                             </select>
                                         </div>
-                                        <input
-                                            name="position"
-                                            value={form.position}
-                                            onChange={handleChange}
-                                            placeholder="Position"
-                                            required
-                                        />
+                                        <div className="select-field">
+                                            <select
+                                                name="position"
+                                                value={form.position}
+                                                onChange={handleChange}
+                                                required
+                                            >
+                                                <option value="">Select Position</option>
+                                                <option value="Dean">Dean</option>
+                                                <option value="Instructor">Instructor</option>
+                                                <option value="Department Head">Department Head</option>
+                                            </select>
+                                        </div>
                                     </div>
                                     <div className="grid grid--one">
                                         <div className="input-with-icon">

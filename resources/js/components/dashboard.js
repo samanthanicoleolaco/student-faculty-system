@@ -23,6 +23,17 @@ import {
 } from "lucide-react";
 import "../../sass/dashboard.scss";
 
+const CHART_COLORS = [
+    "#4e79a7",
+    "#f28e2b",
+    "#e15759",
+    "#76b7b2",
+    "#59a14f",
+    "#edc948",
+    "#b07aa1",
+    "#ff9da7",
+];
+
 function Dashboard() {
     const [students, setStudents] = useState([]);
     const [faculty, setFaculty] = useState([]);
@@ -127,6 +138,39 @@ function Dashboard() {
     const studentGroupCount = studentsPerCourse.length;
     const facultyGroupCount = facultyPerDepartment.length;
 
+    const totalStudentsCount = useMemo(
+        () => studentsPerCourse.reduce((sum, item) => sum + item.count, 0),
+        [studentsPerCourse]
+    );
+    const totalFacultyCount = useMemo(
+        () => facultyPerDepartment.reduce((sum, item) => sum + item.count, 0),
+        [facultyPerDepartment]
+    );
+
+    const studentSummary = useMemo(
+        () =>
+            topStudentsPerCourse.map((item, index) => ({
+                ...item,
+                color: CHART_COLORS[index % CHART_COLORS.length],
+                percentage: totalStudentsCount
+                    ? (item.count / totalStudentsCount) * 100
+                    : 0,
+            })),
+        [topStudentsPerCourse, totalStudentsCount]
+    );
+
+    const facultySummary = useMemo(
+        () =>
+            topFacultyPerDepartment.map((item, index) => ({
+                ...item,
+                color: CHART_COLORS[index % CHART_COLORS.length],
+                percentage: totalFacultyCount
+                    ? (item.count / totalFacultyCount) * 100
+                    : 0,
+            })),
+        [topFacultyPerDepartment, totalFacultyCount]
+    );
+
     const studentChartData = useMemo(
         () =>
             studentsPerCourse.map(({ label, count }) => ({
@@ -144,17 +188,6 @@ function Dashboard() {
             })),
         [facultyPerDepartment]
     );
-
-    const chartColors = [
-        "#4e79a7",
-        "#f28e2b",
-        "#e15759",
-        "#76b7b2",
-        "#59a14f",
-        "#edc948",
-        "#b07aa1",
-        "#ff9da7",
-    ];
 
     return (
         <div className="dashboard-container">
@@ -239,29 +272,44 @@ function Dashboard() {
                                             {studentChartData.map((entry, index) => (
                                                 <Cell
                                                     key={`student-slice-${entry.name}-${index}`}
-                                                    fill={chartColors[index % chartColors.length]}
+                                                    fill={CHART_COLORS[index % CHART_COLORS.length]}
                                                 />
                                             ))}
                                         </Pie>
                                         <Tooltip formatter={(value) => `${value} students`} />
-                                        <Legend />
                                     </PieChart>
                                 </ResponsiveContainer>
                             ) : (
                                 <div className="chart-empty">No chart data yet.</div>
                             )}
                         </div>
-                        <ul>
-                            {topStudentsPerCourse.length ? (
-                                topStudentsPerCourse.map((course) => (
-                                    <li key={course.id || course.label}>
-                                        {course.label} <span>{course.count} students</span>
-                                    </li>
+                        <div className="chart-summary">
+                            {studentSummary.length ? (
+                                studentSummary.map((course) => (
+                                    <div className="chart-summary__item" key={course.id || course.label}>
+                                        <span
+                                            className="chart-summary__color"
+                                            style={{ backgroundColor: course.color }}
+                                        />
+                                        <div className="chart-summary__details">
+                                            <span className="chart-summary__label">{course.label}</span>
+                                            <span className="chart-summary__meta">
+                                                {`${course.percentage % 1 === 0
+                                                    ? course.percentage.toFixed(0)
+                                                    : course.percentage.toFixed(1)
+                                                }% of total students`}
+                                            </span>
+                                        </div>
+                                        <div className="chart-summary__value">
+                                            <strong>{course.count}</strong>
+                                            <span>students</span>
+                                        </div>
+                                    </div>
                                 ))
                             ) : (
-                                <li>No course data yet.</li>
+                                <div className="chart-summary__empty">No course data yet.</div>
                             )}
-                        </ul>
+                        </div>
                     </div>
                     <div className="dashboard-chart">
                         <div className="chart-header">
@@ -292,12 +340,11 @@ function Dashboard() {
                                         />
                                         <YAxis allowDecimals={false} />
                                         <Tooltip formatter={(value) => `${value} members`} />
-                                        <Legend />
                                         <Bar dataKey="value">
                                             {facultyChartData.map((entry, index) => (
                                                 <Cell
                                                     key={`faculty-bar-${entry.name}-${index}`}
-                                                    fill={chartColors[index % chartColors.length]}
+                                                    fill={CHART_COLORS[index % CHART_COLORS.length]}
                                                 />
                                             ))}
                                         </Bar>
@@ -307,17 +354,33 @@ function Dashboard() {
                                 <div className="chart-empty">No chart data yet.</div>
                             )}
                         </div>
-                        <ul>
-                            {topFacultyPerDepartment.length ? (
-                                topFacultyPerDepartment.map((dept) => (
-                                    <li key={dept.id || dept.label}>
-                                        {dept.label} <span>{dept.count} members</span>
-                                    </li>
+                        <div className="chart-summary">
+                            {facultySummary.length ? (
+                                facultySummary.map((dept) => (
+                                    <div className="chart-summary__item" key={dept.id || dept.label}>
+                                        <span
+                                            className="chart-summary__color"
+                                            style={{ backgroundColor: dept.color }}
+                                        />
+                                        <div className="chart-summary__details">
+                                            <span className="chart-summary__label">{dept.label}</span>
+                                            <span className="chart-summary__meta">
+                                                {`${dept.percentage % 1 === 0
+                                                    ? dept.percentage.toFixed(0)
+                                                    : dept.percentage.toFixed(1)
+                                                }% of total faculty`}
+                                            </span>
+                                        </div>
+                                        <div className="chart-summary__value">
+                                            <strong>{dept.count}</strong>
+                                            <span>members</span>
+                                        </div>
+                                    </div>
                                 ))
                             ) : (
-                                <li>No faculty data yet.</li>
+                                <div className="chart-summary__empty">No faculty data yet.</div>
                             )}
-                        </ul>
+                        </div>
                     </div>
                 </div>
             </main>

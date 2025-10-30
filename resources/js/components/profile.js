@@ -185,6 +185,17 @@ const Profile = () => {
         }
     };
 
+    const sidebarProfile = useMemo(
+        () => ({
+            name: profile?.name ?? defaultProfile.name,
+            email: profile?.username ?? profile?.email ?? defaultProfile.username,
+            role: profile?.role ?? defaultProfile.role,
+            last_login_at: profile?.last_login_at,
+            lastLogin: profile?.lastLogin,
+        }),
+        [profile]
+    );
+
     const infoChips = useMemo(() => {
         if (!profile) return [];
 
@@ -222,7 +233,7 @@ const Profile = () => {
 
     return (
         <div className="dashboard-container">
-            <Sidebar />
+            <Sidebar profileOverride={sidebarProfile} />
             <main className="dashboard-main profile-page">
                 <header className="profile-header">
                     <div className="profile-title">

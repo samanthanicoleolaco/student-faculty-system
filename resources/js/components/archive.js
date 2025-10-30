@@ -108,6 +108,10 @@ function Archive() {
     const [search, setSearch] = useState("");
     const [typeFilter, setTypeFilter] = useState("all");
     const [statusFilter, setStatusFilter] = useState("all");
+    const [departmentFilter, setDepartmentFilter] = useState("all");
+    const [courseFilter, setCourseFilter] = useState("all");
+    const [departments, setDepartments] = useState([]);
+    const [courses, setCourses] = useState([]);
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState(null);
     const [actionRecordId, setActionRecordId] = useState(null);
@@ -153,12 +157,63 @@ function Archive() {
         fetchArchive();
     }, [fetchArchive]);
 
+    useEffect(() => {
+        const fetchMeta = async () => {
+            try {
+                const [deptRes, courseRes] = await Promise.all([
+                    fetch("/api/departments"),
+                    fetch("/api/courses"),
+                ]);
+
+                if (deptRes.ok) {
+                    const deptData = await deptRes.json();
+                    setDepartments(Array.isArray(deptData) ? deptData.filter((dept) => !dept.deleted_at) : []);
+                }
+
+                if (courseRes.ok) {
+                    const courseData = await courseRes.json();
+                    setCourses(Array.isArray(courseData) ? courseData.filter((course) => !course.deleted_at) : []);
+                }
+            } catch (err) {
+                console.error("Failed to load metadata for archive filters", err);
+            }
+        };
+
+        fetchMeta();
+    }, []);
+
+    useEffect(() => {
+        if (typeFilter !== "student" && typeFilter !== "faculty") {
+            setDepartmentFilter("all");
+        }
+        if (typeFilter !== "student") {
+            setCourseFilter("all");
+        }
+    }, [typeFilter]);
+
     const filteredRecords = useMemo(() => {
         return records.filter((record) => {
             const matchesType = typeFilter === "all" || record.__archiveType === typeFilter;
             const matchesStatus =
                 statusFilter === "all" ||
                 (record.status || "").toLowerCase() === statusFilter.toLowerCase();
+
+            const resolveDepartmentId = (item) =>
+                item?.department_id ?? item?.department?.department_id ?? item?.departmentRelation?.department_id ?? null;
+            const resolveCourseId = (item) =>
+                item?.course_id ?? item?.course?.course_id ?? item?.courseRelation?.course_id ?? null;
+
+            let matchesDepartment = true;
+            let matchesCourse = true;
+
+            if ((typeFilter === "student" || typeFilter === "faculty") && departmentFilter !== "all") {
+                matchesDepartment = String(resolveDepartmentId(record)) === String(departmentFilter);
+            }
+
+            if (typeFilter === "student" && courseFilter !== "all") {
+                matchesCourse = String(resolveCourseId(record)) === String(courseFilter);
+            }
+
             const searchValue = `${record.first_name || ""} ${record.last_name || ""} ${record.name || ""} ${
                 record.email || ""
             } ${record.course_name || ""} ${record.year || ""}`
@@ -166,9 +221,17 @@ function Archive() {
                 .trim();
             const matchesSearch =
                 !search.trim() || searchValue.includes(search.toLowerCase().trim());
-            return matchesType && matchesStatus && matchesSearch;
+
+            return matchesType && matchesStatus && matchesDepartment && matchesCourse && matchesSearch;
         });
-    }, [records, search, statusFilter, typeFilter]);
+    }, [
+        records,
+        search,
+        statusFilter,
+        typeFilter,
+        departmentFilter,
+        courseFilter,
+    ]);
 
     const totalArchived = useMemo(() => filteredRecords.length, [filteredRecords]);
 
@@ -176,6 +239,8 @@ function Archive() {
         setSearch("");
         setTypeFilter("all");
         setStatusFilter("all");
+        setDepartmentFilter("all");
+        setCourseFilter("all");
     };
 
     const getResourceConfig = (type) => resourceConfig[type] || null;
@@ -321,6 +386,35 @@ function Archive() {
                                 <option value="course">Courses</option>
                                 <option value="academic-year">Academic Years</option>
                             </select>
+
+                            {(typeFilter === "student" || typeFilter === "faculty") && (
+                                <select
+                                    value={departmentFilter}
+                                    onChange={(e) => setDepartmentFilter(e.target.value)}
+                                >
+                                    <option value="all">All Departments</option>
+                                    {departments.map((dept) => (
+                                        <option key={dept.department_id} value={dept.department_id}>
+                                            {dept.name}
+                                        </option>
+                                    ))}
+                                </select>
+                            )}
+
+                            {typeFilter === "student" && (
+                                <select
+                                    value={courseFilter}
+                                    onChange={(e) => setCourseFilter(e.target.value)}
+                                >
+                                    <option value="all">All Courses</option>
+                                    {courses.map((course) => (
+                                        <option key={course.course_id} value={course.course_id}>
+                                            {course.course_name || course.name}
+                                        </option>
+                                    ))}
+                                </select>
+                            )}
+
                             <select
                                 value={statusFilter}
                                 onChange={(e) => setStatusFilter(e.target.value)}

@@ -59,10 +59,18 @@ class DepartmentController extends Controller
         $department = Department::withTrashed()->findOrFail($id);
 
         $validated = $request->validate([
-            'name' => 'required|string',
+            'name' => 'sometimes|required|string',
+            'faculty_head_id' => 'nullable|exists:faculty_profiles,faculty_id',
         ]);
 
-        $department->name = $validated['name'];
+        if (array_key_exists('name', $validated)) {
+            $department->name = $validated['name'];
+        }
+
+        if (array_key_exists('faculty_head_id', $validated)) {
+            $department->faculty_head_id = $validated['faculty_head_id'];
+        }
+
         $department->save();
 
         return response()->json($department->fresh('facultyHead'));

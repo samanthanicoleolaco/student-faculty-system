@@ -48,6 +48,7 @@ class FacultyController extends Controller
             'status' => 'required|string',
             'department_id' => 'required|integer',
             'date_hired' => 'required|date',
+            'faculty_code' => 'nullable|string',
         ]);
         $faculty = \App\Models\Faculty::create($validated);
         return response()->json($faculty, 201);
@@ -90,6 +91,7 @@ class FacultyController extends Controller
             'status' => 'sometimes|required|string',
             'department_id' => 'sometimes|required|integer',
             'date_hired' => 'sometimes|required|date',
+            'faculty_code' => 'nullable|string',
         ]);
         $faculty->update($validated);
         return response()->json($faculty);
