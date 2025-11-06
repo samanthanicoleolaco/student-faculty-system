@@ -17,11 +17,9 @@ class CreateDepartmentsTable extends Migration
             $table->bigIncrements('department_id');
             $table->string('name');
             $table->string('status')->default('Active');
-            $table->unsignedBigInteger('faculty_head_id');
+            $table->unsignedBigInteger('faculty_head_id')->nullable();
             $table->timestamps();
             $table->softDeletes();
-
-            $table->foreign('faculty_head_id')->references('faculty_id')->on('faculty_profiles');
         });
     }
 

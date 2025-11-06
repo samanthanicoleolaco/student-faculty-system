@@ -4,36 +4,22 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateCoursesTable extends Migration
+return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     *
-     * @return void
-     */
-    public function up()
+    public function up(): void
     {
-        Schema::create('courses', function (Blueprint $table) {
-            $table->bigIncrements('course_id');
-            $table->unsignedBigInteger('department_id');
-            $table->string('course_name');
-            $table->string('status');
-            $table->string('duration');
-            $table->integer('credits');
-            $table->timestamps();
-            $table->softDeletes();
-
-            $table->foreign('department_id')->references('department_id')->on('departments');
+        Schema::table('courses', function (Blueprint $table) {
+            $table->foreign('department_id')
+                ->references('department_id')
+                ->on('departments')
+                ->cascadeOnDelete();
         });
     }
 
-    /**
-     * Reverse the migrations.
-     *
-     * @return void
-     */
-    public function down()
+    public function down(): void
     {
-        Schema::dropIfExists('courses');
+        Schema::table('courses', function (Blueprint $table) {
+            $table->dropForeign(['department_id']);
+        });
     }
-}
+};

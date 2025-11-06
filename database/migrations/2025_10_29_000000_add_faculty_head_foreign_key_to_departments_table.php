@@ -13,8 +13,16 @@ class AddFacultyHeadForeignKeyToDepartmentsTable extends Migration
      */
     public function up()
     {
+        if (! Schema::hasColumn('departments', 'faculty_head_id')) {
+            Schema::table('departments', function (Blueprint $table) {
+                $table->unsignedBigInteger('faculty_head_id')->nullable()->after('status');
+            });
+        }
+
         Schema::table('departments', function (Blueprint $table) {
-            $table->foreign('faculty_head_id')
+            $table->index('faculty_head_id', 'departments_faculty_head_id_index');
+
+            $table->foreign('faculty_head_id', 'departments_faculty_head_id_foreign')
                 ->references('faculty_id')
                 ->on('faculty_profiles')
                 ->nullOnDelete();
@@ -29,7 +37,8 @@ class AddFacultyHeadForeignKeyToDepartmentsTable extends Migration
     public function down()
     {
         Schema::table('departments', function (Blueprint $table) {
-            $table->dropForeign(['faculty_head_id']);
+            $table->dropForeign('departments_faculty_head_id_foreign');
+            $table->dropIndex('departments_faculty_head_id_index');
         });
     }
 }

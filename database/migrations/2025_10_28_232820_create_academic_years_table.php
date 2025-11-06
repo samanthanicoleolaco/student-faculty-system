@@ -4,17 +4,13 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateAcademicYearsTableLegacyV1 extends Migration
+return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     *
-     * @return void
-     */
-    public function up()
+    public function up(): void
     {
         Schema::create('academic_years', function (Blueprint $table) {
             $table->bigIncrements('academic_year_id');
+            $table->string('year');
             $table->date('start_date');
             $table->date('end_date');
             $table->string('status');
@@ -23,13 +19,8 @@ class CreateAcademicYearsTableLegacyV1 extends Migration
         });
     }
 
-    /**
-     * Reverse the migrations.
-     *
-     * @return void
-     */
-    public function down()
+    public function down(): void
     {
         Schema::dropIfExists('academic_years');
     }
-}
+};

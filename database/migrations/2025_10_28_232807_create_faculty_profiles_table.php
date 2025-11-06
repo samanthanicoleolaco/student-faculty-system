@@ -29,8 +29,6 @@ class CreateFacultyProfilesTable extends Migration
             $table->date('date_hired');
             $table->timestamps();
             $table->softDeletes();
-
-            $table->foreign('department_id')->references('department_id')->on('departments')->onDelete('cascade');
         });
     }
 
